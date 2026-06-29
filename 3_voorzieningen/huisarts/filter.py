@@ -60,6 +60,17 @@ UITSLUITEN_NAAM_BEVAT = [
     "kliniek voor gezelschapsdieren",
     "oogarts",
     "verloskundigen",
+    "ehbo",
+    "ggd",
+    "ggz",
+    "neuropsychiatrie",
+    "pedicure",
+    "voetverzorging",
+    "voetzorg",
+    "leren",
+    "pynter",
+    "ziekenhuis",
+    "ambulance",
 ]
 
 
