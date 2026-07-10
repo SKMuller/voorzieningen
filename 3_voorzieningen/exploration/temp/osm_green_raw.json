@@ -1,0 +1,3371 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-07-08T11:51:45Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 4765935620,
+      "lat": 53.1922465,
+      "lon": 5.7878937,
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6388753066,
+      "lat": 53.1802244,
+      "lon": 5.8133815,
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6394799498,
+      "lat": 53.1918474,
+      "lon": 5.8031129,
+      "tags": {
+        "access": "yes",
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6804098076,
+      "lat": 53.2105942,
+      "lon": 5.8227173,
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7040318656,
+      "lat": 53.2092163,
+      "lon": 5.7863329,
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7264674698,
+      "lat": 53.1853867,
+      "lon": 5.8147644,
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 66994615,
+      "center": {
+        "lat": 53.2057798,
+        "lon": 5.7994813
+      },
+      "tags": {
+        "leisure": "park"
+      }
+    },
+    {
+      "type": "way",
+      "id": 66994634,
+      "center": {
+        "lat": 53.2015509,
+        "lon": 5.7781495
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 66994866,
+      "center": {
+        "lat": 53.212515,
+        "lon": 5.7934675
+      },
+      "tags": {
+        "access": "customers",
+        "dog": "no",
+        "landcover": "grass",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 66994889,
+      "center": {
+        "lat": 53.2037698,
+        "lon": 5.8228653
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground",
+        "operator": "Buurt- en Speeltuinvereniging Insulinde"
+      }
+    },
+    {
+      "type": "way",
+      "id": 66995044,
+      "center": {
+        "lat": 53.1991058,
+        "lon": 5.8079173
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground",
+        "name": "Oranjetuin"
+      }
+    },
+    {
+      "type": "way",
+      "id": 66995361,
+      "center": {
+        "lat": 53.2082258,
+        "lon": 5.7788487
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 67010407,
+      "center": {
+        "lat": 53.1800241,
+        "lon": 5.8041799
+      },
+      "tags": {
+        "dog": "no",
+        "landcover": "grass",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 67010810,
+      "center": {
+        "lat": 53.1816435,
+        "lon": 5.7725793
+      },
+      "tags": {
+        "leisure": "garden",
+        "name": "De Oerfloed"
+      }
+    },
+    {
+      "type": "way",
+      "id": 100120061,
+      "center": {
+        "lat": 53.2090247,
+        "lon": 5.8152744
+      },
+      "tags": {
+        "leisure": "park",
+        "name": "Dr. Zamenhofpark",
+        "name:etymology": "Ludwik Lejzer Zamenhof",
+        "note": "Zeer waarschijnlijk stamt de old_name uit eerdere tijden, voordat het als park genoemd werd.",
+        "old_name:1936-1959": "Oosterpark",
+        "start_date": "1936",
+        "wikidata": "Q62529608"
+      }
+    },
+    {
+      "type": "way",
+      "id": 100650879,
+      "center": {
+        "lat": 53.2083089,
+        "lon": 5.8161929
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 302219029,
+      "center": {
+        "lat": 53.1881714,
+        "lon": 5.8043164
+      },
+      "tags": {
+        "garden:type": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 302219030,
+      "center": {
+        "lat": 53.1899343,
+        "lon": 5.800847
+      },
+      "tags": {
+        "access": "private",
+        "garden:type": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 302219031,
+      "center": {
+        "lat": 53.1896778,
+        "lon": 5.8028693
+      },
+      "tags": {
+        "access": "private",
+        "garden:type": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 302219032,
+      "center": {
+        "lat": 53.188194,
+        "lon": 5.8011297
+      },
+      "tags": {
+        "access": "private",
+        "garden:type": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 302219033,
+      "center": {
+        "lat": 53.1873412,
+        "lon": 5.8011696
+      },
+      "tags": {
+        "access": "private",
+        "garden:type": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 302219036,
+      "center": {
+        "lat": 53.1896942,
+        "lon": 5.8038549
+      },
+      "tags": {
+        "access": "private",
+        "garden:type": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 302219037,
+      "center": {
+        "lat": 53.1896615,
+        "lon": 5.8018839
+      },
+      "tags": {
+        "access": "private",
+        "garden:type": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 302219039,
+      "center": {
+        "lat": 53.1900895,
+        "lon": 5.8024647
+      },
+      "tags": {
+        "access": "private",
+        "garden:type": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 302219040,
+      "center": {
+        "lat": 53.1901898,
+        "lon": 5.8021634
+      },
+      "tags": {
+        "access": "private",
+        "garden:type": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 302219043,
+      "center": {
+        "lat": 53.1895235,
+        "lon": 5.8033692
+      },
+      "tags": {
+        "access": "private",
+        "garden:type": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 302219044,
+      "center": {
+        "lat": 53.1881786,
+        "lon": 5.8047426
+      },
+      "tags": {
+        "access": "private",
+        "garden:type": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 302219046,
+      "center": {
+        "lat": 53.1898099,
+        "lon": 5.8023701
+      },
+      "tags": {
+        "access": "private",
+        "garden:type": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 302219047,
+      "center": {
+        "lat": 53.1893734,
+        "lon": 5.8037743
+      },
+      "tags": {
+        "access": "private",
+        "garden:type": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 302219048,
+      "center": {
+        "lat": 53.1887729,
+        "lon": 5.8053155
+      },
+      "tags": {
+        "access": "private",
+        "garden:type": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 302219049,
+      "center": {
+        "lat": 53.1887697,
+        "lon": 5.8060709
+      },
+      "tags": {
+        "access": "private",
+        "garden:type": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 302219051,
+      "center": {
+        "lat": 53.1895478,
+        "lon": 5.8008643
+      },
+      "tags": {
+        "access": "private",
+        "garden:type": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 302219054,
+      "center": {
+        "lat": 53.1898259,
+        "lon": 5.8033554
+      },
+      "tags": {
+        "access": "private",
+        "garden:type": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 302219057,
+      "center": {
+        "lat": 53.1884716,
+        "lon": 5.8047304
+      },
+      "tags": {
+        "access": "private",
+        "garden:type": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 302219058,
+      "center": {
+        "lat": 53.1884625,
+        "lon": 5.8042383
+      },
+      "tags": {
+        "access": "private",
+        "garden:type": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 302219059,
+      "center": {
+        "lat": 53.1893661,
+        "lon": 5.8033364
+      },
+      "tags": {
+        "access": "private",
+        "garden:type": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 302219062,
+      "center": {
+        "lat": 53.1896525,
+        "lon": 5.8013041
+      },
+      "tags": {
+        "access": "private",
+        "garden:type": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 302219064,
+      "center": {
+        "lat": 53.187844,
+        "lon": 5.8017076
+      },
+      "tags": {
+        "access": "private",
+        "garden:type": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 302219065,
+      "center": {
+        "lat": 53.187709,
+        "lon": 5.8017145
+      },
+      "tags": {
+        "access": "private",
+        "garden:type": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 302219066,
+      "center": {
+        "lat": 53.1884477,
+        "lon": 5.8060816
+      },
+      "tags": {
+        "access": "private",
+        "garden:type": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 316619627,
+      "center": {
+        "lat": 53.2020219,
+        "lon": 5.7953874
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 368638609,
+      "center": {
+        "lat": 53.2013834,
+        "lon": 5.7856531
+      },
+      "tags": {
+        "alt_name": "Vossepark",
+        "architect": "Gerrit Vlaskamp",
+        "leisure": "park",
+        "name": "Westerpark",
+        "start_date": "1872",
+        "wikidata": "Q62564599"
+      }
+    },
+    {
+      "type": "way",
+      "id": 368638610,
+      "center": {
+        "lat": 53.2047242,
+        "lon": 5.793323
+      },
+      "tags": {
+        "architect": "Lucas Pieters Roodbaard",
+        "leisure": "park",
+        "name": "Prinsentuin",
+        "name:fy": "Prinset\u00fan",
+        "start_date": "1822",
+        "wikidata": "Q2217126",
+        "wikipedia": "nl:Prinsentuin (Leeuwarden)"
+      }
+    },
+    {
+      "type": "way",
+      "id": 368638612,
+      "center": {
+        "lat": 53.203792,
+        "lon": 5.7900559
+      },
+      "tags": {
+        "leisure": "park",
+        "name": "Noorderplantage",
+        "start_date": "1843",
+        "wikidata": "Q62831960"
+      }
+    },
+    {
+      "type": "way",
+      "id": 368638613,
+      "center": {
+        "lat": 53.2014701,
+        "lon": 5.7881727
+      },
+      "tags": {
+        "architect": "Lucas Pieters Roodbaard",
+        "leisure": "park",
+        "name": "Westerplantage",
+        "old_name": "Lieve Vrouwenpoortdwinger",
+        "start_date": "1837"
+      }
+    },
+    {
+      "type": "way",
+      "id": 376679229,
+      "center": {
+        "lat": 53.2084926,
+        "lon": 5.7931459
+      },
+      "tags": {
+        "architect": "Hendrik Copijn",
+        "heritage": "2",
+        "heritage:operator": "rce",
+        "leisure": "park",
+        "name": "Rengerspark",
+        "name:fy": "Rengerspark",
+        "ref:rce": "519900",
+        "start_date": "1906",
+        "wikidata": "Q2332137"
+      }
+    },
+    {
+      "type": "way",
+      "id": 378303883,
+      "center": {
+        "lat": 53.2078833,
+        "lon": 5.7993895
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 378303884,
+      "center": {
+        "lat": 53.2077887,
+        "lon": 5.799709
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 413763305,
+      "center": {
+        "lat": 53.2010844,
+        "lon": 5.8158579
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 413763556,
+      "center": {
+        "lat": 53.2006865,
+        "lon": 5.8147549
+      },
+      "tags": {
+        "leisure": "park",
+        "name": "Bennerpark"
+      }
+    },
+    {
+      "type": "way",
+      "id": 429911046,
+      "center": {
+        "lat": 53.1978824,
+        "lon": 5.7958597
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 431498056,
+      "center": {
+        "lat": 53.2002442,
+        "lon": 5.7935602
+      },
+      "tags": {
+        "access": "no",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 431746406,
+      "center": {
+        "lat": 53.1858246,
+        "lon": 5.789848
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 431746407,
+      "center": {
+        "lat": 53.1859514,
+        "lon": 5.7885459
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 431746425,
+      "center": {
+        "lat": 53.1865981,
+        "lon": 5.7883286
+      },
+      "tags": {
+        "access": "yes",
+        "dog": "no",
+        "landcover": "grass",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 432153877,
+      "center": {
+        "lat": 53.1980992,
+        "lon": 5.792758
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 469225761,
+      "center": {
+        "lat": 53.1855006,
+        "lon": 5.8257872
+      },
+      "tags": {
+        "access": "yes",
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 517971899,
+      "center": {
+        "lat": 53.1865054,
+        "lon": 5.7824924
+      },
+      "tags": {
+        "access": "yes",
+        "garden:type": "community",
+        "leisure": "garden",
+        "name": "Vlindertuin Nijl\u00e2n",
+        "start_date": "2014"
+      }
+    },
+    {
+      "type": "way",
+      "id": 518638554,
+      "center": {
+        "lat": 53.1950299,
+        "lon": 5.8109552
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 518639902,
+      "center": {
+        "lat": 53.1951028,
+        "lon": 5.8117235
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 519415141,
+      "center": {
+        "lat": 53.1868218,
+        "lon": 5.7840968
+      },
+      "tags": {
+        "access": "yes",
+        "dog": "no",
+        "layer": "1",
+        "leisure": "playground",
+        "playground:climbingframe": "yes",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "way",
+      "id": 520377189,
+      "center": {
+        "lat": 53.1949046,
+        "lon": 5.7922346
+      },
+      "tags": {
+        "barrier": "hedge",
+        "height": "0.8",
+        "leaf_cycle": "evergreen",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 520743424,
+      "center": {
+        "lat": 53.187754,
+        "lon": 5.8006109
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 520743443,
+      "center": {
+        "lat": 53.18728,
+        "lon": 5.8014569
+      },
+      "tags": {
+        "access": "private",
+        "garden:type": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 522876660,
+      "center": {
+        "lat": 53.204644,
+        "lon": 5.7978211
+      },
+      "tags": {
+        "access": "yes",
+        "dog": "no",
+        "leisure": "playground",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 522973155,
+      "center": {
+        "lat": 53.2044107,
+        "lon": 5.7963131
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 522973159,
+      "center": {
+        "lat": 53.2042176,
+        "lon": 5.7963315
+      },
+      "tags": {
+        "access": "private",
+        "garden:type": "residential",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 527326746,
+      "center": {
+        "lat": 53.2054484,
+        "lon": 5.8096492
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 527345064,
+      "center": {
+        "lat": 53.2084696,
+        "lon": 5.8016939
+      },
+      "tags": {
+        "leisure": "park",
+        "name": "Frans Hollanderplantsoen"
+      }
+    },
+    {
+      "type": "way",
+      "id": 527909049,
+      "center": {
+        "lat": 53.2008639,
+        "lon": 5.8045263
+      },
+      "tags": {
+        "garden:type": "residential",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 527909055,
+      "center": {
+        "lat": 53.2006719,
+        "lon": 5.8045885
+      },
+      "tags": {
+        "garden:type": "residential",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 527909056,
+      "center": {
+        "lat": 53.2005524,
+        "lon": 5.804942
+      },
+      "tags": {
+        "garden:type": "residential",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 527909057,
+      "center": {
+        "lat": 53.2006834,
+        "lon": 5.8049536
+      },
+      "tags": {
+        "garden:type": "residential",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 527909058,
+      "center": {
+        "lat": 53.200715,
+        "lon": 5.80465
+      },
+      "tags": {
+        "garden:type": "residential",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 527909060,
+      "center": {
+        "lat": 53.2008029,
+        "lon": 5.8049359
+      },
+      "tags": {
+        "garden:type": "residential",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 527909061,
+      "center": {
+        "lat": 53.2008218,
+        "lon": 5.8047734
+      },
+      "tags": {
+        "garden:type": "residential",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 530269016,
+      "center": {
+        "lat": 53.2054543,
+        "lon": 5.7798333
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 530269033,
+      "center": {
+        "lat": 53.2053476,
+        "lon": 5.7818453
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 553014589,
+      "center": {
+        "lat": 53.1951232,
+        "lon": 5.8074719
+      },
+      "tags": {
+        "access": "yes",
+        "dog": "no",
+        "landuse": "grass",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 553131430,
+      "center": {
+        "lat": 53.2007179,
+        "lon": 5.8147785
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground",
+        "surface": "grass"
+      }
+    },
+    {
+      "type": "way",
+      "id": 553834022,
+      "center": {
+        "lat": 53.1958032,
+        "lon": 5.7977961
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 556078417,
+      "center": {
+        "lat": 53.1879503,
+        "lon": 5.7831456
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 556078418,
+      "center": {
+        "lat": 53.1880086,
+        "lon": 5.7827013
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 556078419,
+      "center": {
+        "lat": 53.1876484,
+        "lon": 5.7836016
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 556078420,
+      "center": {
+        "lat": 53.187659,
+        "lon": 5.7845108
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 556078423,
+      "center": {
+        "lat": 53.1873611,
+        "lon": 5.7849391
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 556443072,
+      "center": {
+        "lat": 53.200706,
+        "lon": 5.8276474
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 556549914,
+      "center": {
+        "lat": 53.1896151,
+        "lon": 5.7982299
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 556549915,
+      "center": {
+        "lat": 53.1899607,
+        "lon": 5.7981323
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 583918401,
+      "center": {
+        "lat": 53.2029863,
+        "lon": 5.7957379
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 585216782,
+      "center": {
+        "lat": 53.1882102,
+        "lon": 5.8013178
+      },
+      "tags": {
+        "access": "private",
+        "garden:type": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 585340833,
+      "center": {
+        "lat": 53.1892476,
+        "lon": 5.80152
+      },
+      "tags": {
+        "access": "private",
+        "garden:type": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 585340834,
+      "center": {
+        "lat": 53.1892409,
+        "lon": 5.8011276
+      },
+      "tags": {
+        "access": "private",
+        "garden:type": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 585340835,
+      "center": {
+        "lat": 53.1892348,
+        "lon": 5.8007544
+      },
+      "tags": {
+        "access": "private",
+        "garden:type": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 585386886,
+      "center": {
+        "lat": 53.1893543,
+        "lon": 5.8026118
+      },
+      "tags": {
+        "access": "private",
+        "garden:type": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 585386894,
+      "center": {
+        "lat": 53.1882229,
+        "lon": 5.8061378
+      },
+      "tags": {
+        "access": "private",
+        "garden:type": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 585923314,
+      "center": {
+        "lat": 53.1898731,
+        "lon": 5.8109297
+      },
+      "tags": {
+        "leisure": "park",
+        "name": "Abbingapark",
+        "name:etymology": "Abbinga State",
+        "start_date": "1978",
+        "wikidata": "Q4284812"
+      }
+    },
+    {
+      "type": "way",
+      "id": 585959874,
+      "center": {
+        "lat": 53.1914694,
+        "lon": 5.8130406
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 586078809,
+      "center": {
+        "lat": 53.1914983,
+        "lon": 5.8117628
+      },
+      "tags": {
+        "dog": "no",
+        "landuse": "grass",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 586105856,
+      "center": {
+        "lat": 53.1921048,
+        "lon": 5.8076964
+      },
+      "tags": {
+        "access": "yes",
+        "dog": "no",
+        "leisure": "playground",
+        "name": "Husmaslot"
+      }
+    },
+    {
+      "type": "way",
+      "id": 596031638,
+      "center": {
+        "lat": 53.1963325,
+        "lon": 5.8203131
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 623400830,
+      "center": {
+        "lat": 53.20185,
+        "lon": 5.7794006
+      },
+      "tags": {
+        "leisure": "park"
+      }
+    },
+    {
+      "type": "way",
+      "id": 624032971,
+      "center": {
+        "lat": 53.1923549,
+        "lon": 5.8197874
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 624098623,
+      "center": {
+        "lat": 53.191459,
+        "lon": 5.826111
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 630360428,
+      "center": {
+        "lat": 53.1905227,
+        "lon": 5.8244912
+      },
+      "tags": {
+        "leisure": "garden",
+        "source": "streetlevel imagery"
+      }
+    },
+    {
+      "type": "way",
+      "id": 632851623,
+      "center": {
+        "lat": 53.1930718,
+        "lon": 5.7646668
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 637278941,
+      "center": {
+        "lat": 53.1982649,
+        "lon": 5.798517
+      },
+      "tags": {
+        "barrier": "hedge",
+        "height": "0.4",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 637278943,
+      "center": {
+        "lat": 53.198378,
+        "lon": 5.7984733
+      },
+      "tags": {
+        "barrier": "hedge",
+        "height": "0.4",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 639350722,
+      "center": {
+        "lat": 53.2171789,
+        "lon": 5.8044516
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 639831118,
+      "center": {
+        "lat": 53.2050505,
+        "lon": 5.79681
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 639831156,
+      "center": {
+        "lat": 53.2054912,
+        "lon": 5.7970289
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 639831157,
+      "center": {
+        "lat": 53.2055038,
+        "lon": 5.7972025
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 639831159,
+      "center": {
+        "lat": 53.2053323,
+        "lon": 5.7970801
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 639831160,
+      "center": {
+        "lat": 53.2053517,
+        "lon": 5.7973178
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 639831163,
+      "center": {
+        "lat": 53.205441,
+        "lon": 5.7971938
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 639831164,
+      "center": {
+        "lat": 53.2054328,
+        "lon": 5.7970628
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 639958734,
+      "center": {
+        "lat": 53.2041945,
+        "lon": 5.7953006
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 639958736,
+      "center": {
+        "lat": 53.2040214,
+        "lon": 5.7953424
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 640130518,
+      "center": {
+        "lat": 53.1997659,
+        "lon": 5.8020422
+      },
+      "tags": {
+        "leisure": "garden",
+        "name": "Honeysuckle Blue(s)"
+      }
+    },
+    {
+      "type": "way",
+      "id": 640567657,
+      "center": {
+        "lat": 53.2049776,
+        "lon": 5.7963432
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 640567660,
+      "center": {
+        "lat": 53.2049016,
+        "lon": 5.7961395
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 640567662,
+      "center": {
+        "lat": 53.2048248,
+        "lon": 5.7957922
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 640567665,
+      "center": {
+        "lat": 53.2047413,
+        "lon": 5.7955218
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 645439687,
+      "center": {
+        "lat": 53.1855552,
+        "lon": 5.8032902
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 649646937,
+      "center": {
+        "lat": 53.2148892,
+        "lon": 5.8086119
+      },
+      "tags": {
+        "description": "Drijvende krachten achter vele verzetsactiviteiten, georganiseerd vanuit hun woonhuis/timmerfabriek (tevens hoofdkwartier van de KP) aan de Oldegalile\u00ebn (1907-1977 / 1911-1994)",
+        "leisure": "park",
+        "name": "Harm en Annie Kingmaplantsoen"
+      }
+    },
+    {
+      "type": "way",
+      "id": 649646942,
+      "center": {
+        "lat": 53.2149828,
+        "lon": 5.8125421
+      },
+      "tags": {
+        "description": "Verzetsstrijder: koerierster, piloten- en onderduikhulp; later ook bekend als schrijver en journalist (1921\u20132010)",
+        "leisure": "park",
+        "name": "Tiny Mulderplantsoen"
+      }
+    },
+    {
+      "type": "way",
+      "id": 670936296,
+      "center": {
+        "lat": 53.1990051,
+        "lon": 5.7744085
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 680421514,
+      "center": {
+        "lat": 53.203835,
+        "lon": 5.8071817
+      },
+      "tags": {
+        "access": "yes",
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 680421515,
+      "center": {
+        "lat": 53.2044159,
+        "lon": 5.8066337
+      },
+      "tags": {
+        "leisure": "park",
+        "name": "Vijverpark"
+      }
+    },
+    {
+      "type": "way",
+      "id": 680517981,
+      "center": {
+        "lat": 53.2032308,
+        "lon": 5.8078293
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 680553488,
+      "center": {
+        "lat": 53.1870897,
+        "lon": 5.8166609
+      },
+      "tags": {
+        "dog": "no",
+        "landcover": "grass",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 680554109,
+      "center": {
+        "lat": 53.201779,
+        "lon": 5.8055281
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 681685393,
+      "center": {
+        "lat": 53.2054533,
+        "lon": 5.7902939
+      },
+      "tags": {
+        "leisure": "park",
+        "name": "Diaconessenpark"
+      }
+    },
+    {
+      "type": "way",
+      "id": 681918124,
+      "center": {
+        "lat": 53.2085914,
+        "lon": 5.7955277
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 681918126,
+      "center": {
+        "lat": 53.2088387,
+        "lon": 5.7956429
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 681918130,
+      "center": {
+        "lat": 53.2084054,
+        "lon": 5.7966434
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 681918131,
+      "center": {
+        "lat": 53.2086278,
+        "lon": 5.7966896
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 681918132,
+      "center": {
+        "lat": 53.208749,
+        "lon": 5.7964234
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 681929530,
+      "center": {
+        "lat": 53.2084698,
+        "lon": 5.7961273
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 682539842,
+      "center": {
+        "lat": 53.2122201,
+        "lon": 5.7999923
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "park",
+        "name": "Inspiratietuin"
+      }
+    },
+    {
+      "type": "way",
+      "id": 682774500,
+      "center": {
+        "lat": 53.1917198,
+        "lon": 5.8070279
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 682774502,
+      "center": {
+        "lat": 53.1917366,
+        "lon": 5.8070601
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 682774508,
+      "center": {
+        "lat": 53.1919738,
+        "lon": 5.8071795
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 683043845,
+      "center": {
+        "lat": 53.2059552,
+        "lon": 5.7936833
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 683043846,
+      "center": {
+        "lat": 53.2060294,
+        "lon": 5.7933573
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 683043847,
+      "center": {
+        "lat": 53.2058911,
+        "lon": 5.793722
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 683043848,
+      "center": {
+        "lat": 53.2060015,
+        "lon": 5.79325
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 683043849,
+      "center": {
+        "lat": 53.2059256,
+        "lon": 5.7935387
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 683043855,
+      "center": {
+        "lat": 53.2059527,
+        "lon": 5.7933987
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 683130540,
+      "center": {
+        "lat": 53.2069412,
+        "lon": 5.8049536
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 683130550,
+      "center": {
+        "lat": 53.2068137,
+        "lon": 5.8061823
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 684965934,
+      "center": {
+        "lat": 53.2093196,
+        "lon": 5.7991948
+      },
+      "tags": {
+        "access": "yes",
+        "leisure": "garden",
+        "name": "De Groene Apotheek",
+        "website": "https://www.stichtingdegroeneapotheek.nl/"
+      }
+    },
+    {
+      "type": "way",
+      "id": 685001252,
+      "center": {
+        "lat": 53.2093394,
+        "lon": 5.8125438
+      },
+      "tags": {
+        "access": "yes",
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 685042563,
+      "center": {
+        "lat": 53.2090495,
+        "lon": 5.8148884
+      },
+      "tags": {
+        "leisure": "garden",
+        "name": "Moestuin"
+      }
+    },
+    {
+      "type": "way",
+      "id": 685085541,
+      "center": {
+        "lat": 53.2046587,
+        "lon": 5.8152861
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 685112826,
+      "center": {
+        "lat": 53.2044188,
+        "lon": 5.8187524
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 685476636,
+      "center": {
+        "lat": 53.2041663,
+        "lon": 5.8110627
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 685750739,
+      "center": {
+        "lat": 53.2015073,
+        "lon": 5.8106286
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 686400662,
+      "center": {
+        "lat": 53.2122535,
+        "lon": 5.8178236
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 686400663,
+      "center": {
+        "lat": 53.2127942,
+        "lon": 5.8191171
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 686400665,
+      "center": {
+        "lat": 53.2117112,
+        "lon": 5.8165346
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 686466065,
+      "center": {
+        "lat": 53.2161949,
+        "lon": 5.8188557
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 686703848,
+      "center": {
+        "lat": 53.2117138,
+        "lon": 5.8079563
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 686946876,
+      "center": {
+        "lat": 53.2169752,
+        "lon": 5.8174207
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 687095667,
+      "center": {
+        "lat": 53.2132132,
+        "lon": 5.8087108
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 687177754,
+      "center": {
+        "lat": 53.2151608,
+        "lon": 5.8076649
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 687849854,
+      "center": {
+        "lat": 53.2181117,
+        "lon": 5.813398
+      },
+      "tags": {
+        "alt_name": "Bonkebeach",
+        "dog": "no",
+        "leisure": "park",
+        "name": "Oer de Bonke"
+      }
+    },
+    {
+      "type": "way",
+      "id": 692625459,
+      "center": {
+        "lat": 53.2107364,
+        "lon": 5.7770179
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 693076607,
+      "center": {
+        "lat": 53.2034003,
+        "lon": 5.7738918
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 704145964,
+      "center": {
+        "lat": 53.2083805,
+        "lon": 5.8098156
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 704145966,
+      "center": {
+        "lat": 53.2082862,
+        "lon": 5.8103286
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 704145970,
+      "center": {
+        "lat": 53.2066415,
+        "lon": 5.8031557
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 704145972,
+      "center": {
+        "lat": 53.2063011,
+        "lon": 5.803666
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 704145986,
+      "center": {
+        "lat": 53.206216,
+        "lon": 5.8102512
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 749547341,
+      "center": {
+        "lat": 53.1860896,
+        "lon": 5.7872336
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 750421855,
+      "center": {
+        "lat": 53.1912229,
+        "lon": 5.7946034
+      },
+      "tags": {
+        "access": "yes",
+        "dog": "no",
+        "leisure": "playground",
+        "opening_hours": "Mo-Fr 10:00-17:00; Sa-Su 11:30-17:00",
+        "operator": "Wijk- en Speeltuinvereniging Gerard Dou / Huizum-West"
+      }
+    },
+    {
+      "type": "way",
+      "id": 750441073,
+      "center": {
+        "lat": 53.1926989,
+        "lon": 5.7929835
+      },
+      "tags": {
+        "access": "yes",
+        "dog": "no",
+        "landcover": "scrub",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 750555364,
+      "center": {
+        "lat": 53.1947512,
+        "lon": 5.7963394
+      },
+      "tags": {
+        "access": "yes",
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 751681678,
+      "center": {
+        "lat": 53.2031127,
+        "lon": 5.7808607
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 752000507,
+      "center": {
+        "lat": 53.2004302,
+        "lon": 5.7786512
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 753004225,
+      "center": {
+        "lat": 53.2071221,
+        "lon": 5.783263
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground",
+        "operator": "Wijk- en speeltuinvereniging KIO"
+      }
+    },
+    {
+      "type": "way",
+      "id": 753004257,
+      "center": {
+        "lat": 53.2062246,
+        "lon": 5.7846538
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 753390986,
+      "center": {
+        "lat": 53.2068634,
+        "lon": 5.7786777
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 753502807,
+      "center": {
+        "lat": 53.2089007,
+        "lon": 5.7884649
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 757671207,
+      "center": {
+        "lat": 53.2110216,
+        "lon": 5.7726391
+      },
+      "tags": {
+        "access": "yes",
+        "dog": "no",
+        "landcover": "grass",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 794929130,
+      "center": {
+        "lat": 53.2041261,
+        "lon": 5.8287083
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 794929131,
+      "center": {
+        "lat": 53.2040552,
+        "lon": 5.8282898
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 794929132,
+      "center": {
+        "lat": 53.2042993,
+        "lon": 5.8283613
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 794929133,
+      "center": {
+        "lat": 53.204354,
+        "lon": 5.8285554
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 794929135,
+      "center": {
+        "lat": 53.2043188,
+        "lon": 5.8288937
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 807186674,
+      "center": {
+        "lat": 53.180769,
+        "lon": 5.8153698
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 807738776,
+      "center": {
+        "lat": 53.1865775,
+        "lon": 5.8080912
+      },
+      "tags": {
+        "leisure": "park",
+        "name": "Heempark Wirdumervaart"
+      }
+    },
+    {
+      "type": "way",
+      "id": 809532513,
+      "center": {
+        "lat": 53.2120106,
+        "lon": 5.7934886
+      },
+      "tags": {
+        "access": "customers",
+        "dog": "no",
+        "landcover": "grass",
+        "leisure": "playground",
+        "max_age": "6"
+      }
+    },
+    {
+      "type": "way",
+      "id": 813219695,
+      "center": {
+        "lat": 53.2072357,
+        "lon": 5.8089401
+      },
+      "tags": {
+        "dog": "no",
+        "landcover": "grass",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 813647641,
+      "center": {
+        "lat": 53.2087673,
+        "lon": 5.8214824
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 815523188,
+      "center": {
+        "lat": 53.2051923,
+        "lon": 5.7980885
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 815820486,
+      "center": {
+        "lat": 53.1953037,
+        "lon": 5.8109121
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 815820487,
+      "center": {
+        "lat": 53.1948064,
+        "lon": 5.8117087
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 815820488,
+      "center": {
+        "lat": 53.1949487,
+        "lon": 5.8113653
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 815820489,
+      "center": {
+        "lat": 53.1951389,
+        "lon": 5.8112523
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 815913131,
+      "center": {
+        "lat": 53.2030894,
+        "lon": 5.8111628
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "park"
+      }
+    },
+    {
+      "type": "way",
+      "id": 816854784,
+      "center": {
+        "lat": 53.2106325,
+        "lon": 5.8174211
+      },
+      "tags": {
+        "description": "Public playground vissenplein",
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 829982601,
+      "center": {
+        "lat": 53.2107263,
+        "lon": 5.7595058
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 830071452,
+      "center": {
+        "lat": 53.2108831,
+        "lon": 5.7643644
+      },
+      "tags": {
+        "access": "yes",
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 830071458,
+      "center": {
+        "lat": 53.211332,
+        "lon": 5.7635855
+      },
+      "tags": {
+        "access": "yes",
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 830071487,
+      "center": {
+        "lat": 53.2109687,
+        "lon": 5.7652448
+      },
+      "tags": {
+        "access": "yes",
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 830280924,
+      "center": {
+        "lat": 53.2081867,
+        "lon": 5.7634708
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 830374397,
+      "center": {
+        "lat": 53.2085738,
+        "lon": 5.7676761
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 830374398,
+      "center": {
+        "lat": 53.2085047,
+        "lon": 5.7676609
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 830374472,
+      "center": {
+        "lat": 53.2112576,
+        "lon": 5.7692772
+      },
+      "tags": {
+        "access": "yes",
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 830374482,
+      "center": {
+        "lat": 53.2081481,
+        "lon": 5.7654761
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 831860735,
+      "center": {
+        "lat": 53.1837051,
+        "lon": 5.8013345
+      },
+      "tags": {
+        "access": "yes",
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 837627563,
+      "center": {
+        "lat": 53.1880881,
+        "lon": 5.822686
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 837627567,
+      "center": {
+        "lat": 53.1890478,
+        "lon": 5.8254748
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 844836432,
+      "center": {
+        "lat": 53.2169778,
+        "lon": 5.7938368
+      },
+      "tags": {
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 849746005,
+      "center": {
+        "lat": 53.2144565,
+        "lon": 5.8037095
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 849876936,
+      "center": {
+        "lat": 53.2137584,
+        "lon": 5.8019007
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 851547460,
+      "center": {
+        "lat": 53.2197178,
+        "lon": 5.8054784
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 856934948,
+      "center": {
+        "lat": 53.2044456,
+        "lon": 5.7971716
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 868290872,
+      "center": {
+        "lat": 53.1972803,
+        "lon": 5.7897327
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 884498938,
+      "center": {
+        "lat": 53.1906908,
+        "lon": 5.8268632
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 885270124,
+      "center": {
+        "lat": 53.1892922,
+        "lon": 5.824121
+      },
+      "tags": {
+        "leisure": "park"
+      }
+    },
+    {
+      "type": "way",
+      "id": 888411363,
+      "center": {
+        "lat": 53.1877601,
+        "lon": 5.8199005
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 888612254,
+      "center": {
+        "lat": 53.1899869,
+        "lon": 5.8221266
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 888895972,
+      "center": {
+        "lat": 53.1864359,
+        "lon": 5.8151819
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 895672087,
+      "center": {
+        "lat": 53.1932768,
+        "lon": 5.7950625
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 895955375,
+      "center": {
+        "lat": 53.1908365,
+        "lon": 5.7800025
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 899581180,
+      "center": {
+        "lat": 53.1969059,
+        "lon": 5.8072394
+      },
+      "tags": {
+        "garden:type": "community",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 899581197,
+      "center": {
+        "lat": 53.1972788,
+        "lon": 5.807441
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 899581203,
+      "center": {
+        "lat": 53.1968992,
+        "lon": 5.8079237
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 900893613,
+      "center": {
+        "lat": 53.1984141,
+        "lon": 5.8154907
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 901645556,
+      "center": {
+        "lat": 53.1913928,
+        "lon": 5.8209536
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 902354526,
+      "center": {
+        "lat": 53.1911847,
+        "lon": 5.8061511
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 904723243,
+      "center": {
+        "lat": 53.213913,
+        "lon": 5.7873798
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 904723246,
+      "center": {
+        "lat": 53.2139178,
+        "lon": 5.784982
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 904785432,
+      "center": {
+        "lat": 53.2145047,
+        "lon": 5.7945857
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 904785464,
+      "center": {
+        "lat": 53.213757,
+        "lon": 5.7970675
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 904785547,
+      "center": {
+        "lat": 53.2144565,
+        "lon": 5.800508
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 905555694,
+      "center": {
+        "lat": 53.2158359,
+        "lon": 5.7834589
+      },
+      "tags": {
+        "access": "yes",
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 905555709,
+      "center": {
+        "lat": 53.2164573,
+        "lon": 5.7843677
+      },
+      "tags": {
+        "access": "yes",
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 905893271,
+      "center": {
+        "lat": 53.215885,
+        "lon": 5.785946
+      },
+      "tags": {
+        "access": "yes",
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 905893295,
+      "center": {
+        "lat": 53.2157773,
+        "lon": 5.7846816
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 906286210,
+      "center": {
+        "lat": 53.2163501,
+        "lon": 5.7988661
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 906506747,
+      "center": {
+        "lat": 53.2165146,
+        "lon": 5.7893895
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 906506748,
+      "center": {
+        "lat": 53.2163415,
+        "lon": 5.7882402
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 906506773,
+      "center": {
+        "lat": 53.2170336,
+        "lon": 5.7891609
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 910122021,
+      "center": {
+        "lat": 53.2201043,
+        "lon": 5.7796008
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 915156711,
+      "center": {
+        "lat": 53.2121589,
+        "lon": 5.8101902
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 953826496,
+      "center": {
+        "lat": 53.2188685,
+        "lon": 5.8289971
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 961060523,
+      "center": {
+        "lat": 53.2069961,
+        "lon": 5.7944854
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 987181913,
+      "center": {
+        "lat": 53.2033991,
+        "lon": 5.8122935
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 988937762,
+      "center": {
+        "lat": 53.2060946,
+        "lon": 5.8082708
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 991745148,
+      "center": {
+        "lat": 53.2011696,
+        "lon": 5.8063258
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 991745169,
+      "center": {
+        "lat": 53.2019294,
+        "lon": 5.8067314
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 992002317,
+      "center": {
+        "lat": 53.1882552,
+        "lon": 5.7750813
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1002106729,
+      "center": {
+        "lat": 53.2152856,
+        "lon": 5.8248532
+      },
+      "tags": {
+        "leisure": "garden",
+        "name": "Asgaard"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1036338112,
+      "center": {
+        "lat": 53.2068205,
+        "lon": 5.7901076
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1038717647,
+      "center": {
+        "lat": 53.2094643,
+        "lon": 5.8023194
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1043250512,
+      "center": {
+        "lat": 53.1994169,
+        "lon": 5.8104541
+      },
+      "tags": {
+        "garden:type": "community",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1043529742,
+      "center": {
+        "lat": 53.2067739,
+        "lon": 5.791939
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1043659166,
+      "center": {
+        "lat": 53.212871,
+        "lon": 5.7786947
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1044818484,
+      "center": {
+        "lat": 53.2031456,
+        "lon": 5.7919543
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1044818485,
+      "center": {
+        "lat": 53.2033175,
+        "lon": 5.7918306
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1044818486,
+      "center": {
+        "lat": 53.203372,
+        "lon": 5.7921252
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1089453165,
+      "center": {
+        "lat": 53.1890601,
+        "lon": 5.8053504
+      },
+      "tags": {
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1094119312,
+      "center": {
+        "lat": 53.2094659,
+        "lon": 5.7816713
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1133548332,
+      "center": {
+        "lat": 53.2024974,
+        "lon": 5.7950931
+      },
+      "tags": {
+        "access": "customers",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1163112286,
+      "center": {
+        "lat": 53.1932207,
+        "lon": 5.7816173
+      },
+      "tags": {
+        "access": "yes",
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1183390540,
+      "center": {
+        "lat": 53.2168746,
+        "lon": 5.8209085
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1188087608,
+      "center": {
+        "lat": 53.2110426,
+        "lon": 5.7803872
+      },
+      "tags": {
+        "access": "private",
+        "garden:type": "residential",
+        "leisure": "garden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1296931958,
+      "center": {
+        "lat": 53.2165622,
+        "lon": 5.8222071
+      },
+      "tags": {
+        "dog": "no",
+        "leisure": "playground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1401781312,
+      "center": {
+        "lat": 53.1984502,
+        "lon": 5.796179
+      },
+      "tags": {
+        "leisure": "park"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1426217288,
+      "center": {
+        "lat": 53.2034173,
+        "lon": 5.7741336
+      },
+      "tags": {
+        "leisure": "park",
+        "name": "Sara Burgerhartplantsoen",
+        "name:etymology": "Historie van mejuffrouw Sara Burgerhart"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1441863594,
+      "center": {
+        "lat": 53.2061003,
+        "lon": 5.8187142
+      },
+      "tags": {
+        "leisure": "garden",
+        "note": "Ma\u00efs en bloemen vormen de contouren van de nieuwe bebouwing."
+      }
+    },
+    {
+      "type": "way",
+      "id": 1491614463,
+      "center": {
+        "lat": 53.1972298,
+        "lon": 5.7778876
+      },
+      "tags": {
+        "access": "private",
+        "barrier": "fence",
+        "leisure": "playground"
+      }
+    }
+  ]
+}

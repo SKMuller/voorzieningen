@@ -1,0 +1,4221 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172517,
+          561753
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"Schuttersveld\"",
+        "type": "Atletiek",
+        "naam_vereniging": "A.V. Horror",
+        "website__url_": "www.avhorror.nl",
+        "woonplaats": "Sneek",
+        "straatnaam": "Thomas Zandstrastraat",
+        "huisnummer": 1,
+        "huisletter": null,
+        "postcode": "8602CW",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 1
+      },
+      "bbox": [
+        172517,
+        561753,
+        172517,
+        561753
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172572,
+          561816
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"Schuttersveld\"",
+        "type": "Korfbal",
+        "naam_vereniging": "K.V. Waterpoort",
+        "website__url_": "www.waterpoort-sneek.nl",
+        "woonplaats": "Sneek",
+        "straatnaam": "Thomas Zandstrastraat",
+        "huisnummer": 1,
+        "huisletter": null,
+        "postcode": "8602CW",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 2
+      },
+      "bbox": [
+        172572,
+        561816,
+        172572,
+        561816
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172330,
+          561956
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"Schuttersveld\"",
+        "type": "Skeeleren",
+        "naam_vereniging": "Schaats- en skeelervereniging \"De IJsster\"",
+        "website__url_": "www.ijsster.nl",
+        "woonplaats": "Sneek",
+        "straatnaam": "Thomas Zandstrastraat",
+        "huisnummer": 1,
+        "huisletter": null,
+        "postcode": "8602CW",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 3
+      },
+      "bbox": [
+        172330,
+        561956,
+        172330,
+        561956
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172490,
+          561976
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"Schuttersveld\"",
+        "type": "Voetbal",
+        "naam_vereniging": "V.V. Waterpoortboys",
+        "website__url_": "www.waterpoortboys.nl",
+        "woonplaats": "Sneek",
+        "straatnaam": "Thomas Zandstrastraat",
+        "huisnummer": 1,
+        "huisletter": null,
+        "postcode": "8602CW",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 4
+      },
+      "bbox": [
+        172490,
+        561976,
+        172490,
+        561976
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172373,
+          561843
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"Schuttersveld\"",
+        "type": "Rugby",
+        "naam_vereniging": "Rugbyclub Sneek",
+        "website__url_": "www.facebook.com/rugbyclubsneek/?locale=nl_NL",
+        "woonplaats": "Sneek",
+        "straatnaam": "Thomas Zandstrastraat",
+        "huisnummer": 1,
+        "huisletter": null,
+        "postcode": "8602CW",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 5
+      },
+      "bbox": [
+        172373,
+        561843,
+        172373,
+        561843
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172295,
+          561916
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"Schuttersveld\"",
+        "type": "Wielrennen",
+        "naam_vereniging": "W.V. Snits",
+        "website__url_": "www.wvsnits.nl",
+        "woonplaats": "Sneek",
+        "straatnaam": "Thomas Zandstrastraat",
+        "huisnummer": 1,
+        "huisletter": null,
+        "postcode": "8602CW",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 6
+      },
+      "bbox": [
+        172295,
+        561916,
+        172295,
+        561916
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172400,
+          561802
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpartk \"Schuttersveld\"",
+        "type": "Survival",
+        "naam_vereniging": "Swingover Sneek",
+        "website__url_": "www.swingoversneek.nl/",
+        "woonplaats": "Sneek",
+        "straatnaam": "Thomas Zandstrastraat",
+        "huisnummer": 2,
+        "huisletter": null,
+        "postcode": "8602CW",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 7
+      },
+      "bbox": [
+        172400,
+        561802,
+        172400,
+        561802
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172433,
+          561841
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpartk \"Schuttersveld\"",
+        "type": "Beachvolleybal",
+        "naam_vereniging": "Beachvolleybalvereniging Sneek",
+        "website__url_": "www.beachvolleybalsneek.nl/",
+        "woonplaats": "Sneek",
+        "straatnaam": "Thomas Zandstrastraat",
+        "huisnummer": 2,
+        "huisletter": null,
+        "postcode": "8602CW",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 8
+      },
+      "bbox": [
+        172433,
+        561841,
+        172433,
+        561841
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172756,
+          559102
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"Tinga\"",
+        "type": "Hockey",
+        "naam_vereniging": "SMHC (Sneeker Mixed Hockey Club)",
+        "website__url_": "www.hockeysneek.nl",
+        "woonplaats": "Sneek ",
+        "straatnaam": "Molenkrite ",
+        "huisnummer": 130,
+        "huisletter": null,
+        "postcode": "8608XK",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 9
+      },
+      "bbox": [
+        172756,
+        559102,
+        172756,
+        559102
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.10",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172702,
+          559147
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"Tinga\"",
+        "type": "Tennis",
+        "naam_vereniging": "S.L.T.C. De Vliegende Bal",
+        "website__url_": "www.devliegendebal.nl",
+        "woonplaats": "Sneek",
+        "straatnaam": "Molenkrite ",
+        "huisnummer": 130,
+        "huisletter": null,
+        "postcode": "8608XK",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 10
+      },
+      "bbox": [
+        172702,
+        559147,
+        172702,
+        559147
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.11",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172750,
+          559284
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"Tinga\"",
+        "type": "Voetbal",
+        "naam_vereniging": "V.V. Sneek Wit-Zwart",
+        "website__url_": "www.vvsneekwitzwart.nl/",
+        "woonplaats": "Sneek",
+        "straatnaam": "Molenkrite ",
+        "huisnummer": 132,
+        "huisletter": null,
+        "postcode": "8608XK",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 11
+      },
+      "bbox": [
+        172750,
+        559284,
+        172750,
+        559284
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.12",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174022,
+          559842
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"Zuidersportpark\"",
+        "type": "Voetbal",
+        "naam_vereniging": "O.N.S. Sneek",
+        "website__url_": "www.onssneek.nl/",
+        "woonplaats": "Sneek",
+        "straatnaam": "Alexanderstraat",
+        "huisnummer": 2,
+        "huisletter": null,
+        "postcode": "8606VP",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 12
+      },
+      "bbox": [
+        174022,
+        559842,
+        174022,
+        559842
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.13",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          173997,
+          561025
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"Leeuwarderweg\"",
+        "type": "Voetbal",
+        "naam_vereniging": "L.S.C. 1890",
+        "website__url_": "www.lsc1890.nl",
+        "woonplaats": "Sneek",
+        "straatnaam": "Leeuwarderweg ",
+        "huisnummer": 52,
+        "huisletter": null,
+        "postcode": "8605AJ",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 13
+      },
+      "bbox": [
+        173997,
+        561025,
+        173997,
+        561025
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.14",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174104,
+          561007
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"Leeuwarderweg\"",
+        "type": "Kaatsen",
+        "naam_vereniging": "Kaatsvereniging Sneek",
+        "website__url_": "www.facebook.com/people/Kaatsvereniging-Sneek/pfbid0F4QDtdSn7NPGJ7GJjESwxomJ3tkA96jw2VSHQEKvHyALVfw4i1XVtZCnGA2UCMefl/",
+        "woonplaats": "Sneek",
+        "straatnaam": "Leeuwarderweg ",
+        "huisnummer": 52,
+        "huisletter": null,
+        "postcode": "8602CW",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 14
+      },
+      "bbox": [
+        174104,
+        561007,
+        174104,
+        561007
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.15",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172828,
+          562223
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Tennispark \"Nomi\"",
+        "type": "Tennis",
+        "naam_vereniging": "NOMI",
+        "website__url_": "www.nomi-sneek.nl",
+        "woonplaats": "Sneek",
+        "straatnaam": "Pim Mulierstraat ",
+        "huisnummer": 3,
+        "huisletter": null,
+        "postcode": "8602CL",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 15
+      },
+      "bbox": [
+        172828,
+        562223,
+        172828,
+        562223
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.16",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          173877,
+          559851
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Jeu de Boulesaccommodatie \"La Boule au But\"",
+        "type": "Jeu de Boules",
+        "naam_vereniging": "La Boule au But",
+        "website__url_": "www.labouleaubut.nl",
+        "woonplaats": "Sneek",
+        "straatnaam": "Johan Willem Frisostraat",
+        "huisnummer": 114,
+        "huisletter": null,
+        "postcode": "8606XH",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 16
+      },
+      "bbox": [
+        173877,
+        559851,
+        173877,
+        559851
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.17",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172688,
+          560260
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Roeiaccommodatie \"De Geeuw\"",
+        "type": "Roeien",
+        "naam_vereniging": "Roeivereniging de Geeuw Sneek",
+        "website__url_": "www.degeeuw.nl",
+        "woonplaats": "Sneek",
+        "straatnaam": "Malta",
+        "huisnummer": 1,
+        "huisletter": "A",
+        "postcode": "8604VM",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 17
+      },
+      "bbox": [
+        172688,
+        560260,
+        172688,
+        560260
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.18",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          160887,
+          571786
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"De Bining\"",
+        "type": "Voetbal",
+        "naam_vereniging": "V.V. Arum",
+        "website__url_": "www.vvarum.nl",
+        "woonplaats": "Arum",
+        "straatnaam": "Sportlaan ",
+        "huisnummer": 7,
+        "huisletter": "B",
+        "postcode": "8822VM",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 18
+      },
+      "bbox": [
+        160887,
+        571786,
+        160887,
+        571786
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.19",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          160906,
+          571720
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"De Bining\"",
+        "type": "Kaatsen",
+        "naam_vereniging": "K.V. Willem Westra",
+        "website__url_": "www.kvwillemwestra.nl",
+        "woonplaats": "Arum",
+        "straatnaam": "Sportlaan ",
+        "huisnummer": 7,
+        "huisletter": null,
+        "postcode": "8822VM",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 19
+      },
+      "bbox": [
+        160906,
+        571720,
+        160906,
+        571720
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.20",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          160873,
+          571652
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"De Bining\"",
+        "type": "Multifunctionele sportplek",
+        "naam_vereniging": null,
+        "website__url_": null,
+        "woonplaats": "Arum",
+        "straatnaam": "Sportlaan ",
+        "huisnummer": 7,
+        "huisletter": null,
+        "postcode": "8822VM",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 20
+      },
+      "bbox": [
+        160873,
+        571652,
+        160873,
+        571652
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.21",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          164601,
+          559342
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"Blauwhuis\"",
+        "type": "Voetbal",
+        "naam_vereniging": "V.V. Blauwhuis",
+        "website__url_": "vvblauwhuis.nl/home",
+        "woonplaats": "Blauwhuis",
+        "straatnaam": "Gerben Rijpmastrjitte ",
+        "huisnummer": 6,
+        "huisletter": null,
+        "postcode": "8615LJ",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 21
+      },
+      "bbox": [
+        164601,
+        559342,
+        164601,
+        559342
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.22",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          164682,
+          564027
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"Het Bolwerk\"",
+        "type": "Voetbal",
+        "naam_vereniging": "SC Bolsward",
+        "website__url_": "www.scbolsward.nl",
+        "woonplaats": "Bolsward",
+        "straatnaam": "Bolwerkplein",
+        "huisnummer": 2,
+        "huisletter": null,
+        "postcode": "8701XE",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 22
+      },
+      "bbox": [
+        164682,
+        564027,
+        164682,
+        564027
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.23",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          164672,
+          564012
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"Het Bolwerk\"",
+        "type": "Korfbal",
+        "naam_vereniging": "K.V. Westergo",
+        "website__url_": "www.kvwestergo.nl",
+        "woonplaats": "Bolsward",
+        "straatnaam": "Bolwerkplein",
+        "huisnummer": 7,
+        "huisletter": null,
+        "postcode": "8701XE",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 23
+      },
+      "bbox": [
+        164672,
+        564012,
+        164672,
+        564012
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.24",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          164761,
+          564008
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"Het Bolwerk\"",
+        "type": "Skeerlerbaan/IJsbaan",
+        "naam_vereniging": "IJsvereniging Bolsward",
+        "website__url_": "www.ijsverenigingbolsward.nl",
+        "woonplaats": "Bolsward",
+        "straatnaam": "Bolwerkplein",
+        "huisnummer": 2,
+        "huisletter": null,
+        "postcode": "8701XE",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 24
+      },
+      "bbox": [
+        164761,
+        564008,
+        164761,
+        564008
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.25",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          164720,
+          564053
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"Het Bolwerk\"",
+        "type": "Beachvolleybal",
+        "naam_vereniging": "Beachvolleybal Bolsward",
+        "website__url_": "www.vcbolsward.nl/index.php/beachvolleybal/",
+        "woonplaats": "Bolsward",
+        "straatnaam": "Bolwerkplein",
+        "huisnummer": 2,
+        "huisletter": null,
+        "postcode": "8701XE",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 25
+      },
+      "bbox": [
+        164720,
+        564053,
+        164720,
+        564053
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.26",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          164500,
+          564272
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"Het Bolwerk\"",
+        "type": "Tennis",
+        "naam_vereniging": "De drie posten",
+        "website__url_": "www.dedrieposten.nl",
+        "woonplaats": "Bolsward",
+        "straatnaam": "Hoog Bolwerk",
+        "huisnummer": 18,
+        "huisletter": null,
+        "postcode": "8701HX",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 26
+      },
+      "bbox": [
+        164500,
+        564272,
+        164500,
+        564272
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.27",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          163688,
+          563782
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"Het Oordje\"",
+        "type": "Kaatsen",
+        "naam_vereniging": "K.V. Bolsward",
+        "website__url_": "www.kvbolsward.nl",
+        "woonplaats": "Bolsward",
+        "straatnaam": "Oordje ",
+        "huisnummer": 4,
+        "huisletter": null,
+        "postcode": "8701WC",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 27
+      },
+      "bbox": [
+        163688,
+        563782,
+        163688,
+        563782
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.28",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175662,
+          566762
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Kaatsveld \"Boazum\"",
+        "type": "Kaatsen",
+        "naam_vereniging": "KF Boazum",
+        "website__url_": "www.knkb.nl/vereniging/kv-boazum",
+        "woonplaats": "Boazum",
+        "straatnaam": "Waltawei",
+        "huisnummer": 41,
+        "huisletter": null,
+        "postcode": "8635MZ",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 28
+      },
+      "bbox": [
+        175662,
+        566762,
+        175662,
+        566762
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.29",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174352,
+          569512
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Kaatsveld \"de Terp\"",
+        "type": "Kaatsen",
+        "naam_vereniging": "Keatsferiening De Twa Doarpen",
+        "website__url_": "www.facebook.com/KF-De-Twa-Doarpen-Wiuwert-Britswert-1047876585288798/",
+        "woonplaats": "Britswert",
+        "straatnaam": "Terp ",
+        "huisnummer": 3,
+        "huisletter": null,
+        "postcode": "8636VB",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 29
+      },
+      "bbox": [
+        174352,
+        569512,
+        174352,
+        569512
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.30",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          165695,
+          566475
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Kaatsveld \"Burgwerd\"",
+        "type": "Kaatsen",
+        "naam_vereniging": "K.V. Sparta",
+        "website__url_": "www.facebook.com/p/KV-Sparta-Burgwerd-100054238041448/",
+        "woonplaats": "Burgwerd",
+        "straatnaam": "Doniaweg",
+        "huisnummer": null,
+        "huisletter": null,
+        "postcode": "8742KS",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 30
+      },
+      "bbox": [
+        165695,
+        566475,
+        165695,
+        566475
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.31",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          165695,
+          566475
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Kaatsveld \"Cornwerd\"",
+        "type": "Kaatsen",
+        "naam_vereniging": "K.V. Meiinoar Ien",
+        "website__url_": "www.facebook.com/kvmeiinoarien.cornwerd.1",
+        "woonplaats": "Cornwerd",
+        "straatnaam": "Dorpsweg",
+        "huisnummer": null,
+        "huisletter": null,
+        "postcode": "8753JC",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 31
+      },
+      "bbox": [
+        165695,
+        566475,
+        165695,
+        566475
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.32",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          178079,
+          569480
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Kaatsveld \"de Tysker\"",
+        "type": "Kaatsen",
+        "naam_vereniging": "KF Easterwierrum",
+        "website__url_": "www.facebook.com/KeatsferieningEasterwierrum/?locale=nl_NL",
+        "woonplaats": "Easterwierrum",
+        "straatnaam": "Skuorreh\u00f4fwei",
+        "huisnummer": 2,
+        "huisletter": "A",
+        "postcode": "9021CE",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 32
+      },
+      "bbox": [
+        178079,
+        569480,
+        178079,
+        569480
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.33",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          159940,
+          563155
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Kaatsveld \"De Boppeslach\"",
+        "type": "Kaatsen",
+        "naam_vereniging": "K.V. Exmorra",
+        "website__url_": "www.kvexmorra.nl/HomeNieuws/",
+        "woonplaats": "Exmorra",
+        "straatnaam": "Dominee Wilh. A Brakelstraat ",
+        "huisnummer": null,
+        "huisletter": null,
+        "postcode": "8759LL",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 33
+      },
+      "bbox": [
+        159940,
+        563155,
+        159940,
+        563155
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.34",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          165695,
+          566475
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Kaatsveld \"Folsgare\"",
+        "type": "Kaatsen",
+        "naam_vereniging": "K.F. Yn 'e Lijte Folsgeare",
+        "website__url_": "www.kffolsgare.nl",
+        "woonplaats": "Folsgare",
+        "straatnaam": "Folsgearsterleane",
+        "huisnummer": 2,
+        "huisletter": "a",
+        "postcode": "8773KR",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 34
+      },
+      "bbox": [
+        165695,
+        566475,
+        165695,
+        566475
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.35",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          156825,
+          558930
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Kaatsveld \"Gaast\"",
+        "type": "Kaatsen",
+        "naam_vereniging": "\"Trije yn Ien\" Gaast/Ferwoude",
+        "website__url_": "www.facebook.com/KvTrijeYnIen/?locale=nl_NL",
+        "woonplaats": "Gaast",
+        "straatnaam": "Boerestreek",
+        "huisnummer": null,
+        "huisletter": null,
+        "postcode": "8757JS",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 35
+      },
+      "bbox": [
+        156825,
+        558930,
+        156825,
+        558930
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.36",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175523,
+          562989
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Kaatsveld \"oude Finne\"",
+        "type": "Kaatsen",
+        "naam_vereniging": "K.V. De Lege Gea\u00ebn",
+        "website__url_": "www.kfdlg.nl/",
+        "woonplaats": "Go\u00ebnga",
+        "straatnaam": "Boppeslach",
+        "huisnummer": 12,
+        "huisletter": "A",
+        "postcode": "8628EK",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 36
+      },
+      "bbox": [
+        175523,
+        562989,
+        175523,
+        562989
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.37",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          167214,
+          564543
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Kaatsveld \"Hartwerd\"",
+        "type": "Kaatsen",
+        "naam_vereniging": "K.V. Spui yn'e want",
+        "website__url_": "www.hartwerd.com/kaatsvereninging-spui-yn-e-want/",
+        "woonplaats": "Hartwerd",
+        "straatnaam": "Middelzeedijk",
+        "huisnummer": null,
+        "huisletter": null,
+        "postcode": "8741KD",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 37
+      },
+      "bbox": [
+        167214,
+        564543,
+        167214,
+        564543
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.38",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          169708,
+          554276
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"Heech\"",
+        "type": "Voetbal",
+        "naam_vereniging": "V.V. Heeg",
+        "website__url_": "www.vvheeg.nl",
+        "woonplaats": "Heeg",
+        "straatnaam": "De Skatting",
+        "huisnummer": 1,
+        "huisletter": "A",
+        "postcode": "8621BT",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 38
+      },
+      "bbox": [
+        169708,
+        554276,
+        169708,
+        554276
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.39",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          169700,
+          554365
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"Heech\"",
+        "type": "Tennis",
+        "naam_vereniging": "Tennisvereniging Net Yn 't Net",
+        "website__url_": "www.tennisheeg.nl",
+        "woonplaats": "Heeg",
+        "straatnaam": "De Skatting",
+        "huisnummer": 1,
+        "huisletter": "B",
+        "postcode": "8621BT",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 39
+      },
+      "bbox": [
+        169700,
+        554365,
+        169700,
+        554365
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.40",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          156138,
+          550628
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"De Meenskar\"",
+        "type": "Voetbal",
+        "naam_vereniging": "S.V. Hielpen",
+        "website__url_": "www.svhielpen.nl/index.php",
+        "woonplaats": "Hindeloopen",
+        "straatnaam": "'t Oost",
+        "huisnummer": 26,
+        "huisletter": null,
+        "postcode": "8713JP",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 40
+      },
+      "bbox": [
+        156138,
+        550628,
+        156138,
+        550628
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.41",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172420,
+          555045
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"Oan 't Far\"",
+        "type": "Voetbal",
+        "naam_vereniging": "V.V. HJSC ",
+        "website__url_": "www.hjsc.nl",
+        "woonplaats": "Hommerts",
+        "straatnaam": "Jeltewei",
+        "huisnummer": 96,
+        "huisletter": null,
+        "postcode": "8622XV",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 41
+      },
+      "bbox": [
+        172420,
+        555045,
+        172420,
+        555045
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.42",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172420,
+          555043
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"Oan 't Far\"",
+        "type": "Kaatsen",
+        "naam_vereniging": "K.V. De Boppeslach",
+        "website__url_": "www.deboppeslach.nl",
+        "woonplaats": "Hommerts",
+        "straatnaam": "Jeltewei",
+        "huisnummer": 96,
+        "huisletter": null,
+        "postcode": "8622XV",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 42
+      },
+      "bbox": [
+        172420,
+        555043,
+        172420,
+        555043
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.43",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          171162,
+          558304
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"De Utherne\"",
+        "type": "Voetbal",
+        "naam_vereniging": "V.V. IJVC",
+        "website__url_": "www.ijvc.nl",
+        "woonplaats": "IJlst ",
+        "straatnaam": "De Dassenboarch ",
+        "huisnummer": 25,
+        "huisletter": null,
+        "postcode": "8651CB",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 43
+      },
+      "bbox": [
+        171162,
+        558304,
+        171162,
+        558304
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.44",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          171174,
+          558399
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"De Utherne\"",
+        "type": "Kaatsen",
+        "naam_vereniging": "K.V. Nije Moed",
+        "website__url_": "www.nyemoed.nl",
+        "woonplaats": "IJlst ",
+        "straatnaam": "De Dassenboarch ",
+        "huisnummer": 25,
+        "huisletter": null,
+        "postcode": "8651CB",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 44
+      },
+      "bbox": [
+        171174,
+        558399,
+        171174,
+        558399
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.45",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          171243,
+          558431
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Tennispark \"De Terp\"",
+        "type": "Tennis",
+        "naam_vereniging": "Lawn Tennis Club IJlst",
+        "website__url_": "www.ltc-ijlst.nl",
+        "woonplaats": "IJlst ",
+        "straatnaam": "De Dassenboarch ",
+        "huisnummer": 25,
+        "huisletter": null,
+        "postcode": "8651CB",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 45
+      },
+      "bbox": [
+        171243,
+        558431,
+        171243,
+        558431
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.46",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          171073,
+          557938
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Fierljepaccommodatie \"Watte Abma Sk\u00e2nsen\"",
+        "type": "Fierljeppen",
+        "naam_vereniging": "Fierljepferiening Drylts e.o.",
+        "website__url_": "www.fierljeppenijlst.nl",
+        "woonplaats": "IJlst",
+        "straatnaam": "Sudergoweg",
+        "huisnummer": 1,
+        "huisletter": "C",
+        "postcode": "8651NE",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 46
+      },
+      "bbox": [
+        171073,
+        557938,
+        171073,
+        557938
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.47",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          162647,
+          551304
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Fierljepaccommodatie \"It Heidenskip\"",
+        "type": "Fierljeppen",
+        "naam_vereniging": "Fierljepferiening It Heidenskip",
+        "website__url_": "www.fierljeppe.nl",
+        "woonplaats": "It Heidenskip",
+        "straatnaam": "Br\u00e2nburren",
+        "huisnummer": 26,
+        "huisletter": "A",
+        "postcode": "8724LH",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 47
+      },
+      "bbox": [
+        162647,
+        551304,
+        162647,
+        551304
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.48",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          171949,
+          568303
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Kaatsveld \"itens\"",
+        "type": "Kaatsen",
+        "naam_vereniging": "Keatsferiening Itens e.o.",
+        "website__url_": "www.de4doarpen.nl/kaatsvereniging/",
+        "woonplaats": "Itens",
+        "straatnaam": "Tsjerkebuorren",
+        "huisnummer": 7,
+        "huisletter": null,
+        "postcode": "8735HM",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 48
+      },
+      "bbox": [
+        171949,
+        568303,
+        171949,
+        568303
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.49",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          158270,
+          572888
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Kaatsveld \"Pier's Stee\"",
+        "type": "Kaatsen",
+        "naam_vereniging": "K.V. De Helfrichs",
+        "website__url_": "www.facebook.com/kaatsvereniging.dehelfrichs",
+        "woonplaats": "Kimswerd",
+        "straatnaam": "Harlingerweg ",
+        "huisnummer": 26,
+        "huisletter": "A",
+        "postcode": "8821LC",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 49
+      },
+      "bbox": [
+        158270,
+        572888,
+        158270,
+        572888
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.50",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          159573,
+          547603
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"De S\u00e2ndobbe\"",
+        "type": "Voetbal",
+        "naam_vereniging": "Oeverzwaluwen",
+        "website__url_": "www.oeverzwaluwen-voetbal.nl",
+        "woonplaats": "Koudum",
+        "straatnaam": "Ds. L. Tinholtstraat ",
+        "huisnummer": 5,
+        "huisletter": null,
+        "postcode": "8723CW",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 50
+      },
+      "bbox": [
+        159573,
+        547603,
+        159573,
+        547603
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.51",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          159508,
+          547658
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Beachvolleybalveld",
+        "type": "Beachvolleybal",
+        "naam_vereniging": "Beachvolleybal Koudum",
+        "website__url_": null,
+        "woonplaats": "Koudum",
+        "straatnaam": "Ds. L. Tinholtstraat ",
+        "huisnummer": 1,
+        "huisletter": null,
+        "postcode": "8723CW",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 51
+      },
+      "bbox": [
+        159508,
+        547658,
+        159508,
+        547658
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.52",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          159548,
+          547340
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Tennispark \"Overzwaluwen\"",
+        "type": "Tennis",
+        "naam_vereniging": "Oeverzwaluwen Tennis",
+        "website__url_": "http://www.volleybal.oeverzwaluwen.nl/",
+        "woonplaats": "Koudum",
+        "straatnaam": "Galamalaan",
+        "huisnummer": 2,
+        "huisletter": null,
+        "postcode": "8723CT",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 52
+      },
+      "bbox": [
+        159548,
+        547340,
+        159548,
+        547340
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.53",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          167376,
+          570289
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Kaatsveld \"Kubaard\"",
+        "type": "Kaatsen",
+        "naam_vereniging": "Keatsferiening 'Us Nocht'",
+        "website__url_": "www.facebook.com/kvusnocht/",
+        "woonplaats": "Kubaard",
+        "straatnaam": "Tsjerkebuorren",
+        "huisnummer": null,
+        "huisletter": null,
+        "postcode": "8732ED",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 53
+      },
+      "bbox": [
+        167376,
+        570289,
+        167376,
+        570289
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.54",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          164695,
+          571121
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Kaatsveld \"Lollum\"",
+        "type": "Kaatsen",
+        "naam_vereniging": "Kaatsvereniging Meiinoar Ien",
+        "website__url_": "www.lollum-waaksens.nl/verenigingen",
+        "woonplaats": "Lollum",
+        "straatnaam": "Schoolbuurt",
+        "huisnummer": 8,
+        "huisletter": null,
+        "postcode": "8823SP",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 54
+      },
+      "bbox": [
+        164695,
+        571121,
+        164695,
+        571121
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.55",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          156618,
+          563284
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"De Braak\"",
+        "type": "Voetbal",
+        "naam_vereniging": "V.V. Makkum",
+        "website__url_": "www.vvmakkum.nl",
+        "woonplaats": "Makkum",
+        "straatnaam": "Suderseewei ",
+        "huisnummer": 1,
+        "huisletter": null,
+        "postcode": "8754GK",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 55
+      },
+      "bbox": [
+        156618,
+        563284,
+        156618,
+        563284
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.56",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          156117,
+          563627
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Tennispark \"Makkum\"",
+        "type": "Tennis",
+        "naam_vereniging": "Tennisvereniging Makkum",
+        "website__url_": "www.tennismakkum.nl",
+        "woonplaats": "Makkum",
+        "straatnaam": "Klipperstraat ",
+        "huisnummer": 23,
+        "huisletter": null,
+        "postcode": "8754AT",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 56
+      },
+      "bbox": [
+        156117,
+        563627,
+        156117,
+        563627
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.57",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          156089,
+          563701
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Keatsl\u00e2n \"De Seize\"",
+        "type": "Kaatsen",
+        "naam_vereniging": "Kaatsvereniging Makkum",
+        "website__url_": "www.kv-makkum.nl",
+        "woonplaats": "Makkum",
+        "straatnaam": "Klipperstraat ",
+        "huisnummer": 25,
+        "huisletter": null,
+        "postcode": "8754AT",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 57
+      },
+      "bbox": [
+        156089,
+        563701,
+        156089,
+        563701
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.58",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          167384,
+          562727
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"Zweitse Huitema\"",
+        "type": "Voetbal",
+        "naam_vereniging": "V.V. Nijland",
+        "website__url_": "www.vvnijland.nl",
+        "woonplaats": "Nijland",
+        "straatnaam": "Hendrik Pollemastraat",
+        "huisnummer": 2,
+        "huisletter": null,
+        "postcode": "8771RT",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 58
+      },
+      "bbox": [
+        167384,
+        562727,
+        167384,
+        562727
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.59",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          167377,
+          562769
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Tennispark \"it Tramhuisje\"",
+        "type": "Tennis",
+        "naam_vereniging": "T.V. Tramhuisje",
+        "website__url_": "www.facebook.com/tramhuisje/?locale=nl_NL",
+        "woonplaats": "Nijland",
+        "straatnaam": "Tramstrjitte ",
+        "huisnummer": 2,
+        "huisletter": "B",
+        "postcode": "8771RS",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 59
+      },
+      "bbox": [
+        167377,
+        562769,
+        167377,
+        562769
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.60",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          170816,
+          567823
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"De skoalleseize\"",
+        "type": "Kaatsen",
+        "naam_vereniging": "KF Easterein",
+        "website__url_": "www.kfeasterein.nl/",
+        "woonplaats": "Easterein",
+        "straatnaam": "t Heechhiem",
+        "huisnummer": 11,
+        "huisletter": null,
+        "postcode": "8734GS",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 60
+      },
+      "bbox": [
+        170816,
+        567823,
+        170816,
+        567823
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.61",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          170816,
+          567871
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"De skoalleseize\"",
+        "type": "Voetbal",
+        "naam_vereniging": "Voetbalvereniging SDS",
+        "website__url_": "www.vv-sds.nl",
+        "woonplaats": "Easterein",
+        "straatnaam": "t Heechhiem",
+        "huisnummer": 7,
+        "huisletter": null,
+        "postcode": "8734GS",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 61
+      },
+      "bbox": [
+        170816,
+        567871,
+        170816,
+        567871
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.62",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          170781,
+          567979
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Tennispark \"Smash\"",
+        "type": "Tennis",
+        "naam_vereniging": "Tennisvereniging Smash",
+        "website__url_": "www.tvsmash-easterein.nl/",
+        "woonplaats": "Easterein",
+        "straatnaam": "Stittenserleane",
+        "huisnummer": 29,
+        "huisletter": "A",
+        "postcode": "8734HC",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 62
+      },
+      "bbox": [
+        170781,
+        567979,
+        170781,
+        567979
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.63",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175374,
+          558468
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"De Bou\"",
+        "type": "Voetbal",
+        "naam_vereniging": "Top '63",
+        "website__url_": "www.top63.com",
+        "woonplaats": "Oppenhuizen",
+        "straatnaam": "De Bou ",
+        "huisnummer": 39,
+        "huisletter": null,
+        "postcode": "8625JB",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 63
+      },
+      "bbox": [
+        175374,
+        558468,
+        175374,
+        558468
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.64",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175623,
+          558182
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Tennispark \"Oppenhuizen\"",
+        "type": "Tennis",
+        "naam_vereniging": "TC Oppenhuizen",
+        "website__url_": "www.tcoppenhuizen.nl",
+        "woonplaats": "Oppenhuizen",
+        "straatnaam": "Zeino van Burmaniastrjitte",
+        "huisnummer": 14,
+        "huisletter": null,
+        "postcode": "8625HW",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 64
+      },
+      "bbox": [
+        175623,
+        558182,
+        175623,
+        558182
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.65",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          166157,
+          556044
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"It Joo",
+        "type": "Voetbal",
+        "naam_vereniging": "V.V. Oudega",
+        "website__url_": "www.vvoudega.nl",
+        "woonplaats": "Oudega SWF",
+        "straatnaam": "De Joodyk ",
+        "huisnummer": 2,
+        "huisletter": null,
+        "postcode": "8614JK",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 65
+      },
+      "bbox": [
+        166157,
+        556044,
+        166157,
+        556044
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.66",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          178059,
+          559707
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Zeilcentrum \"Starteiland\"",
+        "type": "Zeilen",
+        "naam_vereniging": "Koninklijke Watersport Vereniging",
+        "website__url_": "www.kws-sneek.nl",
+        "woonplaats": "Offingawier",
+        "straatnaam": "Starteiland Kolmeersland",
+        "huisnummer": null,
+        "huisletter": null,
+        "postcode": "8626GW",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 66
+      },
+      "bbox": [
+        178059,
+        559707,
+        178059,
+        559707
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.67",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          158683,
+          569789
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Kaatsveld \"Pingjum\"",
+        "type": "Kaatsen",
+        "naam_vereniging": "K.V. Jan Reitsma",
+        "website__url_": "www.kvjanreitsma.nl",
+        "woonplaats": "Pingjum",
+        "straatnaam": "Mulierlaan",
+        "huisnummer": null,
+        "huisletter": null,
+        "postcode": "8749TA",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 67
+      },
+      "bbox": [
+        158683,
+        569789,
+        158683,
+        569789
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.68",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          179734,
+          568431
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"Jongmakrite\"",
+        "type": "Kaatsen",
+        "naam_vereniging": "K.V. W\u00eaz-Wis",
+        "website__url_": "www.wez-wis.nl",
+        "woonplaats": "Raerd",
+        "straatnaam": "Slotsdyk",
+        "huisnummer": 38,
+        "huisletter": null,
+        "postcode": "9012DT",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 68
+      },
+      "bbox": [
+        179734,
+        568431,
+        179734,
+        568431
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.69",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          179775,
+          568449
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"Jongmakrite\"",
+        "type": "Tennis",
+        "naam_vereniging": "Tennisclub Raerd",
+        "website__url_": null,
+        "woonplaats": "Raerd",
+        "straatnaam": "Slotsdyk",
+        "huisnummer": 38,
+        "huisletter": null,
+        "postcode": "9012DT",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 69
+      },
+      "bbox": [
+        179775,
+        568449,
+        179775,
+        568449
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.70",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172620,
+          565955
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Kaatsveld \"Reah\u00fbs\"",
+        "type": "Kaatsen",
+        "naam_vereniging": "Keatsferiening Reahus - Turns",
+        "website__url_": "www.facebook.com/kfreahusturns/?locale=nl_NL",
+        "woonplaats": "Reah\u00fbs",
+        "straatnaam": "S\u00e2nleansterdyk ",
+        "huisnummer": 32,
+        "huisletter": null,
+        "postcode": "8736JB",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 70
+      },
+      "bbox": [
+        172620,
+        565955,
+        172620,
+        565955
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.71",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174793,
+          564118
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"De Kromme Tille\"",
+        "type": "Voetbal",
+        "naam_vereniging": "V.V. Scharnegoutum '70",
+        "website__url_": "www.vvscharnegoutum.nl",
+        "woonplaats": "Scharnegoutum",
+        "straatnaam": "Fleardyk",
+        "huisnummer": 70,
+        "huisletter": null,
+        "postcode": "8629RG",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 71
+      },
+      "bbox": [
+        174793,
+        564118,
+        174793,
+        564118
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.72",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174420,
+          563934
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Tennispark \"Scharnegoutum\"",
+        "type": "Tennis",
+        "naam_vereniging": "T.V. De Skearnetikkers",
+        "website__url_": "www.skearnetikkers.nl",
+        "woonplaats": "Scharnegoutum",
+        "straatnaam": "Fleardyk",
+        "huisnummer": 2,
+        "huisletter": null,
+        "postcode": "8629RE",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 72
+      },
+      "bbox": [
+        174420,
+        563934,
+        174420,
+        563934
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.73",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          161486,
+          566132
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Kaatsveld \"Schettens\"",
+        "type": "Kaatsen",
+        "naam_vereniging": "K.V. Schettens-Longerhouw",
+        "website__url_": null,
+        "woonplaats": "Schettens",
+        "straatnaam": "Skelte van Aijsmastraat ",
+        "huisnummer": null,
+        "huisletter": null,
+        "postcode": "8744EN",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 73
+      },
+      "bbox": [
+        161486,
+        566132,
+        161486,
+        566132
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.74",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153661,
+          544124
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"De Ribbe\"",
+        "type": "Voetbal",
+        "naam_vereniging": "V.V. Q.V.C.",
+        "website__url_": "www.vvqvc.nl",
+        "woonplaats": "Stavoren",
+        "straatnaam": "Koeweg",
+        "huisnummer": 7,
+        "huisletter": null,
+        "postcode": "8715JW",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 74
+      },
+      "bbox": [
+        153661,
+        544124,
+        153661,
+        544124
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.75",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153380,
+          544379
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Tennispark \"Stavoren\"",
+        "type": "Tennis",
+        "naam_vereniging": "T.V. Stavoren",
+        "website__url_": "tvstavoren.nl/",
+        "woonplaats": "Stavoren ",
+        "straatnaam": "Stationsweg ",
+        "huisnummer": 30,
+        "huisletter": null,
+        "postcode": "8715ES",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 75
+      },
+      "bbox": [
+        153380,
+        544379,
+        153380,
+        544379
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.76",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          170951,
+          563504
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Kaatsveld \"Tirns\"",
+        "type": "Kaatsen",
+        "naam_vereniging": "K.F. Reah\u00fas-Turns",
+        "website__url_": "www.facebook.com/kfreahusturns/",
+        "woonplaats": "Tirns",
+        "straatnaam": "Terpstrjitte ",
+        "huisnummer": null,
+        "huisletter": null,
+        "postcode": "8632WJ",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 76
+      },
+      "bbox": [
+        170951,
+        563504,
+        170951,
+        563504
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.77",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          162647,
+          561591
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Kaatsveld \"Tsjerkwerd\"",
+        "type": "Kaatsen",
+        "naam_vereniging": "Keats Feriening De Twa Doarpen",
+        "website__url_": "tsjerkwert.nl/verenigingen/keats-feriening-de-twa-doarpen/",
+        "woonplaats": "Tjerkwert",
+        "straatnaam": "Sylroede",
+        "huisnummer": null,
+        "huisletter": null,
+        "postcode": "8765LW",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 77
+      },
+      "bbox": [
+        162647,
+        561591,
+        162647,
+        561591
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.78",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          160748,
+          568587
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"It Fliet\"",
+        "type": "Voetbal",
+        "naam_vereniging": "S.V. Mulier",
+        "website__url_": "www.svmulier.nl",
+        "woonplaats": "Witmarsum",
+        "straatnaam": "Menno Simonsstraat ",
+        "huisnummer": 15,
+        "huisletter": null,
+        "postcode": "8748CZ",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 78
+      },
+      "bbox": [
+        160748,
+        568587,
+        160748,
+        568587
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.79",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          160871,
+          568562
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"It Fliet\"",
+        "type": "Kaatsen",
+        "naam_vereniging": "K.V. Pim Mulier",
+        "website__url_": "www.kvpimmulier.nl",
+        "woonplaats": "Witmarsum",
+        "straatnaam": "Menno Simonsstraat ",
+        "huisnummer": 15,
+        "huisletter": null,
+        "postcode": "8748CZ",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 79
+      },
+      "bbox": [
+        160871,
+        568562,
+        160871,
+        568562
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.80",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          160576,
+          568039
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Tennispark \"Witmarsum\"",
+        "type": "Tennis",
+        "naam_vereniging": "T.C. Witmarsum",
+        "website__url_": "www.tennisclubwitmarsum.nl",
+        "woonplaats": "Witmarsum",
+        "straatnaam": "Mouneplein",
+        "huisnummer": 3,
+        "huisletter": null,
+        "postcode": "8748DT",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 80
+      },
+      "bbox": [
+        160576,
+        568039,
+        160576,
+        568039
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.81",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          160529,
+          568098
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Jeu de Boulespark \"Witmarsum\"",
+        "type": "Jeu de Boules",
+        "naam_vereniging": "De Mouneboulers Witmarsum",
+        "website__url_": "https://www.facebook.com/groups/266386433908613/",
+        "woonplaats": "Witmarsum",
+        "straatnaam": "Mouneplein",
+        "huisnummer": null,
+        "huisletter": null,
+        "postcode": "8748DT",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 81
+      },
+      "bbox": [
+        160529,
+        568098,
+        160529,
+        568098
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.82",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          165689,
+          561135
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Kaatsveld \"Wolsum\"",
+        "type": "Kaatsen",
+        "naam_vereniging": "Kaatsvereniging De Seare H\u00e2n",
+        "website__url_": "www.facebook.com/pages/category/Sports-Team/Keatsferiening-de-Seare-Han-230315207484233/",
+        "woonplaats": "Wolsum",
+        "straatnaam": "De Pole",
+        "huisnummer": null,
+        "huisletter": null,
+        "postcode": "8774PD",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 82
+      },
+      "bbox": [
+        165689,
+        561135,
+        165689,
+        561135
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.83",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          159278,
+          554343
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"De Rolpeal\"",
+        "type": "Voetbal",
+        "naam_vereniging": "V.V. Workum",
+        "website__url_": "www.vvworkum.nl",
+        "woonplaats": "Workum",
+        "straatnaam": "Weverswei ",
+        "huisnummer": 4,
+        "huisletter": null,
+        "postcode": "8711GP",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 83
+      },
+      "bbox": [
+        159278,
+        554343,
+        159278,
+        554343
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.84",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          159359,
+          554602
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Tennispark \"Rekke\"",
+        "type": "Tennis",
+        "naam_vereniging": "T.V. Rekke",
+        "website__url_": "www.tvrekke.nl",
+        "woonplaats": "Workum",
+        "straatnaam": "Weverswei ",
+        "huisnummer": 6,
+        "huisletter": null,
+        "postcode": "8711GP",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 84
+      },
+      "bbox": [
+        159359,
+        554602,
+        159359,
+        554602
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.85",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          159399,
+          554479
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"De Rolpeal\"",
+        "type": "Kaatsen",
+        "naam_vereniging": "K.V. de Pripper",
+        "website__url_": "www.kvdepripper.nl/",
+        "woonplaats": "Workum",
+        "straatnaam": "Weverswei ",
+        "huisnummer": 2,
+        "huisletter": null,
+        "postcode": "8711GP",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 85
+      },
+      "bbox": [
+        159399,
+        554479,
+        159399,
+        554479
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.86",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          156669,
+          553589
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Strand camping \"It Soal\"",
+        "type": "Beachvolleybal",
+        "naam_vereniging": "SVW Volleybal",
+        "website__url_": null,
+        "woonplaats": "Workum",
+        "straatnaam": "Suders\u00e9leane",
+        "huisnummer": 29,
+        "huisletter": null,
+        "postcode": "8711 GX",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 86
+      },
+      "bbox": [
+        156669,
+        553589,
+        156669,
+        553589
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.87",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          158133,
+          553721
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Ijsbaan \"Workum\"",
+        "type": "Multifunctionele sportplek (skatebaan, skeelerbaan, pannakooi)",
+        "naam_vereniging": null,
+        "website__url_": null,
+        "woonplaats": "Workum",
+        "straatnaam": "Aldedyk",
+        "huisnummer": 11,
+        "huisletter": null,
+        "postcode": "8711HH",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 87
+      },
+      "bbox": [
+        158133,
+        553721,
+        158133,
+        553721
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.88",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          168546,
+          568950
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"Boskranne\"",
+        "type": "Tennis",
+        "naam_vereniging": "Tennisvereniging Boskranne",
+        "website__url_": "www.boskranne.nl/",
+        "woonplaats": "Wommels",
+        "straatnaam": "Geins",
+        "huisnummer": 1,
+        "huisletter": null,
+        "postcode": "8731CR",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 88
+      },
+      "bbox": [
+        168546,
+        568950,
+        168546,
+        568950
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.89",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          168489,
+          568934
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Kaatsveld \"Wommels\"",
+        "type": "Kaatsen",
+        "naam_vereniging": "K.F. Wommels",
+        "website__url_": "kfwommels.nl/",
+        "woonplaats": "Wommels",
+        "straatnaam": "Geins",
+        "huisnummer": 2,
+        "huisletter": "A",
+        "postcode": "8731CN",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 89
+      },
+      "bbox": [
+        168489,
+        568934,
+        168489,
+        568934
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.90",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          170847,
+          550832
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"De Spil\"",
+        "type": "Voetbal",
+        "naam_vereniging": "V.V. Woudsend",
+        "website__url_": "www.vvwoudsend.nl",
+        "woonplaats": "Woudsend",
+        "straatnaam": "B.W. Okmastrjitte ",
+        "huisnummer": 1,
+        "huisletter": "A",
+        "postcode": "8551NP",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 90
+      },
+      "bbox": [
+        170847,
+        550832,
+        170847,
+        550832
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.91",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          170855,
+          550870
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportcomplex \"Indijk\"",
+        "type": "Tennis",
+        "naam_vereniging": "T.V. Woudsend",
+        "website__url_": "www.facebook.com/pages/category/Stadium--Arena---Sports-Venue/Tennisvereniging-Woudsend-eo-1600131036908207/",
+        "woonplaats": "Woudsend",
+        "straatnaam": "Nummer",
+        "huisnummer": 68,
+        "huisletter": null,
+        "postcode": "8553MV",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 91
+      },
+      "bbox": [
+        170855,
+        550870,
+        170855,
+        550870
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.92",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          171686,
+          561705
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"De Trochslach\"",
+        "type": "Kaatsen",
+        "naam_vereniging": "K.V. Yn 'e Flecht",
+        "website__url_": "www.kv-yneflecht.nl",
+        "woonplaats": "Ysbrechtum",
+        "straatnaam": "Mr. S.M. van Haersma Bumaleane ",
+        "huisnummer": 5,
+        "huisletter": null,
+        "postcode": "8633KC",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 92
+      },
+      "bbox": [
+        171686,
+        561705,
+        171686,
+        561705
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.93",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          171658,
+          561753
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"De Trochslach\"",
+        "type": "Tennis",
+        "naam_vereniging": "Tennisvereniging Ysbrechtum",
+        "website__url_": "www.ytc-online.nl",
+        "woonplaats": "Ysbrechtum",
+        "straatnaam": "Mr. S.M. van Haersma Bumaleane ",
+        "huisnummer": 5,
+        "huisletter": null,
+        "postcode": "8633KC",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 93
+      },
+      "bbox": [
+        171658,
+        561753,
+        171658,
+        561753
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.94",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          155513,
+          569549
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Buitensportaccommodaties",
+        "naam_accommodatie": "Kaatsveld \"It String\"",
+        "type": "Kaatsen",
+        "naam_vereniging": "Kaatsvereniging Zurich",
+        "website__url_": "www.kvzurich.nl",
+        "woonplaats": "Zurich",
+        "straatnaam": "Caspar de Roblesdijk",
+        "huisnummer": null,
+        "huisletter": null,
+        "postcode": "8751TC",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 94
+      },
+      "bbox": [
+        155513,
+        569549,
+        155513,
+        569549
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.95",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          160846,
+          571659
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Binnensportaccommodaties",
+        "naam_accommodatie": "Sportpark \"De Bining\"",
+        "type": "Gymzaal",
+        "naam_vereniging": null,
+        "website__url_": null,
+        "woonplaats": "Arum",
+        "straatnaam": "Sportlaan",
+        "huisnummer": 7,
+        "huisletter": "b",
+        "postcode": "8822VM",
+        "afmeting_in_m1__b_x_l_x_h_": "12 x 21 x 5,5",
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 95
+      },
+      "bbox": [
+        160846,
+        571659,
+        160846,
+        571659
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.96",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          164732,
+          564315
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Binnensportaccommodaties",
+        "naam_accommodatie": "Sporthal \"De Middelzee\"",
+        "type": "Sporthal",
+        "naam_vereniging": null,
+        "website__url_": "sudwestfryslan.nl/onderwerp/sporthal-de-middelzee/",
+        "woonplaats": "Bolsward",
+        "straatnaam": "De Blink ",
+        "huisnummer": 5,
+        "huisletter": null,
+        "postcode": "8701LV",
+        "afmeting_in_m1__b_x_l_x_h_": "24 x 44 x 7",
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 96
+      },
+      "bbox": [
+        164732,
+        564315,
+        164732,
+        564315
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.97",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          163862,
+          564547
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Binnensportaccommodaties",
+        "naam_accommodatie": "Sportzaal \"Marne College\"",
+        "type": "Sportzaal",
+        "naam_vereniging": null,
+        "website__url_": "www.marnecollege.nl",
+        "woonplaats": "Bolsward",
+        "straatnaam": "Schoolstraat",
+        "huisnummer": 5,
+        "huisletter": null,
+        "postcode": "8701DX",
+        "afmeting_in_m1__b_x_l_x_h_": "16 x 28 x 7 ",
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 97
+      },
+      "bbox": [
+        163862,
+        564547,
+        163862,
+        564547
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.98",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          165062,
+          563080
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Binnensportaccommodaties",
+        "naam_accommodatie": "Manege \"De Hanzeruiters\"",
+        "type": "Manege",
+        "naam_vereniging": null,
+        "website__url_": "www.dehanzeruiters.nl",
+        "woonplaats": "Bolsward",
+        "straatnaam": "Laad en Zaad",
+        "huisnummer": 5,
+        "huisletter": null,
+        "postcode": "8701PC",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 98
+      },
+      "bbox": [
+        165062,
+        563080,
+        165062,
+        563080
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.99",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          171089,
+          558383
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Binnensportaccommodaties",
+        "naam_accommodatie": "MFC \"De Utherne\"",
+        "type": "Sportzaal",
+        "naam_vereniging": null,
+        "website__url_": "sudwestfryslan.nl/onderwerp/mfc-de-utherne/",
+        "woonplaats": "IJlst",
+        "straatnaam": "De Dassenboarch ",
+        "huisnummer": 25,
+        "huisletter": null,
+        "postcode": "8651CB",
+        "afmeting_in_m1__b_x_l_x_h_": "16 x 28 x 7",
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 99
+      },
+      "bbox": [
+        171089,
+        558383,
+        171089,
+        558383
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.100",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          159542,
+          547538
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Binnensportaccommodaties",
+        "naam_accommodatie": "Sporthal \"De S\u00e2ndobbe\"",
+        "type": "Sporthal",
+        "naam_vereniging": null,
+        "website__url_": "https://oeverzwaluwen.nl/sporthal/",
+        "woonplaats": "Koudum",
+        "straatnaam": "Ds. L. Tinholtstraat ",
+        "huisnummer": 5,
+        "huisletter": null,
+        "postcode": "8723CW",
+        "afmeting_in_m1__b_x_l_x_h_": "24 x 44 x 7",
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 100
+      },
+      "bbox": [
+        159542,
+        547538,
+        159542,
+        547538
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.101",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          156144,
+          563554
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Binnensportaccommodaties",
+        "naam_accommodatie": "Sporthal \"Maggenheim\"",
+        "type": "Sporthal",
+        "naam_vereniging": null,
+        "website__url_": "www.mfcmaggenheim.nl",
+        "woonplaats": "Makkum",
+        "straatnaam": "Klipperstraat",
+        "huisnummer": 21,
+        "huisletter": "A",
+        "postcode": "8754AT",
+        "afmeting_in_m1__b_x_l_x_h_": "24 x 44 x 7",
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 101
+      },
+      "bbox": [
+        156144,
+        563554,
+        156144,
+        563554
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.102",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176984,
+          564271
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Binnensportaccommodaties",
+        "naam_accommodatie": "Sportzaal \"It Mingeltsje\"",
+        "type": "Sportzaal",
+        "naam_vereniging": null,
+        "website__url_": "www.mingeltsje.nl",
+        "woonplaats": "Sibrandabuorren",
+        "straatnaam": "Aesgewei",
+        "huisnummer": 56,
+        "huisletter": null,
+        "postcode": "8647SG",
+        "afmeting_in_m1__b_x_l_x_h_": "16 x 28 x 7",
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 102
+      },
+      "bbox": [
+        176984,
+        564271,
+        176984,
+        564271
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.103",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          173066,
+          559111
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Binnensportaccommodaties",
+        "naam_accommodatie": "Sporthal \"Duinterpen\"",
+        "type": "Sporthal",
+        "naam_vereniging": null,
+        "website__url_": "sudwestfryslan.nl/onderwerp/sporthal-duinterpen/",
+        "woonplaats": "Sneek",
+        "straatnaam": "Keizersmantel",
+        "huisnummer": 1,
+        "huisletter": null,
+        "postcode": "8607GM",
+        "afmeting_in_m1__b_x_l_x_h_": "24 x 44 x 7",
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 103
+      },
+      "bbox": [
+        173066,
+        559111,
+        173066,
+        559111
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.104",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172821,
+          560305
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Binnensportaccommodaties",
+        "naam_accommodatie": "Sporthal \"Sneker\"",
+        "type": "Sporthal",
+        "naam_vereniging": null,
+        "website__url_": "sudwestfryslan.nl/onderwerp/sneker-sporthal/",
+        "woonplaats": "Sneek",
+        "straatnaam": "Van Giffenstraat ",
+        "huisnummer": 3,
+        "huisletter": null,
+        "postcode": "8601EX",
+        "afmeting_in_m1__b_x_l_x_h_": "52 x 37 x 12",
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 104
+      },
+      "bbox": [
+        172821,
+        560305,
+        172821,
+        560305
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.105",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172468,
+          561903
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Binnensportaccommodaties",
+        "naam_accommodatie": "Sporthal \"Schuttersveld\"",
+        "type": "Sporthal",
+        "naam_vereniging": null,
+        "website__url_": "sudwestfryslan.nl/onderwerp/sportcentrum-schuttersveld/",
+        "woonplaats": "Sneek",
+        "straatnaam": "Thomas Zandstrastraat",
+        "huisnummer": 1,
+        "huisletter": null,
+        "postcode": "8602CW",
+        "afmeting_in_m1__b_x_l_x_h_": "28 x 44 x 9",
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 105
+      },
+      "bbox": [
+        172468,
+        561903,
+        172468,
+        561903
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.106",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174233,
+          560857
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Binnensportaccommodaties",
+        "naam_accommodatie": "Gymzaal Burgemeester de Hooppark",
+        "type": "Gymzaal",
+        "naam_vereniging": null,
+        "website__url_": "https://sudwestfryslan.nl/onderwerp/gymzalen/",
+        "woonplaats": "Sneek",
+        "straatnaam": "Burgemeester de Hooppark",
+        "huisnummer": 4,
+        "huisletter": "a",
+        "postcode": "8605CR",
+        "afmeting_in_m1__b_x_l_x_h_": "13 x 22 x 5,5",
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 106
+      },
+      "bbox": [
+        174233,
+        560857,
+        174233,
+        560857
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.107",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172828,
+          562223
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Binnensportaccommodaties",
+        "naam_accommodatie": "Tennishal \"NOMI\"",
+        "type": "Tennis",
+        "naam_vereniging": null,
+        "website__url_": "www.nomi-sneek.nl",
+        "woonplaats": "Sneek",
+        "straatnaam": "Pim Mulierstraat ",
+        "huisnummer": 3,
+        "huisletter": null,
+        "postcode": "8602CL",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 107
+      },
+      "bbox": [
+        172828,
+        562223,
+        172828,
+        562223
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.108",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          173877,
+          559851
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Binnensportaccommodaties",
+        "naam_accommodatie": "Jeu de Bouleshal \"La Boule au But\"",
+        "type": "Jeu de Boules",
+        "naam_vereniging": null,
+        "website__url_": "www.labouleaubut.nl",
+        "woonplaats": "Sneek",
+        "straatnaam": "Johan Willem Frisostraat ",
+        "huisnummer": 114,
+        "huisletter": null,
+        "postcode": "8606XH",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 108
+      },
+      "bbox": [
+        173877,
+        559851,
+        173877,
+        559851
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.109",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174212,
+          560260
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Binnensportaccommodaties",
+        "naam_accommodatie": "Schietsportaccommodatie \"Duel\"",
+        "type": "Schietclub",
+        "naam_vereniging": null,
+        "website__url_": "www.svduel.nl",
+        "woonplaats": "Sneek",
+        "straatnaam": "Oude Oppenhuizerweg",
+        "huisnummer": 25,
+        "huisletter": null,
+        "postcode": "8606JA",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 109
+      },
+      "bbox": [
+        174212,
+        560260,
+        174212,
+        560260
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.110",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          160117,
+          568354
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Binnensportaccommodaties",
+        "naam_accommodatie": "Gymzaal \"Witmarsum\"",
+        "type": "Gymzaal",
+        "naam_vereniging": null,
+        "website__url_": "sudwestfryslan.nl/onderwerp/gymzalen/",
+        "woonplaats": "Witmarsum",
+        "straatnaam": "Mr. De Vriesstraat ",
+        "huisnummer": 64,
+        "huisletter": null,
+        "postcode": "8748BW",
+        "afmeting_in_m1__b_x_l_x_h_": "12 x 21 x 5,5",
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 110
+      },
+      "bbox": [
+        160117,
+        568354,
+        160117,
+        568354
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.111",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          159234,
+          554412
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Binnensportaccommodaties",
+        "naam_accommodatie": "Sporthal \"De Rolpeal\"",
+        "type": "Sporthal",
+        "naam_vereniging": null,
+        "website__url_": "https://rolpeal.nl/",
+        "woonplaats": "Workum",
+        "straatnaam": "Weverswei",
+        "huisnummer": 2,
+        "huisletter": null,
+        "postcode": "8711GP",
+        "afmeting_in_m1__b_x_l_x_h_": "24 x 44 x 7",
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 111
+      },
+      "bbox": [
+        159234,
+        554412,
+        159234,
+        554412
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.112",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          159359,
+          554602
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Binnensportaccommodaties",
+        "naam_accommodatie": "Tennishal \"Rekke\"",
+        "type": "Tennis",
+        "naam_vereniging": null,
+        "website__url_": "www.tvrekke.nl",
+        "woonplaats": "Workum",
+        "straatnaam": "Weverswei",
+        "huisnummer": 6,
+        "huisletter": null,
+        "postcode": "8711GP",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 112
+      },
+      "bbox": [
+        159359,
+        554602,
+        159359,
+        554602
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.113",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          170749,
+          567954
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Binnensportaccommodaties",
+        "naam_accommodatie": "Sporthal \"De Greidhoeke\"",
+        "type": "Sporthal",
+        "naam_vereniging": null,
+        "website__url_": "https://sudwestfryslan.nl/onderwerp/sporthal-degreidhoeke/",
+        "woonplaats": "Easterein",
+        "straatnaam": "Stittenserleane",
+        "huisnummer": 29,
+        "huisletter": null,
+        "postcode": "8734 HC",
+        "afmeting_in_m1__b_x_l_x_h_": "24 x 44",
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 113
+      },
+      "bbox": [
+        170749,
+        567954,
+        170749,
+        567954
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.114",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          164459,
+          564031
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Zwembaden",
+        "naam_accommodatie": "Zwembad \"Vitaloo\"",
+        "type": "Overdekt",
+        "naam_vereniging": null,
+        "website__url_": "https://sudwestfryslan.nl/onderwerp/zwembad-vitaloo/",
+        "woonplaats": "Bolsward",
+        "straatnaam": "Badweg",
+        "huisnummer": 5,
+        "huisletter": null,
+        "postcode": "8701XC",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 114
+      },
+      "bbox": [
+        164459,
+        564031,
+        164459,
+        564031
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.115",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          156283,
+          550763
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Zwembaden",
+        "naam_accommodatie": "Zwembad \"Jachthaven Hindeloopen\"",
+        "type": "Overdekt",
+        "naam_vereniging": null,
+        "website__url_": "https://www.jachthavenhindeloopen.nl/jachthaven/faciliteiten/",
+        "woonplaats": "Hindeloopen",
+        "straatnaam": "Oosterstrand",
+        "huisnummer": 3,
+        "huisletter": null,
+        "postcode": "8713JS",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 115
+      },
+      "bbox": [
+        156283,
+        550763,
+        156283,
+        550763
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.116",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          160526,
+          546406
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Zwembaden",
+        "naam_accommodatie": "De Kuilart",
+        "type": "Overdekt",
+        "naam_vereniging": null,
+        "website__url_": "kuilart.nl/zwembad.html",
+        "woonplaats": "Koudum",
+        "straatnaam": "De Kuilart",
+        "huisnummer": 1,
+        "huisletter": null,
+        "postcode": "8723CG",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 116
+      },
+      "bbox": [
+        160526,
+        546406,
+        160526,
+        546406
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.117",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174196,
+          560938
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Zwembaden",
+        "naam_accommodatie": "Zwembad \"It Rak\"",
+        "type": "Overdekt",
+        "naam_vereniging": null,
+        "website__url_": "www.optisport.nl/rak",
+        "woonplaats": "Sneek",
+        "straatnaam": "Burgemeester de Hooppark ",
+        "huisnummer": 4,
+        "huisletter": null,
+        "postcode": "8605CR",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 117
+      },
+      "bbox": [
+        174196,
+        560938,
+        174196,
+        560938
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.118",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          160541,
+          568024
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Zwembaden",
+        "naam_accommodatie": "Zwembad \"Mounewetter\"",
+        "type": "Openluchtbad",
+        "naam_vereniging": null,
+        "website__url_": "www.zwembadmounewetter.com",
+        "woonplaats": "Witmarsum",
+        "straatnaam": "Mouneplein",
+        "huisnummer": 5,
+        "huisletter": null,
+        "postcode": "8748DT",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 118
+      },
+      "bbox": [
+        160541,
+        568024,
+        160541,
+        568024
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.119",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          159188,
+          554379
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Zwembaden",
+        "naam_accommodatie": "Zwembad \"De Rolpeal\"",
+        "type": "Overdekt",
+        "naam_vereniging": null,
+        "website__url_": "https://rolpeal.nl/",
+        "woonplaats": "Workum",
+        "straatnaam": "Weverswei",
+        "huisnummer": 2,
+        "huisletter": null,
+        "postcode": "8711GP",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 119
+      },
+      "bbox": [
+        159188,
+        554379,
+        159188,
+        554379
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "geo_sportlocaties.120",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          168492,
+          569381
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "soort_accomodatie": "Zwembaden",
+        "naam_accommodatie": "Zwembad \"De Klomp\"",
+        "type": "Openluchtbad",
+        "naam_vereniging": null,
+        "website__url_": "www.zwembaddeklomp.nl/",
+        "woonplaats": "Wommels",
+        "straatnaam": "Walperterwei ",
+        "huisnummer": 27,
+        "huisletter": "a",
+        "postcode": "8731 CD ",
+        "afmeting_in_m1__b_x_l_x_h_": null,
+        "extra1": "",
+        "extra2": "",
+        "extra3": "",
+        "id": 120
+      },
+      "bbox": [
+        168492,
+        569381,
+        168492,
+        569381
+      ]
+    }
+  ],
+  "totalFeatures": 120,
+  "numberMatched": 120,
+  "numberReturned": 120,
+  "timeStamp": "2026-07-08T12:07:26.196Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::28992"
+    }
+  },
+  "bbox": [
+    153380,
+    544124,
+    179775,
+    572888
+  ]
+}

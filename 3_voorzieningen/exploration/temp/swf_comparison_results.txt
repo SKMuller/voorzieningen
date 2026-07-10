@@ -1,0 +1,16 @@
+
+SWF WFS vs OSM Sports Comparison Summary:
+
+1. Feature Counts in Súdwest-Fryslân:
+   - Súdwest-Fryslân WFS dataset: 120 facilities
+   - OpenStreetMap (OSM) dataset: 365 facilities
+
+2. Matching (100-meter radius):
+   - WFS facilities found in OSM: 86 / 120 (71.7%)
+   - WFS facilities missing from OSM: 34 (28.3%)
+   - OSM facilities found in WFS: 144 / 365 (39.5%)
+   - OSM facilities missing from WFS: 221 (60.5%)
+
+3. Analysis of discrepancies:
+   - Municipal WFS features missing from OSM represent indoor/outdoor school gym halls or minor fields that the local community hasn't mapped in detail on OSM.
+   - OSM features missing from Municipal WFS represent non-municipal assets such as commercial fitness centers, private horse riding stables, school playground fields, and community-mapped public courts not owned/leased by the municipality.

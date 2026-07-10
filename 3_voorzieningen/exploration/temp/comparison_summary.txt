@@ -1,0 +1,17 @@
+
+Leeuwarden BBOX Comparison Summary:
+
+SPORTVOORZIENINGEN:
+- OSM elements: 199
+  - Named: 25 (12.6%)
+  - Types: {'pitch': 171, 'sports_centre': 19, 'track': 5, 'sports_hall': 3, 'stadium': 1}
+- PDOK (functioneel_gebied matching sports): 11
+  - Named: 4 (36.4%)
+  - Types: ['tennispark', 'zwembadcomplex', 'sportterrein, sportcomplex']
+  
+RECREATIEF GROEN:
+- OSM elements: 275
+  - Named: 25 (9.1%)
+  - Types: {'garden': 136, 'playground': 117, 'park': 22}
+- PDOK green features (terrain base cover + functional areas): 1561
+  - Named: 17 (1.1%)

@@ -1,0 +1,2603 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-07-08T11:51:45Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 3065001583,
+      "lat": 53.1976357,
+      "lon": 5.7712573,
+      "tags": {
+        "addr:city": "Leeuwarden",
+        "addr:housenumber": "87",
+        "addr:postcode": "8912AB",
+        "addr:street": "Snekertrekweg",
+        "leisure": "sports_centre",
+        "name": "Let's Paintball",
+        "source": "BAG",
+        "source:date": "2014-09-07",
+        "website": "https://www.letspaintball.nl/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3065114903,
+      "lat": 53.2091689,
+      "lon": 5.8280287,
+      "tags": {
+        "addr:city": "Leeuwarden",
+        "addr:housenumber": "73",
+        "addr:postcode": "8924JJ",
+        "addr:street": "Kalverdijkje",
+        "leisure": "sports_centre",
+        "name": "Indoor Schietbaan Leeuwarden",
+        "shooting": "indoor_range",
+        "source": "BAG",
+        "source:date": "2014-09-07",
+        "sport": "shooting"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3065115023,
+      "lat": 53.2143744,
+      "lon": 5.8272585,
+      "tags": {
+        "addr:city": "Leeuwarden",
+        "addr:housenumber": "82",
+        "addr:postcode": "8924JJ",
+        "addr:street": "Kalverdijkje",
+        "leisure": "sports_centre",
+        "name": "Camminghahal",
+        "phone": "+31 58 266 7757",
+        "source": "BAG",
+        "source:date": "2014-09-07",
+        "website": "https://www.kvleeuwarden.nl/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3066407802,
+      "lat": 53.2118757,
+      "lon": 5.7966347,
+      "tags": {
+        "addr:city": "Leeuwarden",
+        "addr:housenumber": "1",
+        "addr:postcode": "8917DD",
+        "addr:street": "Rengerslaan",
+        "leisure": "sports_centre",
+        "name": "Bewegingscentrum Leeuwarden",
+        "opening_hours": "Mo-Th 08:00-21:30, Fr 08:00-21:00, Sa-Su 09:00-13:00",
+        "source": "BAG",
+        "source:date": "2014-09-08",
+        "sport": "fitness;crossfit"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3066409502,
+      "lat": 53.2127295,
+      "lon": 5.7908648,
+      "tags": {
+        "addr:city": "Leeuwarden",
+        "addr:housenumber": "3",
+        "addr:postcode": "8917EW",
+        "addr:street": "Fiswerderweg",
+        "leisure": "sports_centre",
+        "name": "Sporthal Rengers",
+        "source": "BAG",
+        "source:date": "2014-09-08"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5058777210,
+      "lat": 53.2153789,
+      "lon": 5.7886823,
+      "tags": {
+        "addr:city": "Leeuwarden",
+        "addr:housenumber": "2",
+        "addr:postcode": "8918GE",
+        "addr:street": "Wollegaastdam",
+        "leisure": "sports_hall",
+        "name": "Gymzaal Wollegaastdam",
+        "operator": "BV Sport",
+        "source": "BAG",
+        "source:date": "2017-08-08",
+        "website": "https://www.bvsport.nl/accommodation/gymzaal-wollegaastdam/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8963023196,
+      "lat": 53.2123004,
+      "lon": 5.7911754,
+      "tags": {
+        "addr:city": "Leeuwarden",
+        "addr:housenumber": "3",
+        "addr:postcode": "8917EW",
+        "addr:street": "Fiswerderweg",
+        "alt_name": "Noardwand",
+        "climbing:boulder": "yes",
+        "climbing:routes": "95",
+        "climbing:speed": "2",
+        "climbing:sport": "yes",
+        "climbing:toprope": "yes",
+        "climbing:trad": "no",
+        "email": "info@climbingnetwork.nl",
+        "fee": "yes",
+        "indoor": "yes",
+        "leisure": "sports_centre",
+        "name": "Climbing Center Leeuwarden",
+        "outdoor": "yes",
+        "phone": "+31 88 123 6900",
+        "source": "BAG",
+        "source:date": "2014-09-08",
+        "sport": "climbing",
+        "website": "https://www.climbingnetwork.nl/indoor/locatie/climbingcenter-leeuwarden"
+      }
+    },
+    {
+      "type": "way",
+      "id": 6317773,
+      "center": {
+        "lat": 53.1909292,
+        "lon": 5.7758432
+      },
+      "tags": {
+        "leisure": "sports_centre",
+        "name": "Sportpark Nijl\u00e2n"
+      }
+    },
+    {
+      "type": "way",
+      "id": 67010796,
+      "center": {
+        "lat": 53.1799115,
+        "lon": 5.8059524
+      },
+      "tags": {
+        "landuse": "grass",
+        "leisure": "pitch",
+        "source": "3dShapes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 67010886,
+      "center": {
+        "lat": 53.191811,
+        "lon": 5.7782441
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "pelota",
+        "surface": "grass"
+      }
+    },
+    {
+      "type": "way",
+      "id": 92840996,
+      "center": {
+        "lat": 53.2069853,
+        "lon": 5.8292295
+      },
+      "tags": {
+        "access": "permissive",
+        "area": "no",
+        "leisure": "track",
+        "name": "Wielerparcours Kalverdijkje",
+        "sport": "cycling",
+        "surface": "paved"
+      }
+    },
+    {
+      "type": "way",
+      "id": 100650886,
+      "center": {
+        "lat": 53.2086641,
+        "lon": 5.8160801
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 120415392,
+      "center": {
+        "lat": 53.1931397,
+        "lon": 5.7795026
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 120415403,
+      "center": {
+        "lat": 53.1924037,
+        "lon": 5.7802325
+      },
+      "tags": {
+        "leisure": "pitch",
+        "lit": "yes",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 143447210,
+      "center": {
+        "lat": 53.2033738,
+        "lon": 5.8125545
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 253988627,
+      "center": {
+        "lat": 53.2004295,
+        "lon": 5.7770028
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 302251313,
+      "center": {
+        "lat": 53.1974589,
+        "lon": 5.7711744
+      },
+      "tags": {
+        "building": "industrial",
+        "leisure": "sports_hall",
+        "ref:bag": "0080100000372791",
+        "source": "BAG",
+        "source:date": "2014-09-07",
+        "sport": "paintball",
+        "start_date": "1960"
+      }
+    },
+    {
+      "type": "way",
+      "id": 302259470,
+      "center": {
+        "lat": 53.211562,
+        "lon": 5.8252148
+      },
+      "tags": {
+        "building": "yes",
+        "leisure": "sports_centre",
+        "name": "Sporthal en zwembad Kalverdijkje",
+        "ref:bag": "0080100000341929",
+        "source": "BAG",
+        "source:date": "2019-11-15",
+        "sport": "swimming",
+        "start_date": "1967"
+      }
+    },
+    {
+      "type": "way",
+      "id": 327525845,
+      "center": {
+        "lat": 53.2131381,
+        "lon": 5.7855026
+      },
+      "tags": {
+        "hoops": "2",
+        "leisure": "pitch",
+        "sport": "basketball",
+        "surface": "asphalt"
+      }
+    },
+    {
+      "type": "way",
+      "id": 330103556,
+      "center": {
+        "lat": 53.2031749,
+        "lon": 5.7695577
+      },
+      "tags": {
+        "alt_name": "Elfstedenhal",
+        "building": "yes",
+        "leisure": "sports_centre",
+        "name": "11stedenhal",
+        "note:name": "Spelling van `name` is zoals deze op het gebouw staat;`alt_name` wordt gebruikt in schrijftaal.",
+        "opening_hours": "Mo,We 13:00-15:30; Fr 19:15-21:30; Sa 13:00-15:45",
+        "ref:bag": "0080100010076848",
+        "source": "BAG",
+        "source:date": "2019-10-26",
+        "sport": "speedskating;icehockey",
+        "start_date": "2016",
+        "toilets:wheelchair": "yes",
+        "website": "https://www.elfstedenhal.frl/",
+        "wheelchair": "limited",
+        "wikipedia": "nl:Elfstedenhal"
+      }
+    },
+    {
+      "type": "way",
+      "id": 355792174,
+      "center": {
+        "lat": 53.1803466,
+        "lon": 5.8043434
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "skateboard"
+      }
+    },
+    {
+      "type": "way",
+      "id": 378303389,
+      "center": {
+        "lat": 53.209367,
+        "lon": 5.7995769
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer",
+        "surface": "gravel"
+      }
+    },
+    {
+      "type": "way",
+      "id": 429363245,
+      "center": {
+        "lat": 53.1882881,
+        "lon": 5.7907655
+      },
+      "tags": {
+        "leisure": "pitch",
+        "lit": "no",
+        "sport": "soccer",
+        "surface": "grass"
+      }
+    },
+    {
+      "type": "way",
+      "id": 429931648,
+      "center": {
+        "lat": 53.1894834,
+        "lon": 5.7887018
+      },
+      "tags": {
+        "leisure": "pitch",
+        "lit": "yes",
+        "sport": "boules",
+        "surface": "gravel"
+      }
+    },
+    {
+      "type": "way",
+      "id": 429931649,
+      "center": {
+        "lat": 53.1896452,
+        "lon": 5.7884997
+      },
+      "tags": {
+        "leisure": "pitch",
+        "lit": "yes",
+        "sport": "boules",
+        "surface": "gravel"
+      }
+    },
+    {
+      "type": "way",
+      "id": 429931650,
+      "center": {
+        "lat": 53.1893667,
+        "lon": 5.78851
+      },
+      "tags": {
+        "leisure": "pitch",
+        "lit": "no",
+        "sport": "boules",
+        "surface": "gravel"
+      }
+    },
+    {
+      "type": "way",
+      "id": 429931651,
+      "center": {
+        "lat": 53.1894477,
+        "lon": 5.7883772
+      },
+      "tags": {
+        "leisure": "pitch",
+        "lit": "no",
+        "sport": "boules",
+        "surface": "gravel"
+      }
+    },
+    {
+      "type": "way",
+      "id": 429931652,
+      "center": {
+        "lat": 53.1892857,
+        "lon": 5.7886429
+      },
+      "tags": {
+        "leisure": "pitch",
+        "lit": "no",
+        "sport": "boules",
+        "surface": "gravel"
+      }
+    },
+    {
+      "type": "way",
+      "id": 429931653,
+      "center": {
+        "lat": 53.1894027,
+        "lon": 5.7888346
+      },
+      "tags": {
+        "leisure": "pitch",
+        "lit": "yes",
+        "sport": "boules",
+        "surface": "gravel"
+      }
+    },
+    {
+      "type": "way",
+      "id": 429931655,
+      "center": {
+        "lat": 53.1895641,
+        "lon": 5.788569
+      },
+      "tags": {
+        "leisure": "pitch",
+        "lit": "yes",
+        "sport": "boules",
+        "surface": "gravel"
+      }
+    },
+    {
+      "type": "way",
+      "id": 431734372,
+      "center": {
+        "lat": 53.1862403,
+        "lon": 5.7930588
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 472117019,
+      "center": {
+        "lat": 53.2166983,
+        "lon": 5.7851044
+      },
+      "tags": {
+        "hoops": "2",
+        "leisure": "pitch",
+        "sport": "basketball"
+      }
+    },
+    {
+      "type": "way",
+      "id": 472129236,
+      "center": {
+        "lat": 53.2109454,
+        "lon": 5.8236194
+      },
+      "tags": {
+        "leisure": "pitch",
+        "surface": "concrete"
+      }
+    },
+    {
+      "type": "way",
+      "id": 483848608,
+      "center": {
+        "lat": 53.1937293,
+        "lon": 5.7810873
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "skateboard"
+      }
+    },
+    {
+      "type": "way",
+      "id": 484634239,
+      "center": {
+        "lat": 53.1926433,
+        "lon": 5.7800147
+      },
+      "tags": {
+        "leisure": "pitch",
+        "lit": "yes",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 484634240,
+      "center": {
+        "lat": 53.1926893,
+        "lon": 5.7802414
+      },
+      "tags": {
+        "leisure": "pitch",
+        "lit": "yes",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 484634241,
+      "center": {
+        "lat": 53.1927587,
+        "lon": 5.7805772
+      },
+      "tags": {
+        "leisure": "pitch",
+        "lit": "yes",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 484634242,
+      "center": {
+        "lat": 53.192805,
+        "lon": 5.780804
+      },
+      "tags": {
+        "leisure": "pitch",
+        "lit": "yes",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 493098332,
+      "center": {
+        "lat": 53.2059875,
+        "lon": 5.8300162
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "field_hockey"
+      }
+    },
+    {
+      "type": "way",
+      "id": 493098333,
+      "center": {
+        "lat": 53.2055145,
+        "lon": 5.8287125
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "field_hockey"
+      }
+    },
+    {
+      "type": "way",
+      "id": 493098334,
+      "center": {
+        "lat": 53.2052142,
+        "lon": 5.8305962
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "field_hockey"
+      }
+    },
+    {
+      "type": "way",
+      "id": 519130564,
+      "center": {
+        "lat": 53.1886226,
+        "lon": 5.7851183
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "basketball"
+      }
+    },
+    {
+      "type": "way",
+      "id": 519415143,
+      "center": {
+        "lat": 53.1864152,
+        "lon": 5.783535
+      },
+      "tags": {
+        "leisure": "pitch",
+        "lit": "no",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 528392057,
+      "center": {
+        "lat": 53.2069505,
+        "lon": 5.8299897
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 528392059,
+      "center": {
+        "lat": 53.2087815,
+        "lon": 5.8303356
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 528392061,
+      "center": {
+        "lat": 53.2060166,
+        "lon": 5.8271494
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 528392066,
+      "center": {
+        "lat": 53.20781,
+        "lon": 5.8297292
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 528478537,
+      "center": {
+        "lat": 53.2143493,
+        "lon": 5.8243921
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "baseball"
+      }
+    },
+    {
+      "type": "way",
+      "id": 528478540,
+      "center": {
+        "lat": 53.2141076,
+        "lon": 5.8230367
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "baseball"
+      }
+    },
+    {
+      "type": "way",
+      "id": 528478543,
+      "center": {
+        "lat": 53.2136567,
+        "lon": 5.821745
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 528478545,
+      "center": {
+        "lat": 53.2126468,
+        "lon": 5.8227452
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 528478548,
+      "center": {
+        "lat": 53.2128851,
+        "lon": 5.8240519
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 528478550,
+      "center": {
+        "lat": 53.2132349,
+        "lon": 5.8250027
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 531057086,
+      "center": {
+        "lat": 53.2143559,
+        "lon": 5.7759526
+      },
+      "tags": {
+        "leisure": "pitch"
+      }
+    },
+    {
+      "type": "way",
+      "id": 531057087,
+      "center": {
+        "lat": 53.2151315,
+        "lon": 5.7776675
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 531057088,
+      "center": {
+        "lat": 53.2150984,
+        "lon": 5.776113
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 532490804,
+      "center": {
+        "lat": 53.1915827,
+        "lon": 5.7766934
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "beachvolleyball",
+        "surface": "sand"
+      }
+    },
+    {
+      "type": "way",
+      "id": 532490808,
+      "center": {
+        "lat": 53.1889769,
+        "lon": 5.7758444
+      },
+      "tags": {
+        "area": "yes",
+        "leisure": "track",
+        "sport": "athletics"
+      }
+    },
+    {
+      "type": "way",
+      "id": 532490809,
+      "center": {
+        "lat": 53.1888879,
+        "lon": 5.7745206
+      },
+      "tags": {
+        "area": "yes",
+        "leisure": "track",
+        "sport": "athletics"
+      }
+    },
+    {
+      "type": "way",
+      "id": 532490810,
+      "center": {
+        "lat": 53.1887024,
+        "lon": 5.7763473
+      },
+      "tags": {
+        "area": "yes",
+        "leisure": "track",
+        "sport": "athletics"
+      }
+    },
+    {
+      "type": "way",
+      "id": 532490814,
+      "center": {
+        "lat": 53.1892142,
+        "lon": 5.7731022
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 532490815,
+      "center": {
+        "lat": 53.1926548,
+        "lon": 5.7771393
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 532490816,
+      "center": {
+        "lat": 53.1932697,
+        "lon": 5.7763979
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 532490817,
+      "center": {
+        "lat": 53.1921372,
+        "lon": 5.7747736
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 532490818,
+      "center": {
+        "lat": 53.19119,
+        "lon": 5.7736418
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 532490819,
+      "center": {
+        "lat": 53.189758,
+        "lon": 5.7761394
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 532490820,
+      "center": {
+        "lat": 53.1906576,
+        "lon": 5.7764637
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 532974337,
+      "center": {
+        "lat": 53.1963207,
+        "lon": 5.8131373
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 555813096,
+      "center": {
+        "lat": 53.1936612,
+        "lon": 5.8244958
+      },
+      "tags": {
+        "leisure": "sports_centre",
+        "name": "Sportveld Aldl\u00e2n",
+        "sport": "rugby"
+      }
+    },
+    {
+      "type": "way",
+      "id": 555813118,
+      "center": {
+        "lat": 53.1943674,
+        "lon": 5.824648
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "rugby"
+      }
+    },
+    {
+      "type": "way",
+      "id": 555813119,
+      "center": {
+        "lat": 53.1933293,
+        "lon": 5.8243549
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "rugby"
+      }
+    },
+    {
+      "type": "way",
+      "id": 556478305,
+      "center": {
+        "lat": 53.2155267,
+        "lon": 5.8037411
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 584971540,
+      "center": {
+        "lat": 53.2012641,
+        "lon": 5.8080969
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 585856796,
+      "center": {
+        "lat": 53.1949139,
+        "lon": 5.814786
+      },
+      "tags": {
+        "leisure": "pitch",
+        "name": "Het Plein",
+        "sport": "pelota",
+        "surface": "grass",
+        "website": "http://www.kvhetplein.nl"
+      }
+    },
+    {
+      "type": "way",
+      "id": 594974647,
+      "center": {
+        "lat": 53.1901825,
+        "lon": 5.7863724
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 594974664,
+      "center": {
+        "lat": 53.1898903,
+        "lon": 5.7870321
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "basketball"
+      }
+    },
+    {
+      "type": "way",
+      "id": 595932331,
+      "center": {
+        "lat": 53.1959238,
+        "lon": 5.8187171
+      },
+      "tags": {
+        "barrier": "fence",
+        "fence_type": "metal",
+        "height": "4",
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 607392248,
+      "center": {
+        "lat": 53.2095943,
+        "lon": 5.7665269
+      },
+      "tags": {
+        "hoops": "2",
+        "leisure": "pitch",
+        "lit": "no",
+        "sport": "basketball",
+        "surface": "asphalt"
+      }
+    },
+    {
+      "type": "way",
+      "id": 607392249,
+      "center": {
+        "lat": 53.2094749,
+        "lon": 5.7675008
+      },
+      "tags": {
+        "leisure": "pitch",
+        "lit": "no",
+        "sport": "soccer",
+        "surface": "grass"
+      }
+    },
+    {
+      "type": "way",
+      "id": 607616676,
+      "center": {
+        "lat": 53.2186121,
+        "lon": 5.7736063
+      },
+      "tags": {
+        "leisure": "pitch",
+        "source": "Luchtfoto 25cm PDOK",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 623166040,
+      "center": {
+        "lat": 53.207074,
+        "lon": 5.7718388
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "basketball"
+      }
+    },
+    {
+      "type": "way",
+      "id": 624098641,
+      "center": {
+        "lat": 53.1921013,
+        "lon": 5.8262379
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 624768518,
+      "center": {
+        "lat": 53.196281,
+        "lon": 5.813866
+      },
+      "tags": {
+        "hoops": "2",
+        "leisure": "pitch",
+        "sport": "basketball",
+        "surface": "asphalt"
+      }
+    },
+    {
+      "type": "way",
+      "id": 625496842,
+      "center": {
+        "lat": 53.1865801,
+        "lon": 5.7905513
+      },
+      "tags": {
+        "leisure": "pitch",
+        "lit": "yes",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 635951773,
+      "center": {
+        "lat": 53.2136551,
+        "lon": 5.7996983
+      },
+      "tags": {
+        "hoops": "2",
+        "leisure": "pitch",
+        "sport": "basketball",
+        "surface": "asphalt"
+      }
+    },
+    {
+      "type": "way",
+      "id": 639350720,
+      "center": {
+        "lat": 53.217178,
+        "lon": 5.8041206
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "basketball;soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 639350721,
+      "center": {
+        "lat": 53.217298,
+        "lon": 5.8043171
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "table_tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 639453893,
+      "center": {
+        "lat": 53.1957009,
+        "lon": 5.805255
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 639622152,
+      "center": {
+        "lat": 53.2054993,
+        "lon": 5.8146524
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 660013302,
+      "center": {
+        "lat": 53.1816367,
+        "lon": 5.81599
+      },
+      "tags": {
+        "leisure": "pitch",
+        "lit": "yes",
+        "sport": "equestrian",
+        "surface": "sand"
+      }
+    },
+    {
+      "type": "way",
+      "id": 682214892,
+      "center": {
+        "lat": 53.1804588,
+        "lon": 5.8070023
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 682214893,
+      "center": {
+        "lat": 53.1803165,
+        "lon": 5.8070563
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 682214894,
+      "center": {
+        "lat": 53.1801759,
+        "lon": 5.8071125
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 682214895,
+      "center": {
+        "lat": 53.1800408,
+        "lon": 5.8071887
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 682539839,
+      "center": {
+        "lat": 53.2122348,
+        "lon": 5.7997526
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "chess"
+      }
+    },
+    {
+      "type": "way",
+      "id": 682539840,
+      "center": {
+        "lat": 53.2121921,
+        "lon": 5.7999876
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "chess"
+      }
+    },
+    {
+      "type": "way",
+      "id": 682774535,
+      "center": {
+        "lat": 53.1918786,
+        "lon": 5.8033222
+      },
+      "tags": {
+        "leisure": "pitch",
+        "lit": "no",
+        "sport": "table_tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 684869513,
+      "center": {
+        "lat": 53.2039164,
+        "lon": 5.8229872
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 685042572,
+      "center": {
+        "lat": 53.209429,
+        "lon": 5.8149441
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "table_tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 685048415,
+      "center": {
+        "lat": 53.210938,
+        "lon": 5.8145937
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 687177817,
+      "center": {
+        "lat": 53.2146,
+        "lon": 5.808244
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "basketball"
+      }
+    },
+    {
+      "type": "way",
+      "id": 687343519,
+      "center": {
+        "lat": 53.2121193,
+        "lon": 5.8108514
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer",
+        "surface": "grass"
+      }
+    },
+    {
+      "type": "way",
+      "id": 687847132,
+      "center": {
+        "lat": 53.2171654,
+        "lon": 5.8115476
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "basketball"
+      }
+    },
+    {
+      "type": "way",
+      "id": 687849860,
+      "center": {
+        "lat": 53.2178589,
+        "lon": 5.8140557
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer",
+        "surface": "grass"
+      }
+    },
+    {
+      "type": "way",
+      "id": 692078300,
+      "center": {
+        "lat": 53.2008965,
+        "lon": 5.7842654
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "boules"
+      }
+    },
+    {
+      "type": "way",
+      "id": 692625458,
+      "center": {
+        "lat": 53.2106522,
+        "lon": 5.7772866
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "basketball"
+      }
+    },
+    {
+      "type": "way",
+      "id": 693076609,
+      "center": {
+        "lat": 53.2033608,
+        "lon": 5.7742723
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 721620771,
+      "center": {
+        "lat": 53.1930731,
+        "lon": 5.7801541
+      },
+      "tags": {
+        "leisure": "sports_centre",
+        "name": "Tennisclub 't Nijl\u00e2n",
+        "phone": "+31 58 212 4689",
+        "sport": "tennis;padel",
+        "website": "https://www.tcnijlan.nl/"
+      }
+    },
+    {
+      "type": "way",
+      "id": 721620776,
+      "center": {
+        "lat": 53.1941674,
+        "lon": 5.7816693
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "basketball"
+      }
+    },
+    {
+      "type": "way",
+      "id": 750555372,
+      "center": {
+        "lat": 53.1935844,
+        "lon": 5.7935526
+      },
+      "tags": {
+        "leisure": "pitch",
+        "lit": "no",
+        "sport": "soccer",
+        "surface": "asphalt"
+      }
+    },
+    {
+      "type": "way",
+      "id": 752000511,
+      "center": {
+        "lat": 53.2002796,
+        "lon": 5.7789962
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 753480770,
+      "center": {
+        "lat": 53.2090578,
+        "lon": 5.7823192
+      },
+      "tags": {
+        "leisure": "sports_centre",
+        "name": "Leeuwarder Kaatsclub Sonnenborgh",
+        "short_name": "LKC Sonnenborgh",
+        "sport": "pelota",
+        "website": "https://www.lkcsonnenborgh.nl/"
+      }
+    },
+    {
+      "type": "way",
+      "id": 799497208,
+      "center": {
+        "lat": 53.1888649,
+        "lon": 5.774794
+      },
+      "tags": {
+        "area": "yes",
+        "leisure": "track",
+        "sport": "athletics"
+      }
+    },
+    {
+      "type": "way",
+      "id": 804648026,
+      "center": {
+        "lat": 53.1895039,
+        "lon": 5.788001
+      },
+      "tags": {
+        "leisure": "sports_centre",
+        "name": "JBV Le Biberon",
+        "sport": "boules",
+        "website": "http://jbv-lebiberon.nl/"
+      }
+    },
+    {
+      "type": "way",
+      "id": 807186675,
+      "center": {
+        "lat": 53.1809427,
+        "lon": 5.8161447
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 807738790,
+      "center": {
+        "lat": 53.1855093,
+        "lon": 5.806824
+      },
+      "tags": {
+        "barrier": "fence",
+        "fence_type": "metal",
+        "height": "5",
+        "leisure": "pitch",
+        "lit": "no",
+        "sport": "basketball"
+      }
+    },
+    {
+      "type": "way",
+      "id": 813565014,
+      "center": {
+        "lat": 53.2092431,
+        "lon": 5.8223324
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 813565015,
+      "center": {
+        "lat": 53.2091708,
+        "lon": 5.8221616
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 813968691,
+      "center": {
+        "lat": 53.2055917,
+        "lon": 5.825527
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer",
+        "surface": "grass"
+      }
+    },
+    {
+      "type": "way",
+      "id": 817518833,
+      "center": {
+        "lat": 53.1991661,
+        "lon": 5.8080533
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "table_tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 817518854,
+      "center": {
+        "lat": 53.1992398,
+        "lon": 5.8078778
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 820176877,
+      "center": {
+        "lat": 53.2024749,
+        "lon": 5.8124269
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "boules"
+      }
+    },
+    {
+      "type": "way",
+      "id": 829312240,
+      "center": {
+        "lat": 53.2087188,
+        "lon": 5.7723694
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "table_tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 829982677,
+      "center": {
+        "lat": 53.2130106,
+        "lon": 5.7613381
+      },
+      "tags": {
+        "hoops": "2",
+        "leisure": "pitch",
+        "sport": "basketball"
+      }
+    },
+    {
+      "type": "way",
+      "id": 829982678,
+      "center": {
+        "lat": 53.213127,
+        "lon": 5.7609952
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer",
+        "surface": "grass"
+      }
+    },
+    {
+      "type": "way",
+      "id": 830374408,
+      "center": {
+        "lat": 53.2082472,
+        "lon": 5.7621837
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "table_tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 830374469,
+      "center": {
+        "lat": 53.2087313,
+        "lon": 5.7682074
+      },
+      "tags": {
+        "leisure": "pitch",
+        "name": "Jan Wienema Baan",
+        "sport": "boules",
+        "surface": "pebblestone"
+      }
+    },
+    {
+      "type": "way",
+      "id": 830826325,
+      "center": {
+        "lat": 53.1969724,
+        "lon": 5.7710953
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "paintball"
+      }
+    },
+    {
+      "type": "way",
+      "id": 837627562,
+      "center": {
+        "lat": 53.1884462,
+        "lon": 5.8228789
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer",
+        "surface": "grass"
+      }
+    },
+    {
+      "type": "way",
+      "id": 837627564,
+      "center": {
+        "lat": 53.1883014,
+        "lon": 5.8229122
+      },
+      "tags": {
+        "hoops": "2",
+        "leisure": "pitch",
+        "sport": "basketball"
+      }
+    },
+    {
+      "type": "way",
+      "id": 839089299,
+      "center": {
+        "lat": 53.1899814,
+        "lon": 5.8297023
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "pitch",
+        "sport": "soccer",
+        "surface": "grass"
+      }
+    },
+    {
+      "type": "way",
+      "id": 839089300,
+      "center": {
+        "lat": 53.1896447,
+        "lon": 5.8294035
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer",
+        "surface": "grass"
+      }
+    },
+    {
+      "type": "way",
+      "id": 854585702,
+      "center": {
+        "lat": 53.2137099,
+        "lon": 5.7949834
+      },
+      "tags": {
+        "hoops": "2",
+        "leisure": "pitch",
+        "lit": "no",
+        "sport": "basketball",
+        "surface": "asphalt"
+      }
+    },
+    {
+      "type": "way",
+      "id": 890229347,
+      "center": {
+        "lat": 53.186656,
+        "lon": 5.8108908
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "table_tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 895955376,
+      "center": {
+        "lat": 53.1910248,
+        "lon": 5.7800231
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer",
+        "surface": "grass"
+      }
+    },
+    {
+      "type": "way",
+      "id": 895955451,
+      "center": {
+        "lat": 53.1905862,
+        "lon": 5.7805064
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "table_tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 901645559,
+      "center": {
+        "lat": 53.1912066,
+        "lon": 5.8209272
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 901733756,
+      "center": {
+        "lat": 53.1965501,
+        "lon": 5.8180045
+      },
+      "tags": {
+        "hoops": "2",
+        "leisure": "pitch",
+        "sport": "basketball"
+      }
+    },
+    {
+      "type": "way",
+      "id": 904433845,
+      "center": {
+        "lat": 53.2136608,
+        "lon": 5.7835802
+      },
+      "tags": {
+        "leisure": "pitch",
+        "lit": "no",
+        "sport": "soccer",
+        "surface": "grass"
+      }
+    },
+    {
+      "type": "way",
+      "id": 904785496,
+      "center": {
+        "lat": 53.2136562,
+        "lon": 5.8000859
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer",
+        "surface": "grass"
+      }
+    },
+    {
+      "type": "way",
+      "id": 905172137,
+      "center": {
+        "lat": 53.2139028,
+        "lon": 5.790541
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer",
+        "surface": "grass"
+      }
+    },
+    {
+      "type": "way",
+      "id": 905893294,
+      "center": {
+        "lat": 53.2158039,
+        "lon": 5.7847694
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "table_tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 906636094,
+      "center": {
+        "lat": 53.2163029,
+        "lon": 5.7941743
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "table_tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 906663399,
+      "center": {
+        "lat": 53.2149776,
+        "lon": 5.8125415
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer",
+        "surface": "paving_stones"
+      }
+    },
+    {
+      "type": "way",
+      "id": 910580966,
+      "center": {
+        "lat": 53.2136631,
+        "lon": 5.776222
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer",
+        "surface": "grass"
+      }
+    },
+    {
+      "type": "way",
+      "id": 910580967,
+      "center": {
+        "lat": 53.2130243,
+        "lon": 5.7762172
+      },
+      "tags": {
+        "leisure": "pitch",
+        "lit": "no",
+        "sport": "soccer",
+        "surface": "grass"
+      }
+    },
+    {
+      "type": "way",
+      "id": 914125865,
+      "center": {
+        "lat": 53.2199123,
+        "lon": 5.7729032
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 914125866,
+      "center": {
+        "lat": 53.2199267,
+        "lon": 5.772657
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 970703823,
+      "center": {
+        "lat": 53.2111832,
+        "lon": 5.7912549
+      },
+      "tags": {
+        "access": "private",
+        "leisure": "pitch",
+        "sport": "soccer",
+        "surface": "paved"
+      }
+    },
+    {
+      "type": "way",
+      "id": 982924909,
+      "center": {
+        "lat": 53.1935905,
+        "lon": 5.7797119
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 982924910,
+      "center": {
+        "lat": 53.1936631,
+        "lon": 5.7799185
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 982924911,
+      "center": {
+        "lat": 53.1933813,
+        "lon": 5.7801925
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 982924912,
+      "center": {
+        "lat": 53.1933087,
+        "lon": 5.779986
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 982924913,
+      "center": {
+        "lat": 53.193212,
+        "lon": 5.7797105
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 992002319,
+      "center": {
+        "lat": 53.188096,
+        "lon": 5.7753371
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "table_tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1021464304,
+      "center": {
+        "lat": 53.1820996,
+        "lon": 5.824454
+      },
+      "tags": {
+        "leisure": "pitch",
+        "lit": "no",
+        "sport": "soccer",
+        "surface": "grass"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1036054848,
+      "center": {
+        "lat": 53.1845244,
+        "lon": 5.7922343
+      },
+      "tags": {
+        "leisure": "pitch",
+        "lit": "yes",
+        "sport": "boules",
+        "surface": "gravel"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1041884702,
+      "center": {
+        "lat": 53.2009018,
+        "lon": 5.8145643
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1043529749,
+      "center": {
+        "lat": 53.2066224,
+        "lon": 5.7924874
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "table_tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1043554718,
+      "center": {
+        "lat": 53.2138408,
+        "lon": 5.7769556
+      },
+      "tags": {
+        "leisure": "sports_centre",
+        "name": "De Magere Weide",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1043659157,
+      "center": {
+        "lat": 53.2129044,
+        "lon": 5.7786003
+      },
+      "tags": {
+        "leisure": "sports_centre",
+        "name": "LTV De Bontekoe",
+        "sport": "tennis",
+        "website": "https://www.ltvdebontekoe.nl/"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1043659175,
+      "center": {
+        "lat": 53.213127,
+        "lon": 5.7789315
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1043659176,
+      "center": {
+        "lat": 53.213087,
+        "lon": 5.7794802
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1043659177,
+      "center": {
+        "lat": 53.213104,
+        "lon": 5.7792436
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1043659178,
+      "center": {
+        "lat": 53.2127303,
+        "lon": 5.7794161
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1043659179,
+      "center": {
+        "lat": 53.2127541,
+        "lon": 5.7790961
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1043659180,
+      "center": {
+        "lat": 53.2126231,
+        "lon": 5.7787216
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1043659181,
+      "center": {
+        "lat": 53.2126495,
+        "lon": 5.7783607
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1043659182,
+      "center": {
+        "lat": 53.2126673,
+        "lon": 5.7781223
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1043659183,
+      "center": {
+        "lat": 53.2126936,
+        "lon": 5.7777714
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1063374870,
+      "center": {
+        "lat": 53.207684,
+        "lon": 5.8289282
+      },
+      "tags": {
+        "leisure": "sports_centre",
+        "name": "Sportvelden Kalverdijkje Zuid"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1063692375,
+      "center": {
+        "lat": 53.2150055,
+        "lon": 5.8273939
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "korfball"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1063692376,
+      "center": {
+        "lat": 53.2147494,
+        "lon": 5.8273912
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "korfball"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1063692400,
+      "center": {
+        "lat": 53.2132777,
+        "lon": 5.8250868
+      },
+      "tags": {
+        "leisure": "sports_centre",
+        "name": "Sportvelden Kalverdijkje Noord"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1063692403,
+      "center": {
+        "lat": 53.2128816,
+        "lon": 5.8284256
+      },
+      "tags": {
+        "addr:city": "Leeuwarden",
+        "addr:housenumber": "76b",
+        "addr:postcode": "8924JJ",
+        "addr:street": "Kalverdijkje",
+        "leisure": "sports_centre",
+        "name": "Padel & Tennis Fabriek",
+        "sport": "padel;tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1063692404,
+      "center": {
+        "lat": 53.2121769,
+        "lon": 5.8284654
+      },
+      "tags": {
+        "addr:city": "Leeuwarden",
+        "addr:housenumber": "76d",
+        "addr:postcode": "8924JJ",
+        "addr:street": "Kalverdijkje",
+        "leisure": "sports_centre",
+        "name": "My Healthclub"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1063692405,
+      "center": {
+        "lat": 53.2129611,
+        "lon": 5.8232326
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1063692410,
+      "center": {
+        "lat": 53.2136929,
+        "lon": 5.8273294
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer",
+        "surface": "grass"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1063692420,
+      "center": {
+        "lat": 53.2127441,
+        "lon": 5.8291018
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1063692421,
+      "center": {
+        "lat": 53.2126981,
+        "lon": 5.8288837
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1063692422,
+      "center": {
+        "lat": 53.2126502,
+        "lon": 5.8286575
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1063692423,
+      "center": {
+        "lat": 53.2125872,
+        "lon": 5.8283588
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1063692424,
+      "center": {
+        "lat": 53.2122481,
+        "lon": 5.8288091
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1063692425,
+      "center": {
+        "lat": 53.2122003,
+        "lon": 5.8285836
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1063692426,
+      "center": {
+        "lat": 53.2123926,
+        "lon": 5.8293153
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1063692427,
+      "center": {
+        "lat": 53.212345,
+        "lon": 5.8290888
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1063692428,
+      "center": {
+        "lat": 53.2121527,
+        "lon": 5.828359
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1063692429,
+      "center": {
+        "lat": 53.2125394,
+        "lon": 5.8281328
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1094119307,
+      "center": {
+        "lat": 53.2090954,
+        "lon": 5.7822471
+      },
+      "tags": {
+        "landcover": "grass",
+        "leisure": "pitch",
+        "sport": "pelota"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1094119308,
+      "center": {
+        "lat": 53.2094174,
+        "lon": 5.781454
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1094119313,
+      "center": {
+        "lat": 53.2092168,
+        "lon": 5.7815205
+      },
+      "tags": {
+        "fixme": "Squash of zo?",
+        "leisure": "pitch"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1094119314,
+      "center": {
+        "lat": 53.2092844,
+        "lon": 5.7813364
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "table_tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1133990800,
+      "center": {
+        "lat": 53.1963257,
+        "lon": 5.8054713
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "table_tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1133990801,
+      "center": {
+        "lat": 53.1962728,
+        "lon": 5.8053842
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "table_tennis"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1133990802,
+      "center": {
+        "lat": 53.1960045,
+        "lon": 5.8059416
+      },
+      "tags": {
+        "leisure": "pitch",
+        "note": "In ieder geval basketbal.",
+        "sport": "multi"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1175743712,
+      "center": {
+        "lat": 53.1901871,
+        "lon": 5.8102457
+      },
+      "tags": {
+        "hoops": "2",
+        "leisure": "pitch",
+        "sport": "basketball",
+        "surface": "asphalt"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1307956039,
+      "center": {
+        "lat": 53.2004747,
+        "lon": 5.7683839
+      },
+      "tags": {
+        "leisure": "pitch",
+        "sport": "soccer",
+        "surface": "grass"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1307980157,
+      "center": {
+        "lat": 53.2004762,
+        "lon": 5.7683631
+      },
+      "tags": {
+        "alt_name": "Cambuurstadion",
+        "leisure": "stadium",
+        "name": "Kooi Stadion",
+        "note": "Outline is grof, en wordt duidelijker naarmate de terreininrichting bekend is.",
+        "sport": "soccer",
+        "website": "https://cambuur.nl/stadion058/algemeen/",
+        "wikidata": "Q122459692",
+        "wikipedia": "nl:Kooi Stadion"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1454900747,
+      "center": {
+        "lat": 53.186397,
+        "lon": 5.8048557
+      },
+      "tags": {
+        "building:part": "sports_hall",
+        "leisure": "sports_hall",
+        "name": "Sporthal Aldl\u00e2n",
+        "operator": "BV Sport",
+        "website": "https://www.bvsport.nl/accommodation/sporthal-aldlan/"
+      }
+    }
+  ]
+}
