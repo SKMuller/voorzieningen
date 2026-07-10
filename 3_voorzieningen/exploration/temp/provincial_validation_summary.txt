@@ -2,13 +2,31 @@ PROVINCIAAL-BREDE VALIDATIERAPPORTAGE FRYSLÂN
 ==================================================
 
 🏃‍♂️ SPORTVOORZIENINGEN:
-  Totaal: 2852
-Zilver    1954
-Brons      720
-Goud       178
+  Totaal: 2651
+bronnen
+osm,bag              1526
+osm                   720
+osm,brt               178
+osm,bag,brt           143
+osm,provincie          49
+gemeente,bag           27
+gemeente                4
+gemeente,bag,brt        3
+osm,bag,provincie       1
 
 🌳 RECREATIEF GROEN:
-  Totaal: 3596
-Zilver    2340
-Goud      1230
-Brons       26
+  Totaal: 2760
+bronnen
+osm,bag                  1609
+osm,brt                   369
+osm,bag,provincie         212
+osm,provincie             185
+osm,bag,brt               184
+osm,brt,bgt                77
+osm,brt,provincie          65
+osm                        23
+osm,brt,bgt,provincie      22
+osm,bag,brt,bgt             9
+osm,bag,brt,provincie       3
+osm,bgt,provincie           1
+osm,bgt                     1

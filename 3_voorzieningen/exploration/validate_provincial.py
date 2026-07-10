@@ -123,6 +123,26 @@ def calc_recency(row):
     else:
         return max_year, "Verouderd"
 
+def calc_sources(row):
+    sources = []
+    is_municipal = (row.get("osm_type") == "municipal_wfs" or row.get("source") == "gemeente_swf")
+    if not is_municipal:
+        sources.append("osm")
+    else:
+        sources.append("gemeente")
+        
+    if "bag_gevalideerd" in row and pd.notna(row["bag_gevalideerd"]) and bool(row["bag_gevalideerd"]):
+        sources.append("bag")
+    if "brt_match" in row and pd.notna(row["brt_match"]) and bool(row["brt_match"]):
+        sources.append("brt")
+    if "bgt_match" in row and pd.notna(row["bgt_match"]) and bool(row["bgt_match"]):
+        sources.append("bgt")
+    if ("prov_recreatie_match" in row and pd.notna(row["prov_recreatie_match"]) and bool(row["prov_recreatie_match"])) or \
+       ("prov_natuur_match" in row and pd.notna(row["prov_natuur_match"]) and bool(row["prov_natuur_match"])):
+        sources.append("provincie")
+        
+    return ",".join(sources)
+
 def main():
     print("==================================================")
     print("START PROVINCIAAL-BREDE VALIDATIE")
@@ -211,29 +231,12 @@ def main():
         sport_df["prov_natuur_match"] = False
         sport_df["prov_natuur_name"] = ""
 
-        # Trust score
-        def calc_sport_trust(row):
-            # Municipal sources or multiple registry matches get Gold
-            matches_count = sum([bool(row["brt_match"]), bool(row["bgt_match"]), bool(row["bag_gevalideerd"]), bool(row["prov_recreatie_match"])])
-            is_municipal = (row.get("osm_type") == "municipal_wfs" or row.get("source") == "gemeente_swf")
-            
-            if is_municipal or matches_count >= 2:
-                return "Goud"
-            elif matches_count == 1:
-                return "Zilver"
-            else:
-                return "Brons"
-
-        sport_df["betrouwbaarheid"] = sport_df.apply(calc_sport_trust, axis=1)
-
-        # Recency score
-        recency_results = sport_df.apply(calc_recency, axis=1)
-        sport_df["actualiteit_jaar"] = [r[0] for r in recency_results]
-        sport_df["actualiteit_klasse"] = [r[1] for r in recency_results]
+        sport_df["bronnen"] = sport_df.apply(calc_sources, axis=1)
 
         sport_df.to_csv(sport_csv_path, index=False)
         print(f"  Sportvoorzieningen gevalideerd: {len(sport_df)} records.")
-        print(sport_df["betrouwbaarheid"].value_counts())
+        print("  Bronnen verdeling:")
+        print(sport_df["bronnen"].value_counts())
     else:
         print("  Sport.csv bestaat niet.")
 
@@ -298,27 +301,12 @@ def main():
         groen_df["prov_natuur_match"] = n2k_match.notna() | nnn_match.notna()
         groen_df["prov_natuur_name"] = n2k_match.fillna("").astype(str) + nnn_match.map(lambda x: " (NNN)" if pd.notna(x) else "").fillna("")
 
-        # Trust score
-        def calc_groen_trust(row):
-            matches_count = sum([bool(row["brt_match"]), bool(row["bgt_match"]), bool(row["bag_gevalideerd"]), bool(row["prov_natuur_match"])])
-            
-            if matches_count >= 2 or bool(row["prov_natuur_match"]):
-                return "Goud"
-            elif matches_count == 1:
-                return "Zilver"
-            else:
-                return "Brons"
-
-        groen_df["betrouwbaarheid"] = groen_df.apply(calc_groen_trust, axis=1)
-
-        # Recency score
-        recency_results = groen_df.apply(calc_recency, axis=1)
-        groen_df["actualiteit_jaar"] = [r[0] for r in recency_results]
-        groen_df["actualiteit_klasse"] = [r[1] for r in recency_results]
+        groen_df["bronnen"] = groen_df.apply(calc_sources, axis=1)
 
         groen_df.to_csv(groen_csv_path, index=False)
         print(f"  Recreatief Groen gevalideerd: {len(groen_df)} records.")
-        print(groen_df["betrouwbaarheid"].value_counts())
+        print("  Bronnen verdeling:")
+        print(groen_df["bronnen"].value_counts())
     else:
         print("  Recreatief_groen.csv bestaat niet.")
 
@@ -330,11 +318,11 @@ def main():
         if sport_csv_path.exists():
             f.write("🏃‍♂️ SPORTVOORZIENINGEN:\n")
             f.write(f"  Totaal: {len(sport_df)}\n")
-            f.write(sport_df["betrouwbaarheid"].value_counts().to_string() + "\n\n")
+            f.write(sport_df["bronnen"].value_counts().to_string() + "\n\n")
         if groen_csv_path.exists():
             f.write("🌳 RECREATIEF GROEN:\n")
             f.write(f"  Totaal: {len(groen_df)}\n")
-            f.write(groen_df["betrouwbaarheid"].value_counts().to_string() + "\n")
+            f.write(groen_df["bronnen"].value_counts().to_string() + "\n")
     print(f"\nRapportage opgeslagen: {summary_path}")
     print("==================================================")
     print("PROVINCIAAL-BREDE VALIDATIE VOLTOOID!")

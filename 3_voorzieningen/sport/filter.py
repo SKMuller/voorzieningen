@@ -103,10 +103,19 @@ def filter_sportvoorzieningen(df, csv_df=None):
         axis=1,
     )
 
-    if "betrouwbaarheid" in df.columns:
-        valid_mask = df["bag_gevalideerd"].astype(bool) | df["betrouwbaarheid"].isin(["Goud", "Zilver"])
+    if "bronnen" in df.columns:
+        valid_registry = df["bronnen"].apply(
+            lambda x: pd.notna(x) and len([s for s in str(x).split(",") if s.strip() and s.strip() != "osm"]) > 0
+        )
+    elif "betrouwbaarheid" in df.columns:
+        valid_registry = df["bag_gevalideerd"].astype(bool) | df["betrouwbaarheid"].isin(["Goud", "Zilver"])
     else:
-        valid_mask = df["bag_gevalideerd"].astype(bool)
+        valid_registry = df["bag_gevalideerd"].astype(bool)
+
+    valid_mask = valid_registry & (
+        (df["bag_match_type"] == "within") |
+        ((df["bag_match_type"] == "nearest") & (df["bag_afstand_meter"] <= 50.0))
+    )
 
     return df[
         df["is_openbaar"] & valid_mask
