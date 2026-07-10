@@ -1,0 +1,1187 @@
+{
+  "type": "FeatureCollection",
+  "name": "apotheek",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 440663947,
+        "match_type": "amenity_pharmacy",
+        "addr:city": "Heerenveen",
+        "addr:housenumber": "79,81",
+        "addr:street": "Veldschans",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Linde Apotheek",
+        "toilets:wheelchair": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.9319926,
+          52.9599195
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 440664001,
+        "match_type": "amenity_pharmacy",
+        "addr:city": "Heerenveen",
+        "addr:housenumber": "146",
+        "addr:postcode": "8446DB",
+        "addr:street": "Kattebos",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Kring-apotheek Haskerburg",
+        "source": "BAG",
+        "source:date": "2014-03-24"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.9127911,
+          52.9516722
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 497954147,
+        "match_type": "amenity_pharmacy",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Huisartsenpraktijk Midsland"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.2842444,
+          53.3802744
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 811129536,
+        "match_type": "amenity_pharmacy",
+        "addr:city": "Sneek",
+        "addr:housenumber": "1",
+        "addr:postcode": "8607BH",
+        "addr:street": "Ype Staakstraat",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Sasburg",
+        "phone": "+31 515 411 711",
+        "source": "BAG",
+        "source:date": "2017-10-14",
+        "website": "https://www.apotheeksasburg.nl"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.656714,
+          53.0266968
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 1157605786,
+        "match_type": "amenity_pharmacy",
+        "addr:city": "Leeuwarden",
+        "addr:housenumber": "30",
+        "addr:postcode": "8921ST",
+        "addr:street": "Coopmansstraat",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Apotheek Boiten",
+        "opening_hours": "Mo-Fr 08:00-18:00",
+        "source": "BAG",
+        "source:date": "2014-09-07",
+        "website": "https://www.serviceapotheek.nl/boiten"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.8126217,
+          53.2065939
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 1383434730,
+        "match_type": "amenity_pharmacy",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Apotheek Krûswâld"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1407276,
+          53.2538728
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 1440984212,
+        "match_type": "amenity_pharmacy",
+        "addr:city": "Kollum",
+        "addr:housenumber": "62",
+        "addr:postcode": "9291CL",
+        "addr:street": "Voorstraat",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Apotheek It Krúswâld",
+        "source": "BAG",
+        "source:date": "2014-03-24",
+        "website": "https://www.itkruswald.nl"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1497533,
+          53.279914
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 1560868435,
+        "match_type": "amenity_pharmacy",
+        "addr:city": "Bolsward",
+        "addr:housenumber": "1",
+        "addr:postcode": "8701JA",
+        "addr:street": "Jongemastraat",
+        "amenity": "pharmacy",
+        "brand": "Benu",
+        "brand:wikidata": "Q62562792",
+        "dispensing": "yes",
+        "email": "bolsward@benuapotheek.nl",
+        "fax": "+31 515 577 450",
+        "healthcare": "pharmacy",
+        "name": "Benu",
+        "opening_hours": "Mo-Fr 08:30-17:30",
+        "phone": "+31 515 572 283",
+        "website": "https://www.benuapotheek.nl/apotheek/bolsward"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.5227555,
+          53.0616945
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 1691233348,
+        "match_type": "amenity_pharmacy",
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Mediq",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.8080825,
+          52.9728159
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2277018362,
+        "match_type": "amenity_pharmacy",
+        "amenity": "pharmacy",
+        "name": "Medisch Centrum Winsum"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.6315081,
+          53.151898
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2312861834,
+        "match_type": "amenity_pharmacy",
+        "amenity": "pharmacy",
+        "dispensing": "no",
+        "healthcare": "pharmacy",
+        "name": "Apotheek Hoving"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.9937994,
+          53.1916723
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2736690863,
+        "match_type": "amenity_pharmacy",
+        "addr:city": "Wolvega",
+        "addr:housenumber": "61",
+        "addr:postcode": "8471JK",
+        "addr:street": "Hoofdstraat Oost",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Apotheek De Griffioen",
+        "source": "BAG",
+        "source:date": "2014-02-11"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.0058045,
+          52.8774821
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2740988453,
+        "match_type": "amenity_pharmacy",
+        "addr:city": "Heerenveen",
+        "addr:housenumber": "17",
+        "addr:postcode": "8446CD",
+        "addr:street": "Jister",
+        "amenity": "pharmacy",
+        "branch": "Apotheek Heerenveen",
+        "brand": "Benu",
+        "brand:wikidata": "Q62562792",
+        "check_date": "2025-11-02",
+        "email": "Teamheerenveen@benuapotheek.nl",
+        "healthcare": "pharmacy",
+        "name": "Benu",
+        "old_name": "Mediq De Greiden",
+        "opening_hours": "Mo-Fr 08:00-18:00",
+        "phone": "+31 513 625 956",
+        "source": "BAG",
+        "source:date": "2017-10-13",
+        "website": "https://www.benuapotheek.nl/apotheek/heerenveen"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.9148163,
+          52.9532404
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2797407199,
+        "match_type": "amenity_pharmacy",
+        "addr:city": "Dokkum",
+        "addr:housenumber": "78",
+        "addr:postcode": "9101PK",
+        "addr:street": "Birdaarderstraatweg",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Apotheek Dokkum",
+        "source": "BAG",
+        "source:date": "2014-03-24"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.9900579,
+          53.3205713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2798160339,
+        "match_type": "amenity_pharmacy",
+        "addr:city": "Surhuisterveen",
+        "addr:housenumber": "8A",
+        "addr:postcode": "9231KT",
+        "addr:street": "Nije Jirden",
+        "amenity": "pharmacy",
+        "brand": "Benu",
+        "brand:website": "https://benuapotheek.nl/",
+        "brand:wikidata": "Q62562792",
+        "email": "teamsurhuisterveen@benuapotheek.nl",
+        "healthcare": "pharmacy",
+        "name": "Benu",
+        "opening_hours": "Mo-Fr 08:30-17:30",
+        "phone": "+31 512 363 035",
+        "source": "BAG",
+        "source:date": "2014-03-24",
+        "website": "https://benuapotheek.nl/apotheek/surhuisterveen"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1665403,
+          53.1840317
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2799588332,
+        "match_type": "amenity_pharmacy",
+        "addr:city": "De Westereen",
+        "addr:housenumber": "1a",
+        "addr:postcode": "9271VA",
+        "addr:street": "Badhúswei",
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "De Dorpsacker",
+        "source": "BAG",
+        "source:date": "2014-03-24"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.0394971,
+          53.2550632
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2800494092,
+        "match_type": "amenity_pharmacy",
+        "addr:city": "Damwâld",
+        "addr:housenumber": "27",
+        "addr:postcode": "9104CX",
+        "addr:street": "Mûnewei",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "De Dokkumer Wâlden",
+        "source": "BAG",
+        "source:date": "2014-03-24",
+        "website": "http://dokkumerwalden.nl"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.9886851,
+          53.2896643
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2859870042,
+        "match_type": "amenity_pharmacy",
+        "addr:city": "Appelscha",
+        "addr:housenumber": "60",
+        "addr:postcode": "8426AG",
+        "addr:street": "Vaart Zuidzijde",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Apotheek De Drie Stellingen",
+        "source": "BAG",
+        "source:date": "2014-05-07"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.355975,
+          52.9543815
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2860500394,
+        "match_type": "amenity_pharmacy",
+        "addr:city": "Oosterwolde",
+        "addr:housenumber": "1-101",
+        "addr:postcode": "8431LD",
+        "addr:street": "Brink",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "de Drie Stellingen",
+        "source": "BAG",
+        "source:date": "2014-05-07"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.2945534,
+          52.9930259
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2894562132,
+        "match_type": "amenity_pharmacy",
+        "addr:city": "Sneek",
+        "addr:housenumber": "65",
+        "addr:postcode": "8601BR",
+        "addr:street": "Oosterdijk",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Postma",
+        "phone": "+31 515 412 316",
+        "source": "BAG",
+        "source:date": "2014-06-01"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.6643564,
+          53.0336751
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2897262720,
+        "match_type": "amenity_pharmacy",
+        "addr:city": "Sneek",
+        "addr:housenumber": "1",
+        "addr:postcode": "8603AZ",
+        "addr:street": "Dr. Kuyperlaan",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Apotheek It Noard",
+        "phone": "+31 515 767 279",
+        "website": "https://gezondheidscentrumitnoard.praktijkinfo.nl/pagina/23/apotheek-it-noard/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.6627398,
+          53.0385641
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2907129008,
+        "match_type": "amenity_pharmacy",
+        "addr:city": "Joure",
+        "addr:housenumber": "6",
+        "addr:postcode": "8501AN",
+        "addr:street": "De Merk",
+        "amenity": "pharmacy",
+        "branch": "Skarsterlân",
+        "brand": "Mediq",
+        "brand:wikidata": "Q2513774",
+        "healthcare": "pharmacy",
+        "name": "Mediq",
+        "source": "BAG",
+        "source:date": "2014-06-09",
+        "website": "https://skarsterlan.mediq-apotheek.nl/",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.799745,
+          52.9647959
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2927938363,
+        "match_type": "amenity_pharmacy",
+        "addr:city": "Gorredijk",
+        "addr:housenumber": "4",
+        "addr:postcode": "8401PA",
+        "addr:street": "Burgemeester Selhorststraat",
+        "amenity": "pharmacy",
+        "brand": "Pharmium",
+        "brand:website": "https://pharmiumapotheek.nl",
+        "brand:wikidata": "Q136276629",
+        "drive_through": "no",
+        "email": "info@apotheekgorredijk.nl",
+        "healthcare": "pharmacy",
+        "name": "Pharmium Apotheek Gorredijk",
+        "opening_hours": "Mo-Fr 08:00-12:00, 13:30-17:30",
+        "phone": "+31 512 745 555",
+        "source": "BAG",
+        "source:date": "2014-06-22",
+        "website": "https://pharmiumapotheek.nl/apotheken/pharmium-apotheek-gorredijk/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.0643601,
+          53.0092351
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2948430825,
+        "match_type": "amenity_pharmacy",
+        "addr:city": "Drachten",
+        "addr:housenumber": "39a",
+        "addr:postcode": "9202GN",
+        "addr:street": "Middelwyk",
+        "amenity": "pharmacy",
+        "brand": "Pharmium",
+        "brand:website": "https://pharmiumapotheek.nl",
+        "brand:wikidata": "Q136276629",
+        "email": "apotheekdewiken@ezorg.nl",
+        "healthcare": "pharmacy",
+        "name": "Pharmium Apotheek De Wiken",
+        "opening_hours": "Mo-Fr 08:00-12:00, 13:30-17:30",
+        "phone": "+31 512 745555",
+        "source": "BAG",
+        "source:date": "2014-07-04",
+        "website": "https://pharmiumapotheek.nl/apotheken/pharmium-apotheek-de-wiken/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1124521,
+          53.109734
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2950000557,
+        "match_type": "amenity_pharmacy",
+        "addr:city": "Drachten",
+        "addr:housenumber": "46",
+        "addr:postcode": "9201SC",
+        "addr:street": "Vogelzang",
+        "amenity": "pharmacy",
+        "brand": "Pharmium",
+        "brand:website": "https://pharmiumapotheek.nl",
+        "brand:wikidata": "Q136276629",
+        "email": "info@apotheekbarentsen.nl",
+        "healthcare": "pharmacy",
+        "name": "Pharmium Apotheek Barentsen",
+        "opening_hours": "Mo-Fr 08:00-12:00, 13:30-17:30",
+        "phone": "+31 512 745555",
+        "source": "BAG",
+        "source:date": "2014-07-05",
+        "website": "https://pharmiumapotheek.nl/apotheken/pharmium-apotheek-barentsen/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.0995487,
+          53.1096134
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2950827665,
+        "match_type": "amenity_pharmacy",
+        "addr:city": "Drachten",
+        "addr:housenumber": "68",
+        "addr:postcode": "9206AR",
+        "addr:street": "De Bolder",
+        "amenity": "pharmacy",
+        "brand": "Pharmium",
+        "brand:website": "https://pharmiumapotheek.nl",
+        "brand:wikidata": "Q136276629",
+        "description": "centrale apotheek",
+        "dispensing": "yes",
+        "email": "klanten@pharmium.nl",
+        "healthcare": "pharmacy",
+        "name": "Pharmium Apotheek",
+        "opening_hours": "Mo-Fr 08:00-12:00, 13:30-17:30",
+        "phone": "+31 512 745555",
+        "source": "BAG",
+        "source:date": "2014-07-06",
+        "website": "https://pharmiumapotheek.nl/apotheken/pharmium-centrale-apotheek/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.0728782,
+          53.1164981
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2950858469,
+        "match_type": "amenity_pharmacy",
+        "addr:city": "Drachten",
+        "addr:housenumber": "36",
+        "addr:postcode": "9204JX",
+        "addr:street": "Eems",
+        "amenity": "pharmacy",
+        "brand": "Pharmium",
+        "brand:website": "https://pharmiumapotheek.nl",
+        "brand:wikidata": "Q136276629",
+        "email": "info@apotheekdedragt.nl",
+        "healthcare": "pharmacy",
+        "name": "Pharmium Apotheek De Dragt",
+        "opening_hours": "Mo-Fr 08:00-12:00, 13:30-17:30",
+        "phone": "+31 512 745555",
+        "source": "BAG",
+        "source:date": "2014-07-06",
+        "website": "https://pharmiumapotheek.nl/apotheken/pharmium-apotheek-de-dragt/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.0741504,
+          53.098469
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2967147618,
+        "match_type": "amenity_pharmacy",
+        "addr:city": "Makkum",
+        "addr:housenumber": "13A",
+        "addr:postcode": "8754BP",
+        "addr:street": "Dominee L. Touwenlaan",
+        "amenity": "pharmacy",
+        "name": "Sûnhûs Gezondheidscentrum Makkum",
+        "phone": "+31 515 231 770",
+        "source": "BAG",
+        "source:date": "2014-07-17",
+        "website": "https://www.gezondheidscentrummakkum.nl"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.4044483,
+          53.0578923
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 3064602886,
+        "match_type": "amenity_pharmacy",
+        "addr:city": "Leeuwarden",
+        "addr:housenumber": "6",
+        "addr:postcode": "8933GS",
+        "addr:street": "J.H. Knoopstraat",
+        "amenity": "pharmacy",
+        "email": "info@apotheekbuitenhove.nl",
+        "fax": "+31 58 303 0132",
+        "healthcare": "pharmacy",
+        "name": "Apotheek Buitenhove",
+        "opening_hours": "Mo-Fr 08:00-18:00",
+        "phone": "+31 58 303 0410",
+        "source": "BAG",
+        "source:date": "2014-09-07",
+        "website": "https://apotheekbuitenhove.leef.nl/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.8139696,
+          53.195356
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 3065799452,
+        "match_type": "amenity_pharmacy",
+        "addr:city": "Leeuwarden",
+        "addr:housenumber": "1",
+        "addr:postcode": "8918LB",
+        "addr:street": "Skrokdam",
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Apotheek Bilgaard",
+        "source": "BAG",
+        "source:date": "2014-09-07"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.7871563,
+          53.2153367
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 3066732224,
+        "match_type": "amenity_pharmacy",
+        "addr:city": "Leeuwarden",
+        "addr:housenumber": "2-D",
+        "addr:postcode": "8917DD",
+        "addr:street": "Rengerslaan",
+        "amenity": "pharmacy",
+        "dispensing": "yes",
+        "drive_through": "no",
+        "fax": "+31 58 215 4171",
+        "healthcare": "pharmacy",
+        "name": "Apotheek Sonnega",
+        "opening_hours": "Mo-Fr 08:00-18:00",
+        "parking": "yes",
+        "phone": "+31 58 212 3057",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.7951464,
+          53.2072041
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 3066736851,
+        "match_type": "amenity_pharmacy",
+        "addr:city": "Leeuwarden",
+        "addr:housenumber": "58",
+        "addr:postcode": "8911JS",
+        "addr:street": "Voorstreek",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Centraal Apotheek",
+        "source": "BAG",
+        "source:date": "2014-09-08",
+        "wikidata": "Q13137839"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.8010628,
+          53.2037265
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 4268318903,
+        "match_type": "amenity_pharmacy",
+        "addr:city": "Heerenveen",
+        "addr:housenumber": "204",
+        "addr:postcode": "8443DH",
+        "addr:street": "Burgemeester Falkenaweg",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Gezondheidscentrum Schoterpoort",
+        "source": "BAG",
+        "source:date": "2014-03-24",
+        "website": "https://www.schoterpoort.nl/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.9389879,
+          52.9465403
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 4543769934,
+        "match_type": "amenity_pharmacy",
+        "addr:city": "Drachten",
+        "addr:housenumber": "140",
+        "addr:postcode": "9203KP",
+        "addr:street": "Burgemeester Wuiteweg",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Apotheek Sûnenz",
+        "operator": "Pharmium Apotheken"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.0978308,
+          53.0959322
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 4693679189,
+        "match_type": "amenity_pharmacy",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Poliklinische Apotheek Nij Smellinghe",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1113206,
+          53.1002397
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 5055526354,
+        "match_type": "amenity_pharmacy",
+        "addr:city": "Franeker",
+        "addr:housenumber": "36A",
+        "addr:postcode": "8801ES",
+        "addr:street": "Hertog van Saxenlaan",
+        "amenity": "pharmacy",
+        "name": "Apotheek de Hertog",
+        "opening_hours": "Mo-Fr 08:00-18:00",
+        "operator": "Service Apotheek",
+        "website": "https://www.dehertog.nl",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.542107,
+          53.1907162
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 5285639709,
+        "match_type": "amenity_pharmacy",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.836449,
+          53.0917718
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 6088935027,
+        "match_type": "amenity_pharmacy",
+        "amenity": "pharmacy",
+        "email": "aldlan@benuapotheek.nl",
+        "fax": "+31 58 288 7269",
+        "name": "BENU Apotheek Aldlân",
+        "opening_hours": "Mo-Fr 08:00-17:30",
+        "phone": "+31 58 288 7374",
+        "website": "https://www.benuapotheek.nl/apotheek/aldlan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.8282193,
+          53.1884762
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 6304579345,
+        "match_type": "amenity_pharmacy",
+        "addr:city": "Hurdegaryp",
+        "addr:housenumber": "13",
+        "addr:postcode": "9254CS",
+        "addr:street": "Van Weerden Poelmanstraat",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Medsen Apotheek Hardegarijp",
+        "source": "BAG",
+        "source:date": "2019-02-26",
+        "website": "https://hardegarijp.medsenapotheek.nl"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.9460428,
+          53.2166257
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 6757844042,
+        "match_type": "amenity_pharmacy",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.7122791,
+          52.8450295
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 6970024563,
+        "match_type": "amenity_pharmacy",
+        "addr:city": "Leeuwarden",
+        "addr:housenumber": "122",
+        "addr:postcode": "8931GN",
+        "addr:street": "Nijlânsdyk",
+        "amenity": "pharmacy",
+        "branch": "Apotheek",
+        "brand": "Benu",
+        "brand:wikidata": "Q62562792",
+        "healthcare": "pharmacy",
+        "name": "Benu"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.7829675,
+          53.185553
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 8190973927,
+        "match_type": "amenity_pharmacy",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Apotheek"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.7856736,
+          53.3058202
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 9379487220,
+        "match_type": "amenity_pharmacy",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1288099,
+          52.9378347
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 9440426693,
+        "match_type": "amenity_pharmacy",
+        "addr:city": "Donkerbroek",
+        "addr:housenumber": "43",
+        "addr:postcode": "8435WP",
+        "addr:street": "Herenweg",
+        "amenity": "pharmacy",
+        "contact:email": "info@huisartsenpraktijkdonkerbroek.nl",
+        "contact:phone": "+31 516 491 250",
+        "contact:website": "https://www.huisartsenpraktijkdonkerbroek.nl/",
+        "healthcare": "pharmacy",
+        "name": "Apotheek Donkerbroek"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.2391621,
+          53.0184013
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 10044735079,
+        "match_type": "amenity_pharmacy",
+        "addr:city": "West-Terschelling",
+        "addr:housenumber": "3",
+        "addr:postcode": "8881GE",
+        "addr:street": "Duintuin",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "Huisartsenpraktijk West",
+        "website": "https://www.huisartsenpraktijkwestterschelling.nl/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.2155274,
+          53.3640549
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 11210351320,
+        "match_type": "amenity_pharmacy",
+        "addr:city": "Stiens",
+        "addr:housenumber": "5A",
+        "addr:postcode": "9051LZ",
+        "addr:street": "Griene Leane",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "BENU Apotheek Stiens",
+        "shop": "chemist",
+        "website": "https://www.benu.nl/apotheek/stiens"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.7738096,
+          53.261272
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 11447982917,
+        "match_type": "amenity_pharmacy",
+        "amenity": "pharmacy",
+        "healthcare": "pharmacy",
+        "name": "De Tjonger",
+        "phone": "+31 513 685 460",
+        "website": "https://www.tjongerschans.nl/bezoeker/faciliteiten/apotheek-de-tjonger",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.9171765,
+          52.9664211
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 13535382581,
+        "match_type": "amenity_pharmacy",
+        "addr:city": "Workum",
+        "addr:housenumber": "1",
+        "addr:postcode": "8711GB",
+        "addr:street": "Konvintsdyk",
+        "alt_name": "Apotheek Workum",
+        "amenity": "pharmacy",
+        "branch": "Workum",
+        "brand": "Service Apotheek",
+        "brand:website": "https://www.serviceapotheek.nl",
+        "brand:wikidata": "Q124129179",
+        "healthcare": "pharmacy",
+        "name": "Service Apotheek",
+        "opening_hours": "Mo-Fr 08:00-17:30",
+        "phone": "+31 515 541591",
+        "website": "https://www.serviceapotheek.nl/workum"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.44932,
+          52.9752412
+        ]
+      }
+    }
+  ]
+}

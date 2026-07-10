@@ -1,0 +1,2199 @@
+{
+  "type": "FeatureCollection",
+  "name": "huisarts",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 814923826,
+        "match_type": "amenity_doctors",
+        "addr:city": "Sneek",
+        "addr:country": "NL",
+        "addr:housenumber": "20",
+        "addr:street": "Bothniakade",
+        "amenity": "doctors",
+        "healthcare": "doctor"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.6651796,
+          53.0322511
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 824475312,
+        "match_type": "amenity_doctors",
+        "addr:city": "Sibrandabuorren",
+        "addr:housenumber": "46",
+        "addr:postcode": "8647SC",
+        "addr:street": "It Lange ein",
+        "amenity": "doctors",
+        "name": "J.J.M. Jansen",
+        "source": "BAG",
+        "source:date": "2014-07-16"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.7202686,
+          53.0676815
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 1604099921,
+        "match_type": "amenity_doctors",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Huisartsenpraktijk 'De Kern'"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.3308317,
+          53.0656987
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 1634111940,
+        "match_type": "amenity_doctors",
+        "addr:city": "Grou",
+        "addr:housenumber": "53",
+        "addr:postcode": "9001CH",
+        "addr:street": "Oostergoostraat",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Huisartsenpraktijk",
+        "source": "BAG",
+        "source:date": "2014-07-08"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.8365169,
+          53.0918808
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2732909624,
+        "match_type": "amenity_doctors",
+        "addr:city": "Nes",
+        "addr:housenumber": "1",
+        "addr:postcode": "9163GE",
+        "addr:street": "Schoolstraat",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "De Skoal",
+        "source": "BAG",
+        "source:date": "2014-02-11",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.7679672,
+          53.4472421
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2739861633,
+        "match_type": "amenity_doctors",
+        "addr:city": "Heerenveen",
+        "addr:housenumber": "204",
+        "addr:postcode": "8443DH",
+        "addr:street": "Burgemeester Falkenaweg",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Gezondheidscentrum Schoterpoort",
+        "source": "BAG",
+        "source:date": "2014-03-24",
+        "website": "https://www.schoterpoort.nl/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.9389317,
+          52.9465143
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2755113659,
+        "match_type": "amenity_doctors",
+        "addr:city": "Schiermonnikoog",
+        "addr:housenumber": "17",
+        "addr:postcode": "9166PL",
+        "addr:street": "van Starkenborghstraat",
+        "amenity": "doctors",
+        "check_date": "2026-03-17",
+        "contact:phone": "+31 519 531 166",
+        "healthcare": "doctor",
+        "name": "Huisartsenpraktijk Schiermonnikoog",
+        "opening_hours": "\"by appointment\"",
+        "source": "BAG",
+        "source:date": "2014-03-24",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1640644,
+          53.4785117
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2756840323,
+        "match_type": "amenity_doctors",
+        "addr:city": "Vlieland",
+        "addr:housenumber": "6",
+        "addr:postcode": "8899AZ",
+        "addr:street": "Molenglop",
+        "amenity": "doctors",
+        "check_date:opening_hours": "2023-10-28",
+        "healthcare": "doctor",
+        "name": "F.N. Wolfswinkel & S. Schuling",
+        "opening_hours:signed": "no",
+        "source": "BAG",
+        "source:date": "2014-03-24"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.0667456,
+          53.2959945
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2757030995,
+        "match_type": "amenity_doctors",
+        "addr:city": "West-Terschelling",
+        "addr:housenumber": "3",
+        "addr:postcode": "8881GE",
+        "addr:street": "Duintuin",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Huisartsenpraktijk West",
+        "phone": "+31 562 442 181",
+        "source": "BAG",
+        "source:date": "2014-03-24",
+        "website": "https://www.huisartsenpraktijkwestterschelling.nl/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.2154907,
+          53.3640868
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2757796462,
+        "match_type": "amenity_doctors",
+        "addr:city": "Midsland",
+        "addr:housenumber": "31",
+        "addr:postcode": "8891GL",
+        "addr:street": "Westerdam",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Huisartsenpraktijk Midsland",
+        "phone": "+31 562 448 703",
+        "source": "BAG",
+        "source:date": "2014-03-24",
+        "website": "https://huisartsenpraktijkmidsland.praktijkinfo.nl/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.2840445,
+          53.3803103
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2788597093,
+        "match_type": "amenity_doctors",
+        "addr:city": "Ternaard",
+        "addr:housenumber": "9",
+        "addr:postcode": "9145TA",
+        "addr:street": "Van Harinxmastrjitte",
+        "amenity": "doctors",
+        "email": "info@huisartspraktijkternaard.nl",
+        "name": "Huisartspraktijk Ternaard",
+        "phone": "+31 519 571 316",
+        "source": "BAG",
+        "source:date": "2014-03-24",
+        "website": "https://huisartspraktijkternaard.nl/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.9703124,
+          53.3822785
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2798147291,
+        "match_type": "amenity_doctors",
+        "addr:city": "Surhuisterveen",
+        "addr:housenumber": "10B",
+        "addr:postcode": "9231KT",
+        "addr:street": "Nije Jirden",
+        "amenity": "doctors",
+        "email": "info@hapdevlecke.nl",
+        "healthcare": "doctor",
+        "name": "Huisartsenpraktijk De Vlecke",
+        "opening_hours": "Mo-Fr 08:00-17:00",
+        "phone": "+31 512 361 250",
+        "source": "BAG",
+        "source:date": "2014-03-24",
+        "website": "https://www.huisartsenpraktijkdevlecke.nl/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1666495,
+          53.1841972
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2798615628,
+        "match_type": "amenity_doctors",
+        "addr:city": "Kollum",
+        "addr:housenumber": "11",
+        "addr:postcode": "9291CC",
+        "addr:street": "Voorstraat",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Huisartspraktijk J. de Waard",
+        "source": "BAG",
+        "source:date": "2014-03-24"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.14675,
+          53.2798356
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2798617728,
+        "match_type": "amenity_doctors",
+        "addr:city": "Kollum",
+        "addr:housenumber": "1A",
+        "addr:postcode": "9291BZ",
+        "addr:street": "Maartensplein",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "source": "BAG",
+        "source:date": "2014-03-24"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.149475,
+          53.2808119
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2798628900,
+        "match_type": "amenity_doctors",
+        "addr:city": "Kollum",
+        "addr:housenumber": "3",
+        "addr:postcode": "9291BZ",
+        "addr:street": "Maartensplein",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Huisartspraktijk W. Douma",
+        "source": "BAG",
+        "source:date": "2014-03-24"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1495199,
+          53.2807192
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2820121077,
+        "match_type": "amenity_doctors",
+        "addr:city": "Oentsjerk",
+        "addr:housenumber": "2",
+        "addr:postcode": "9062GX",
+        "addr:street": "Frisiastate",
+        "amenity": "doctors",
+        "name": "huisartsenpraktijk oenkerk",
+        "source": "BAG",
+        "source:date": "2014-03-24"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.8986484,
+          53.2518813
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2860502602,
+        "match_type": "amenity_doctors",
+        "addr:city": "Oosterwolde",
+        "addr:housenumber": "1-112",
+        "addr:postcode": "8431LD",
+        "addr:street": "Brink",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Huisartsenpraktijk Gezondheidscentrum Oosterwolde",
+        "source": "BAG",
+        "source:date": "2014-05-07"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.2945468,
+          52.9930131
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2861137695,
+        "match_type": "amenity_doctors",
+        "addr:city": "Oldeberkoop",
+        "addr:housenumber": "15",
+        "addr:postcode": "8421PB",
+        "addr:street": "Wolvegasterweg",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Apotheekhoudende huisartsenpraktijk Oldeberkoop",
+        "opening_hours": "Mo-Fr 08:00-17:00",
+        "phone": "+31 516 451 250",
+        "source": "BAG",
+        "source:date": "2014-05-07",
+        "website": "https://www.huisartsenoldeberkoop.nl/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1288369,
+          52.9378262
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2865399803,
+        "match_type": "amenity_doctors",
+        "addr:city": "Nieuwehorne",
+        "addr:housenumber": "76",
+        "addr:postcode": "8414LX",
+        "addr:street": "Schoterlandseweg",
+        "amenity": "doctors",
+        "name": "Huisartsenpraktijk Nieuwehorne",
+        "phone": "+31 513 541 224",
+        "source": "BAG",
+        "source:date": "2014-05-07",
+        "website": "https://huisartsenpraktijknieuwehorne.praqtijkplus.nl/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.0605964,
+          52.9518427
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2875121773,
+        "match_type": "amenity_doctors",
+        "addr:city": "Eastermar",
+        "addr:housenumber": "69",
+        "addr:postcode": "9261VH",
+        "addr:street": "Elte Martens Beimastrjitte",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "healthcare:speciality": "general",
+        "name": "Huisartsenpraktijk Wiersema",
+        "pharmacy": "yes",
+        "phone": "+31 512 471 221",
+        "source": "BAG",
+        "source:date": "2014-05-20",
+        "website": "https://wiersema.huisarts-plus.nl/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.0618237,
+          53.1745915
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2904339815,
+        "match_type": "amenity_doctors",
+        "addr:city": "Lemmer",
+        "addr:housenumber": "1",
+        "addr:postcode": "8531ES",
+        "addr:street": "Onderweegshof",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "healthcare:speciality": "general",
+        "name": "Huisartsenpraktijk Lennemere",
+        "source": "BAG",
+        "source:date": "2014-06-07"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.7138486,
+          52.8475812
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2904342911,
+        "match_type": "amenity_doctors",
+        "addr:city": "Lemmer",
+        "addr:housenumber": "17C",
+        "addr:postcode": "8531EB",
+        "addr:street": "Vissersburen",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "healthcare:speciality": "general",
+        "name": "Huisartsenpraktijk Arentsen & Groeneveld",
+        "phone": "+31 514 561 570",
+        "source": "BAG",
+        "source:date": "2014-06-07",
+        "website": "https://www.arentsengroeneveld.nl"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.7125494,
+          52.8438242
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2906333138,
+        "match_type": "amenity_doctors",
+        "amenity": "doctors"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.5807463,
+          52.8963004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2907116547,
+        "match_type": "amenity_doctors",
+        "addr:city": "Joure",
+        "addr:housenumber": "132",
+        "addr:postcode": "8501AV",
+        "addr:street": "Midstraat",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Bouma",
+        "source": "BAG",
+        "source:date": "2014-06-09",
+        "website": "http://www.enkeleregel.nl/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.7985642,
+          52.9658424
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2911010717,
+        "match_type": "amenity_doctors",
+        "addr:city": "Stavoren",
+        "addr:housenumber": "60",
+        "addr:postcode": "8715JS",
+        "addr:street": "Schans",
+        "amenity": "doctors",
+        "source": "BAG",
+        "source:date": "2014-06-11"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.3628514,
+          52.8800239
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2927931783,
+        "match_type": "amenity_doctors",
+        "addr:city": "Gorredijk",
+        "addr:housenumber": "12",
+        "addr:postcode": "8401PA",
+        "addr:street": "Burgemeester Selhorststraat",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Huisartsen Gorredijk de Kompe",
+        "opening_hours": "Mo-Fr 08:00-17:00",
+        "source": "BAG",
+        "source:date": "2014-06-22",
+        "website": "https://www.huisartsengorredijk.nl/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.0652175,
+          53.00935
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2929390397,
+        "match_type": "amenity_doctors",
+        "addr:city": "Wijnjewoude",
+        "addr:housenumber": "15",
+        "addr:postcode": "9241GJ",
+        "addr:street": "Meester Geertswei",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Huisartsenpraktijk Wijnjewoude – Hemrik",
+        "source": "BAG",
+        "source:date": "2014-06-23"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.20265,
+          53.0562932
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2948625671,
+        "match_type": "amenity_doctors",
+        "addr:city": "Drachten",
+        "addr:housenumber": "140b",
+        "addr:postcode": "9203KP",
+        "addr:street": "Burgemeester Wuiteweg",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "healthcare:speciality": "general",
+        "name": "Huisartsenpraktijk Eikesingel",
+        "source": "BAG",
+        "source:date": "2014-07-04"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.0978393,
+          53.0961323
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2949993915,
+        "match_type": "amenity_doctors",
+        "addr:city": "Drachten",
+        "addr:housenumber": "16-1",
+        "addr:postcode": "9203CC",
+        "addr:street": "Noordkade",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Huisartsenpraktijk Stoter",
+        "source": "BAG",
+        "source:date": "2014-07-05"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1000191,
+          53.1071085
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2949998589,
+        "match_type": "amenity_doctors",
+        "addr:city": "Drachten",
+        "addr:housenumber": "33b",
+        "addr:postcode": "9203BD",
+        "addr:street": "Torenstraat",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "healthcare:speciality": "general",
+        "name": "Huisartsenpraktijk Bult",
+        "source": "BAG",
+        "source:date": "2014-07-05",
+        "website": "https://huisartsenpraktijkbult.praktijkinfo.nl/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.0994202,
+          53.1094326
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2954953258,
+        "match_type": "amenity_doctors",
+        "addr:city": "Wytgaard",
+        "addr:housenumber": "1",
+        "addr:postcode": "9089BX",
+        "addr:street": "It Kleaster",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Huisartsenpraktijk It Kleaster",
+        "source": "BAG",
+        "source:date": "2014-07-08"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.7845024,
+          53.141613
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2964856306,
+        "match_type": "amenity_doctors",
+        "addr:city": "Mantgum",
+        "addr:housenumber": "10b",
+        "addr:postcode": "9022AX",
+        "addr:street": "De Wide Hoeke",
+        "amenity": "doctors",
+        "name": "Huisartsenpraktijk Bergwerff",
+        "source": "BAG",
+        "source:date": "2014-07-14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.718577,
+          53.1308068
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2965750246,
+        "match_type": "amenity_doctors",
+        "addr:city": "Witmarsum",
+        "addr:housenumber": "9",
+        "addr:postcode": "8748DV",
+        "addr:street": "De Tsjasker",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Huisartsenpraktijk De Tjasker",
+        "opening_hours": "Mo-Fr 08:00-17:00",
+        "phone": "+31 517 531 281",
+        "source": "BAG",
+        "source:date": "2014-07-16",
+        "website": "https://www.detsjasker.nl"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.4708963,
+          53.1001327
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2966552105,
+        "match_type": "amenity_doctors",
+        "addr:city": "Workum",
+        "addr:housenumber": "1",
+        "addr:postcode": "8711GB",
+        "addr:street": "Konvintsdyk",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "healthcare:speciality": "general",
+        "name": "Huisartsenpraktijk Kroijenga & de Jong",
+        "phone": "+31 515 541234",
+        "source": "BAG",
+        "source:date": "2014-07-16",
+        "website": "https://kroijenga-dejong.nl"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.449299,
+          52.9753064
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 2966563005,
+        "match_type": "amenity_doctors",
+        "addr:city": "Workum",
+        "addr:housenumber": "4",
+        "addr:postcode": "8711HA",
+        "addr:street": "Prystershoek",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "healthcare:speciality": "general",
+        "name": "Huisartsenpraktijk T. Gerling",
+        "opening_hours": "Mo-We,Fr 08:00-17:00; Th 08:00-12:00",
+        "phone": "+31 515 541535",
+        "source": "BAG",
+        "source:date": "2017-09-29",
+        "website": "https://gerlingworkum.uwartsonline.nl"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.4500837,
+          52.9841351
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 3062928068,
+        "match_type": "amenity_doctors",
+        "addr:city": "Leeuwarden",
+        "addr:housenumber": "15",
+        "addr:postcode": "8935RK",
+        "addr:street": "Zevenblad",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Huisartsenpraktijk Het Zevenblad",
+        "phone": "+31 58 203 7575"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.8278403,
+          53.1891809
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 3062936510,
+        "match_type": "amenity_doctors",
+        "addr:city": "Leeuwarden",
+        "addr:housenumber": "3",
+        "addr:postcode": "8935RK",
+        "addr:street": "Zevenblad",
+        "amenity": "doctors",
+        "fax": "+31 58 280 1710",
+        "name": "Huisartsenpraktijk Aldlân",
+        "opening_hours": "Mo-Fr 08:00-17:00",
+        "phone": "+31 58 280 1505",
+        "source": "BAG",
+        "source:date": "2014-09-06",
+        "website": "https://www.huisartsenpraktijkaldlan.nl/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.828174,
+          53.1886996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 3063252334,
+        "match_type": "amenity_doctors",
+        "addr:city": "Marsum",
+        "addr:housenumber": "10",
+        "addr:postcode": "9034GZ",
+        "addr:street": "Franjumbuorsterpaed",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Huisartsenpraktijk Nij Franjum",
+        "source": "BAG",
+        "source:date": "2014-09-06",
+        "website": "https://marsum.praktijkinfo.nl/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.7262571,
+          53.2117937
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 3063434857,
+        "match_type": "amenity_doctors",
+        "addr:city": "Hallum",
+        "addr:housenumber": "29",
+        "addr:postcode": "9074AP",
+        "addr:street": "Rondweg",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Huisartsenpraktijk Hallum",
+        "source": "BAG",
+        "source:date": "2014-09-06",
+        "website": "https://hallum.huisarts-plus.nl/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.7856962,
+          53.3057289
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 3064643345,
+        "match_type": "amenity_doctors",
+        "addr:city": "Leeuwarden",
+        "addr:housenumber": "122",
+        "addr:postcode": "8931GN",
+        "addr:street": "Nijlânsdyk",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "healthcare:speciality": "general",
+        "name": "Huisartsenpratkijk Nylân",
+        "name:-2021-10": "Huisartsenpraktijk de Haan",
+        "phone": "+31 58 207 2070",
+        "source": "BAG",
+        "source:date": "2014-09-07",
+        "website": "https://www.huisartsenpraktijknijlan.nl/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.7826095,
+          53.1855516
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 3065664930,
+        "match_type": "amenity_doctors",
+        "addr:city": "Leeuwarden",
+        "addr:housenumber": "34",
+        "addr:postcode": "8921ST",
+        "addr:street": "Coopmansstraat",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Huisarts Joeloemsingh",
+        "source": "BAG",
+        "source:date": "2014-09-07",
+        "website": "https://joeloemsingh.praktijkinfo.nl/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.8127877,
+          53.2067089
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 3065667547,
+        "match_type": "amenity_doctors",
+        "addr:city": "Leeuwarden",
+        "addr:housenumber": "42",
+        "addr:postcode": "8921ST",
+        "addr:street": "Coopmansstraat",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Huisartsenpraktijk J.W. de With",
+        "source": "BAG",
+        "source:date": "2014-09-07",
+        "website": "https://www.huisartsenpraktijkjwdewith.nl/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.8127993,
+          53.2066502
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 3066729824,
+        "match_type": "amenity_doctors",
+        "addr:city": "Leeuwarden",
+        "addr:housenumber": "19",
+        "addr:postcode": "8921GD",
+        "addr:street": "Noordvliet",
+        "amenity": "doctors",
+        "healthcare": "psychotherapist",
+        "name": "Nynke",
+        "operator": "GGZ Noord",
+        "source": "BAG",
+        "source:date": "2014-09-08",
+        "website": "https://nynke.frl"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.804821,
+          53.2028561
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 3069275136,
+        "match_type": "amenity_doctors",
+        "addr:city": "Oudebildtzijl",
+        "addr:housenumber": "11",
+        "addr:postcode": "9078VR",
+        "addr:street": "van Albadaweg",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "healthcare:speciality": "general",
+        "name": "Huisartsenpraktijk Bogels",
+        "phone": "+31 518 421232",
+        "source": "BAG",
+        "source:date": "2014-09-09",
+        "website": "https://huisartsenpraktijkbogels.praktijkinfo.nl"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.7184849,
+          53.3011845
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 4118555424,
+        "match_type": "amenity_doctors",
+        "amenity": "doctors",
+        "healthcare": "doctor"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.0978516,
+          53.1133274
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 4165831697,
+        "match_type": "amenity_doctors",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Kauffman Huisarts"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.0829181,
+          53.1195548
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 4236360166,
+        "match_type": "amenity_doctors",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Huisartsenpraktijk Helder",
+        "website": "https://helderdeknipe.huisarts-plus.nl/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.9778202,
+          52.9676926
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 4524496154,
+        "match_type": "amenity_doctors",
+        "addr:city": "Oudega",
+        "addr:housenumber": "34e",
+        "addr:postcode": "9216WE",
+        "addr:street": "Buorren",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Huisarts Keijer"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.9948257,
+          53.12603
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 4535243497,
+        "match_type": "amenity_doctors",
+        "addr:city": "Opeinde",
+        "addr:housenumber": "2",
+        "addr:postcode": "9218PM",
+        "addr:street": "Iendrachtsingel",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Huisartsenpraktijk Opeinde",
+        "source": "BAG",
+        "source:date": "2025-02-13"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.0575541,
+          53.1356832
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 4543725139,
+        "match_type": "amenity_doctors",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Dokterswacht"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1122397,
+          53.0993555
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 5055526356,
+        "match_type": "amenity_doctors",
+        "addr:city": "Franeker",
+        "addr:housenumber": "36E",
+        "addr:postcode": "8801ES",
+        "addr:street": "Hertog van Saxenlaan",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "level": "1",
+        "name": "Huisartsenpraktijk Zwager & Siemensma",
+        "phone": "+31 517 392 025",
+        "website": "https://zwagerensiemensma.praktijkinfo.nl",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.5423546,
+          53.190721
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 5055526357,
+        "match_type": "amenity_doctors",
+        "addr:city": "Franeker",
+        "addr:housenumber": "36F",
+        "addr:postcode": "8801ES",
+        "addr:street": "Hertog van Saxenlaan",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "level": "1",
+        "name": "Huisartsenpraktijk Heeres & De Groot",
+        "phone": "+31 517 398 100",
+        "website": "https://heeresendegroot.praktijkinfo.nl",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.5421148,
+          53.1907706
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 5055526358,
+        "match_type": "amenity_doctors",
+        "addr:city": "Franeker",
+        "addr:housenumber": "36G",
+        "addr:postcode": "8801ES",
+        "addr:street": "Hertog van Saxenlaan",
+        "amenity": "doctors",
+        "email": "assistente@hetbolwerk.eu",
+        "healthcare": "doctor",
+        "level": "1",
+        "name": "Huisartsenpraktijk Het Bolwerk",
+        "phone": "+31 517 392 334",
+        "website": "https://hetbolwerk.praktijkinfo.nl",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.5422859,
+          53.1908638
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 5098061488,
+        "match_type": "amenity_doctors",
+        "addr:city": "Hurdegaryp",
+        "addr:housenumber": "11",
+        "addr:postcode": "9254CS",
+        "addr:street": "Van Weerden Poelmanstraat",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Huisartsenpraktijk Yn Sicht",
+        "opening_hours": "Mo-Fr 08:00-17:00",
+        "source": "BAG",
+        "source:date": "2017-09-11",
+        "website": "https://ynsicht.frl/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.9452451,
+          53.2166588
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 5109216425,
+        "match_type": "amenity_doctors",
+        "addr:city": "Drachten",
+        "addr:housenumber": "26",
+        "addr:postcode": "9205EB",
+        "addr:street": "Grasland",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "healthcare:speciality": "general",
+        "name": "Huisartsenpraktijk 't Voorhuis",
+        "source": "BAG",
+        "source:date": "2017-09-16"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.0632079,
+          53.0884117
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 5219717099,
+        "match_type": "amenity_doctors",
+        "amenity": "doctors",
+        "healthcare": "doctor"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1410586,
+          52.8879157
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 5269911124,
+        "match_type": "amenity_doctors",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "dokterswacht Friesland"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.9910995,
+          53.3205203
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 5310250541,
+        "match_type": "amenity_doctors",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Huisartsenpraktijk \"De Wilgen\""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.9927098,
+          53.2414759
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 5796473855,
+        "match_type": "amenity_doctors",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Huisartsenpraktijk Echtenerbrug"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.8199723,
+          52.873547
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 5846004326,
+        "match_type": "amenity_doctors",
+        "addr:city": "Bolsward",
+        "addr:housenumber": "1",
+        "addr:postcode": "8701KK",
+        "addr:street": "Nieuwmarkt",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Huisartsenpraktijk Nieuwmarkt",
+        "opening_hours": "Mo-Fr 08:00-17:00",
+        "phone": "+31 515 574 343",
+        "website": "https://www.huisartsenpraktijknieuwmarkt.nl/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.5224644,
+          53.0623742
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 5906469968,
+        "match_type": "amenity_doctors",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Huisartsenprakijk De Westereen"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.039699,
+          53.2552309
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 5906469970,
+        "match_type": "amenity_doctors",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "GGD Fryslân / De Westereen"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.0399941,
+          53.2550784
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 6308736467,
+        "match_type": "amenity_doctors",
+        "access": "customers",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "EHBO",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.8830603,
+          53.2162475
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 6720688185,
+        "match_type": "amenity_doctors",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Huisarts Smedes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1082317,
+          53.1161541
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 6743844785,
+        "match_type": "amenity_doctors",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Huisartsenpraktijk de",
+        "name:en": "General practitioners de Griffioen",
+        "name:nl": "Huisartsenpraktijk de Griffioen",
+        "phone": "+31 561 612 722",
+        "website": "http://www.huisartsenpraktijkdegriffioen.nl/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.0054314,
+          52.8774864
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 7143241285,
+        "match_type": "amenity_doctors",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Zee van Zorg - Huisartsenpraktijk Holwerd aan Zee"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.9047038,
+          53.36779
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 7745721976,
+        "match_type": "amenity_doctors",
+        "addr:city": "Sneek",
+        "addr:housenumber": "14A",
+        "addr:postcode": "8601ZP",
+        "addr:street": "Simmerdyk",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Huisartsen Simmerdyk",
+        "phone": "+31 515 413 681",
+        "website": "https://huisartsensimmerdyk.praktijkinfo.nl/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.6429188,
+          53.0334307
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 9048866560,
+        "match_type": "amenity_doctors",
+        "addr:city": "Bitgummole",
+        "addr:housenumber": "8",
+        "addr:postcode": "9045RB",
+        "addr:street": "Menamerdyk",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Huisartsenpraktijk Beetgumermolen",
+        "source": "BAG",
+        "source:date": "2021-08-30",
+        "website": "https://hapbeetgumermolen.huisarts-plus.nl/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.7037592,
+          53.2337643
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 9440426694,
+        "match_type": "amenity_doctors",
+        "addr:city": "Donkerbroek",
+        "addr:housenumber": "43",
+        "addr:postcode": "8435WP",
+        "addr:street": "Herenweg",
+        "amenity": "doctors",
+        "contact:email": "info@huisartsenpraktijkdonkerbroek.nl",
+        "contact:phone": "+31 516 491 250",
+        "contact:website": "https://www.huisartsenpraktijkdonkerbroek.nl/",
+        "healthcare": "doctor",
+        "name": "Huisartsenpraktijk Donkerbroek"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.2390874,
+          53.0183933
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 9545923116,
+        "match_type": "amenity_doctors",
+        "amenity": "doctors",
+        "email": "contact@voetzorganneke.nl",
+        "healthcare": "podiatrist",
+        "name": "Voetzorg Anneke",
+        "opening_hours": "Mo-We 08:30-12:00,13:00-17:30; Th 13:00-18:00,17:30-20:00",
+        "phone": "+31 6 58809771",
+        "website": "https://voetzorganneke.nl/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.161488,
+          53.1781069
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 9851491877,
+        "match_type": "amenity_doctors",
+        "addr:city": "Dronryp",
+        "addr:housenumber": "57",
+        "addr:postcode": "9035AX",
+        "addr:street": "De Terp",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Huisartsenpraktijk Dronrijp",
+        "source": "BAG",
+        "source:date": "2022-06-27",
+        "website": "https://huisartsendronrijp.huisarts-plus.nl/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.6423559,
+          53.1934495
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 10560118933,
+        "match_type": "amenity_doctors",
+        "addr:city": "Wergea",
+        "addr:housenumber": "5",
+        "addr:postcode": "9005MG",
+        "addr:street": "Oan 't Alddjip",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Huisartsenpraktijk Warga",
+        "source": "BAG",
+        "source:date": "2023-01-16",
+        "website": "https://huisartsenpraktijkwarga.praktijkinfo.nl/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.8413694,
+          53.1494814
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 11210351318,
+        "match_type": "amenity_doctors",
+        "addr:city": "Stiens",
+        "addr:housenumber": "5Z",
+        "addr:postcode": "9051LZ",
+        "addr:street": "Griene Leane",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "De Aak Huisartsen",
+        "website": "https://deaak.nl/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.7740502,
+          53.2611349
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 11210351319,
+        "match_type": "amenity_doctors",
+        "addr:city": "Stiens",
+        "addr:housenumber": "5K",
+        "addr:postcode": "9051LZ",
+        "addr:street": "Griene Leane",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Huisartsen Kalsbeek en Folkeringa",
+        "website": "https://kalsbeek.praktijkinfo.nl/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.7740577,
+          53.2612319
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 11210351322,
+        "match_type": "amenity_doctors",
+        "addr:city": "Stiens",
+        "addr:housenumber": "5H",
+        "addr:postcode": "9051LZ",
+        "addr:street": "Griene Leane",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Huisartsenpraktijk Iemhoff en Landmeter",
+        "website": "https://www.huisartseniemhofflandmeter.nl/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.7735984,
+          53.2611766
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 11421817305,
+        "match_type": "amenity_doctors",
+        "amenity": "doctors",
+        "description": "Huisartsenspoedpost",
+        "name": "Dokterswacht Friesland",
+        "note": "Als u ’s avonds, ’s nachts of in het weekend met spoed een huisarts nodig heeft. U kunt alleen langskomen op de huisartsenspoedpost van Dokterswacht Friesland met een afspraak.",
+        "operator": "Dokterswacht Friesland B.V.",
+        "phone:NL": "0900 112 7 112",
+        "website": "https://www.dokterswacht.nl/dwf-spoed-pagina/de-huisartsenspoedpost"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.9183918,
+          52.9664018
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 11428395363,
+        "match_type": "amenity_doctors",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "healthcare:speciality": "general"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.9126931,
+          52.9518228
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 12029926925,
+        "match_type": "amenity_doctors",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "healthcare:speciality": "general",
+        "name": "Huisartsenpraktijk Groenkamp"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1436691,
+          53.2488655
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 13015268311,
+        "match_type": "amenity_doctors",
+        "addr:city": "Jubbega",
+        "addr:housenumber": "18",
+        "addr:postcode": "8411XD",
+        "addr:street": "Jelle van Damweg",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "healthcare:speciality": "general",
+        "name": "Huisartsenpraktijk Jubbega",
+        "website": "https://huisartsenjubbega.huisarts-plus.nl/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1237412,
+          53.0041645
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 13058703416,
+        "match_type": "amenity_doctors",
+        "addr:city": "Leeuwarden",
+        "addr:housenumber": "2",
+        "addr:postcode": "8934AA",
+        "addr:street": "Badweg",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Oostergo Huisartsen",
+        "website": "https://oostergohuisartsen.nl/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.7973947,
+          53.1872679
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 13602991438,
+        "match_type": "healthcare_doctor",
+        "addr:city": "Buitenpost",
+        "addr:housenumber": "5",
+        "addr:postcode": "9285SN",
+        "addr:street": "Kuipersweg",
+        "amenity": "social_facility",
+        "healthcare": "doctor",
+        "name": "Pynter Leren",
+        "website": "https://www.pynterleren.nl"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1450874,
+          53.2535051
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "node",
+        "osm_id": 13615823187,
+        "match_type": "amenity_doctors",
+        "addr:city": "St.-Annaparochie",
+        "addr:housenumber": "47",
+        "addr:postcode": "9076BT",
+        "addr:street": "Van Harenstraat",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "healthcare:speciality": "general",
+        "name": "Huisartsenpraktijk Bogels",
+        "phone": "+31 518 401764",
+        "website": "https://huisartsenpraktijkbogels.praktijkinfo.nl"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.6614634,
+          53.2771436
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 44701306,
+        "match_type": "amenity_doctors",
+        "amenity": "doctors",
+        "building": "apartments",
+        "name": "H M A Wijmenga",
+        "ref:bag": "0058100000204873",
+        "source": "BAG",
+        "source:date": "2014-03-24",
+        "start_date": "1848"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.070438,
+          53.3600782
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 48790234,
+        "match_type": "amenity_doctors",
+        "amenity": "doctors",
+        "building": "house",
+        "healthcare": "doctor",
+        "ref:bag": "0058100000201234",
+        "source": "BAG",
+        "source:date": "2019-04-03",
+        "start_date": "1907"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.9034231,
+          53.367513
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 267920158,
+        "match_type": "amenity_doctors",
+        "addr:housenumber": "4",
+        "addr:street": "Nesserweg",
+        "amenity": "doctors",
+        "building": "yes",
+        "check_date": "2025-10-24",
+        "name": "Huisarts & Apotheek Louwes",
+        "ref:bag": "0060100000126578",
+        "source": "BAG",
+        "source:date": "2014-02-11",
+        "start_date": "1950",
+        "website": "https://huisartsameland.nl"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.6890205,
+          53.4459422
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 289096627,
+        "match_type": "amenity_doctors",
+        "amenity": "doctors",
+        "building": "yes",
+        "healthcare": "doctor",
+        "name": "Huisartsenpraktijk Akkrum",
+        "name:de": "Hausarzt Akkrum",
+        "name:en": "GP Akkrum",
+        "opening_hours": "Mo-Fr 08:00-17:00",
+        "ref:bag": "0055100000252920",
+        "source": "BAG",
+        "source:date": "2014-06-21",
+        "start_date": "1970",
+        "url": "http://www.huisartsenpraktijkakkrum.nl/pg-24055-7-34212/pagina/home.html"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.8352291,
+          53.0505972
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 291385827,
+        "match_type": "amenity_doctors",
+        "amenity": "doctors",
+        "building": "yes",
+        "healthcare": "doctor",
+        "healthcare:speciality": "general",
+        "name": "Medisch Centrum de Poort",
+        "ref:bag": "0090100000596658",
+        "source": "BAG",
+        "source:date": "2014-07-04",
+        "start_date": "2006"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.1124862,
+          53.1097
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 292955831,
+        "match_type": "amenity_doctors",
+        "addr:city": "Wommels",
+        "addr:housename": "Dokter Meerdink",
+        "addr:housenumber": "45",
+        "addr:postcode": "8731BD",
+        "addr:street": "van Sminealeane",
+        "amenity": "doctors",
+        "building": "yes",
+        "healthcare": "doctor",
+        "ref:bag": "0140100000168194",
+        "source": "BAG",
+        "source:date": "2014-07-14",
+        "start_date": "1947"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.5949356,
+          53.1081145
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 293049607,
+        "match_type": "amenity_doctors",
+        "addr:city": "IJlst",
+        "addr:housenumber": "3",
+        "addr:postcode": "8651AR",
+        "addr:street": "Ylostinslaan",
+        "amenity": "doctors",
+        "building": "yes",
+        "healthcare": "doctor",
+        "healthcare:speciality": "general",
+        "name": "Huisartsenpraktijk IJlst",
+        "ref:bag": "0683100000292165",
+        "source": "BAG",
+        "source:date": "2025-06-09",
+        "start_date": "1967"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.6141134,
+          53.0129814
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 585750372,
+        "match_type": "amenity_doctors",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "name": "Medisch Centrum Buitenhove",
+        "website": "https://buitenhove.nl"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.8139873,
+          53.1952677
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 680705747,
+        "match_type": "amenity_doctors",
+        "amenity": "doctors",
+        "healthcare": "doctor; pharmacy; physiotherapist; midwife",
+        "name": "Gezondheidscentrum Bonnehûs",
+        "smoking": "no",
+        "website": "https://bonnehus.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.7870508,
+          53.2119536
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 914801423,
+        "match_type": "healthcare_doctor",
+        "amenity": "clinic",
+        "healthcare": "doctor",
+        "name": "Gezondheidscentrum Nij Franjum"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.7264668,
+          53.2118095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 970918390,
+        "match_type": "amenity_doctors",
+        "amenity": "doctors",
+        "healthcare": "doctor",
+        "healthcare:speciality": "neuropsychiatry",
+        "name": "GGZ Centrum voor Neuropsychiatrie",
+        "operator": "GGZ",
+        "smoking": "no",
+        "website": "https://www.ggzfriesland.nl/neuropsychiatrie"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.786516,
+          53.2124856
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_type": "way",
+        "osm_id": 1504681911,
+        "match_type": "amenity_doctors",
+        "amenity": "doctors",
+        "healthcare": "doctor"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.149679,
+          53.2807616
+        ]
+      }
+    }
+  ]
+}
