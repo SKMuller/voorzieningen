@@ -98,7 +98,7 @@ def filter_sportvoorzieningen(df, csv_df=None):
         df = df.merge(csv_df_temp[cols_to_use], on="sport_id", how="left")
         df.geometry = geom
 
-    df["is_geschikt"] = df.apply(
+    df["is_openbaar"] = df.apply(
         is_geschikte_sportvoorziening,
         axis=1,
     )
@@ -109,7 +109,7 @@ def filter_sportvoorzieningen(df, csv_df=None):
         valid_mask = df["bag_gevalideerd"].astype(bool)
 
     return df[
-        df["is_geschikt"] & valid_mask
+        df["is_openbaar"] & valid_mask
     ].copy()
 
 
